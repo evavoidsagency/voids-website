@@ -85,6 +85,12 @@
 .jb-card:hover .jb-ph img{transform:scale(1.06)}
 .jb-tag{position:absolute;left:12px;top:12px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:99px;white-space:nowrap;background:#fff;color:var(--purple)}
 .jb-tag.push{color:#2653c9}
+.jb-tag.cur{color:#157a52}
+.jb-src{margin-top:14px;font-size:13px;color:var(--soft);line-height:1.5}
+.jb-src a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.jb-cnote{margin-top:28px;font-size:13.5px;color:var(--soft);line-height:1.55;max-width:70ch}
+.jb-cnote[hidden]{display:none}
+.jb-cnote a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .jb-new{position:absolute;right:12px;top:12px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:#fff;color:#0f7a3f;font-size:12px;font-weight:700}
 .jb-new i{width:7px;height:7px;border-radius:50%;background:#25d366}
 .jb-logo{flex:none;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid #ece7f7;display:grid;place-items:center;overflow:hidden}
@@ -208,6 +214,7 @@
     <div class="jb-crow"><p class="jb-count" id="jb-count" aria-live="polite"></p>
 <button class="jb-toggle" id="jb-own" type="button" aria-pressed="false"><i></i><span>Only roles we recruit for ourselves</span></button></div>
     <div class="jb-grid" id="jb-grid" aria-busy="true"><div class="jb-sk"></div><div class="jb-sk"></div><div class="jb-sk"></div></div>
+    <p class="jb-cnote" id="jb-cnote" hidden></p>
   </div>
 </section>
 
@@ -230,16 +237,16 @@
 (function(){
 var EN=document.documentElement.lang==='en';
 var T=EN?{
-all:'All',types:{werkstudent:'Working student',stage:'Internship',starter:'Starter',trainee:'Trainee'},field:'All fields',hours:'All hours',loc:'All locations',h1:'Up to 16 h',h2:'16 to 24 h',h3:'24+ h',own:'We recruit',push:'Featured',
+all:'All',types:{werkstudent:'Working student',stage:'Internship',starter:'Starter',trainee:'Trainee'},field:'All fields',hours:'All hours',loc:'All locations',h1:'Up to 16 h',h2:'16 to 24 h',h3:'24+ h',own:'We recruit',push:'Sponsored',cur:'Curated',cn:'Vacancies labelled Curated were selected by VOIDS. VOIDS does not recruit for them and is not affiliated with the company: you always apply on the company’s own page. Is your vacancy listed here and would you like it removed, or is something not right? Email <a href="mailto:contact@voids.agency?subject=Vacancy%20on%20the%20job%20board">contact@voids.agency</a> and we will take it down within one working day.',
 count:function(n){return n+(n===1?' vacancy':' vacancies')},empty:'No vacancies match yet',emptyS:'Change a filter or join the WhatsApp community: we share new roles every week.',perh:'per hour',
 fh:'Hours',fl:'Location',fs:'Salary',ft:'Type',fp:'Posted',about:'About the role',tasks:'What you will do',want:'What we are looking for',offer:'What you get',
-apply:'Apply via VOIDS',applyP:'Apply at the employer',sm:'Your application goes to the VOIDS recruiter, who contacts you quickly.',sp:'This vacancy is featured by the employer. You apply on their own site.',
+apply:'Apply via VOIDS',applyP:'Apply at the employer',applyC:'View and apply at the company',sc:'VOIDS selected this vacancy but does not recruit for it. You apply on the company’s own page.',src:'Source',chk:'Checked on',rpt:'Something wrong, or want it removed? Email us',sm:'Your application goes to the VOIDS recruiter, who contacts you quickly.',sp:'This is a sponsored vacancy: the company pays for the placement. You apply on their own site.',
 name:'Full name',email:'Email',study:'Study and year',msg:'Short note (optional)',send:'Send application',ok:'Thank you! A VOIDS recruiter will be in touch. (Demo: nothing was sent.)',close:'Close',
 days:function(d){return d===0?'today':d===1?'1 day ago':d+' days ago'},hours_s:function(a,b){return a+' to '+b+' hours a week'},remote:'Hybrid'}:{
-all:'Alles',types:{werkstudent:'Werkstudent',stage:'Stage',starter:'Starter',trainee:'Trainee'},field:'Alle vakgebieden',hours:'Alle uren',loc:'Alle locaties',h1:'Tot 16 uur',h2:'16 tot 24 uur',h3:'24+ uur',own:'Wij werven',push:'Uitgelicht',
+all:'Alles',types:{werkstudent:'Werkstudent',stage:'Stage',starter:'Starter',trainee:'Trainee'},field:'Alle vakgebieden',hours:'Alle uren',loc:'Alle locaties',h1:'Tot 16 uur',h2:'16 tot 24 uur',h3:'24+ uur',own:'Wij werven',push:'Gesponsord',cur:'Gecureerd',cn:'Vacatures met het label Gecureerd zijn door VOIDS geselecteerd. VOIDS werft er niet voor en is niet verbonden aan het bedrijf: je solliciteert altijd op de eigen pagina van het bedrijf. Staat jouw vacature hier en wil je dat die weg is, of klopt er iets niet? Mail <a href="mailto:contact@voids.agency?subject=Vacature%20op%20het%20jobboard">contact@voids.agency</a> en we halen hem binnen één werkdag weg.',
 count:function(n){return n+(n===1?' vacature':' vacatures')},empty:'Nog geen passende vacatures',emptyS:'Pas een filter aan of sluit je aan bij de WhatsApp-community: elke week delen we nieuwe rollen.',perh:'per uur',
 fh:'Uren',fl:'Locatie',fs:'Salaris',ft:'Soort',fp:'Geplaatst',about:'Over de rol',tasks:'Wat ga je doen',want:'Wat zoeken we',offer:'Wat krijg je',
-apply:'Solliciteer via VOIDS',applyP:'Solliciteer bij het bedrijf',sm:'Je sollicitatie gaat naar de VOIDS-recruiter, die snel contact met je opneemt.',sp:'Deze vacature wordt uitgelicht door het bedrijf. Je solliciteert op hun eigen site.',
+apply:'Solliciteer via VOIDS',applyP:'Solliciteer bij het bedrijf',applyC:'Bekijk en solliciteer bij het bedrijf',sc:'VOIDS heeft deze vacature geselecteerd, maar werft er niet voor. Je solliciteert op de eigen pagina van het bedrijf.',src:'Bron',chk:'Gecontroleerd op',rpt:'Klopt er iets niet of wil je dat deze weg is? Mail ons',sm:'Je sollicitatie gaat naar de VOIDS-recruiter, die snel contact met je opneemt.',sp:'Dit is een gesponsorde vacature: het bedrijf betaalt voor de plaatsing. Je solliciteert op hun eigen site.',
 name:'Volledige naam',email:'E-mailadres',study:'Studie en jaar',msg:'Korte toelichting (optioneel)',send:'Verstuur sollicitatie',ok:'Bedankt! Een VOIDS-recruiter neemt contact met je op. (Demo: er is niets verstuurd.)',close:'Sluiten',
 days:function(d){return d===0?'vandaag':d===1?'1 dag geleden':d+' dagen geleden'},hours_s:function(a,b){return a+' tot '+b+' uur per week'},remote:'Hybride'};
 var SAMPLE=[
@@ -285,6 +292,11 @@ var SAMPLE=[
  tasks:{nl:['Mee in gesprekken met klanten','Offertes en voorstellen schrijven','Je eigen portefeuille opbouwen'],en:['Join customer conversations','Write quotes and proposals','Build your own portfolio']},
  want:{nl:['Net afgestudeerd, wo of hbo','Commercieel gedreven','Je wilt snel leren'],en:['Recent graduate, university or applied sciences','Commercially driven','You want to learn fast']},
  offer:{nl:['Een opleidingsprogramma','Salaris op basis van ervaring','Doorgroei naar een vaste rol'],en:['A training programme','Salary based on experience','A path to a permanent role']}}
+,
+{id:'cur-fin',co:'Voorbeeldbedrijf',logo:'',type:'werkstudent',field:'Finance',h:[16,24],loc:'Utrecht',lt:{nl:'Utrecht, hybride',en:'Utrecht, hybrid'},sal:[15,18],own:false,curated:true,sourceUrl:'https://example.com/vacatures/werkstudent-finance',sourceHost:'example.com',checked:new Date().toISOString().slice(0,10),applyUrl:'https://example.com/vacatures/werkstudent-finance',d:2,
+ t:{nl:'Werkstudent Finance',en:'Working student Finance'},
+ about:{nl:'Past goed bij studenten die willen proeven aan de financiële kant van een groeiend bedrijf. Je werkt mee aan de maandafsluiting en leert hoe een finance-team dagelijks werkt.',en:'A good fit for students who want a taste of the finance side of a growing company. You help with the monthly close and learn how a finance team works day to day.'},
+ tasks:{nl:[],en:[]},want:{nl:[],en:[]},offer:{nl:[],en:[]}}
 ];
 var HB=[[0,8],[8,16],[16,24],[24,32],[32,41]];
 var CITIES=['Amsterdam','Rotterdam','Utrecht','Den Haag','Eindhoven','Groningen','Leiden','Delft','Haarlem','Nijmegen','Tilburg','Breda','Arnhem','Maastricht','Remote'];
@@ -315,8 +327,10 @@ window.jbLogo=function(img){var ex=['svg','png','jpg','webp'],i=+img.getAttribut
  if(s&&i<ex.length-1){i++;img.setAttribute('data-i',i);img.src='/logos/'+s+'.'+ex[i];return}
  var b=document.createElement('b');b.className='jb-ini';b.textContent=(img.getAttribute('data-n')||'?').charAt(0);img.replaceWith(b)};
 function logo(v){var n=esc(v.co);
+ if(!v.logo)return '<b class="jb-ini">'+esc((v.co||'?').charAt(0))+'</b>';
  if(/\.[a-z]{2,4}$/i.test(v.logo))return '<img src="/logos/'+esc(v.logo)+'" alt="" data-i="9" data-n="'+n+'" onerror="jbLogo(this)">';
  return '<img src="/logos/'+esc(v.logo)+'.svg" alt="" data-s="'+esc(v.logo)+'" data-i="0" data-n="'+n+'" onerror="jbLogo(this)">'}
+function kind(v){return v.curated?'cur':v.push?'push':'own'}
 function nf(n){return n.toLocaleString(EN?'en-US':'nl-NL')}
 function sal(v){if(v.hasSal===false)return TX.salNone;
  return v.month?('€ '+nf(v.sal[0])+(v.sal[1]!==v.sal[0]?' – € '+nf(v.sal[1]):'')+(EN?' a month':' per maand')):('€ '+v.sal[0]+(v.sal[1]!==v.sal[0]?' – € '+v.sal[1]:'')+' '+T.perh)}
@@ -326,7 +340,7 @@ function match(v){
   if(state.type!=='all'&&v.type!==state.type)return false;
   if(state.field!=='all'&&v.field!==state.field)return false;
   if(state.loc!=='all'&&v.loc!==state.loc)return false;
-  if(state.own&&v.push)return false;
+  if(state.own&&(v.push||v.curated))return false;
   if(state.hours!=='all'){var b=HB[+state.hours],h0=v.h[0],h1=v.h[1]||v.h[0];if(!(h0===h1?(h0>b[0]&&h0<=b[1]):(h1>b[0]&&h0<b[1])))return false}
   if(state.q){var s=(L(v.t)+' '+v.co+' '+v.field).toLowerCase();if(s.indexOf(state.q.toLowerCase())<0)return false}
   return true}
@@ -355,7 +369,7 @@ function render(){
   if(!list.length){grid.innerHTML=V.length?emptyBox(T.empty,T.emptyS):emptyBox(TX.noneT,TX.noneB);return}
   grid.innerHTML=list.map(function(v){
     var nw=daysOf(v)<=3?'<span class="jb-new"><i></i>'+TX.nw+'</span>':'';
-    return '<button type="button" class="jb-card'+(reduce||!io?'':' rv')+'" data-id="'+esc(v.id)+'"><div class="jb-phw"><div class="jb-ph">'+phImg(v)+'<span class="jb-tag '+(v.push?'push':'own')+'">'+(v.push?T.push:T.own)+'</span>'+nw+'</div><span class="jb-logo">'+logo(v)+'</span></div>'
+    return '<button type="button" class="jb-card'+(reduce||!io?'':' rv')+'" data-id="'+esc(v.id)+'"><div class="jb-phw"><div class="jb-ph">'+phImg(v)+'<span class="jb-tag '+kind(v)+'">'+T[kind(v)]+'</span>'+nw+'</div><span class="jb-logo">'+logo(v)+'</span></div>'
      +'<div class="jb-body"><span class="jb-co">'+esc(v.co)+'</span><h3>'+esc(L(v.t))+'</h3><span class="jb-type">'+T.types[v.type]+'</span><div class="jb-meta"><span>'+ICO.clock+hrs(v)+'</span>'+(L(v.lt)?'<span>'+ICO.pin+esc(L(v.lt))+'</span>':'')+'</div></div>'
      +'<div class="jb-foot"><span class="jb-sal">'+sal(v)+'</span><span class="jb-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></button>'}).join('');
   if(io&&!reduce)[].forEach.call(grid.querySelectorAll('.jb-card.rv'),function(c){io.observe(c)})}
@@ -376,10 +390,12 @@ function open(id){
   var v=V.filter(function(x){return x.id===id})[0];if(!v)return;last=document.activeElement;
   function ul(a){return a&&a.length?'<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':''}
   function sec(h,b){return b?'<h4>'+h+'</h4>'+b:''}
-  var applyHtml=v.push?(v.applyUrl?'<a class="k-btn" href="'+esc(v.applyUrl)+'" target="_blank" rel="noopener nofollow sponsored">'+T.applyP+' ↗</a><small>'+T.sp+'</small>':'<small>'+T.sp+'</small>'):'<button class="k-btn" type="button" id="jb-open">'+T.apply+'</button><small>'+T.sm+'</small>';
+  function dstr(d){var x=new Date(d+'T00:00:00');return isNaN(x)?d:x.toLocaleDateString(EN?'en-GB':'nl-NL',{day:'numeric',month:'long'})}
+  var curHtml=v.curated?'<a class="k-btn" href="'+esc(v.applyUrl)+'" target="_blank" rel="noopener nofollow">'+T.applyC+' ↗</a><small>'+T.sc+'</small><p class="jb-src">'+T.src+': <a href="'+esc(v.sourceUrl)+'" target="_blank" rel="noopener nofollow">'+esc(v.sourceHost)+'</a>'+(v.checked?' · '+T.chk+' '+dstr(v.checked):'')+'<br>'+T.rpt+' <a href="mailto:contact@voids.agency?subject='+encodeURIComponent((EN?'Vacancy on the job board: ':'Vacature op het jobboard: ')+L(v.t)+' ('+v.co+')')+'">contact@voids.agency</a></p>':'';
+  var applyHtml=v.curated?curHtml:v.push?(v.applyUrl?'<a class="k-btn" href="'+esc(v.applyUrl)+'" target="_blank" rel="noopener nofollow sponsored">'+T.applyP+' ↗</a><small>'+T.sp+'</small>':'<small>'+T.sp+'</small>'):'<button class="k-btn" type="button" id="jb-open">'+T.apply+'</button><small>'+T.sm+'</small>';
   dc.innerHTML='<button class="jb-x" type="button" aria-label="'+T.close+'">×</button>'
    +'<div class="jb-phw jb-dphw"><div class="jb-dph">'+phImg(v)+'</div><span class="jb-logo">'+logo(v)+'</span></div>'
-   +'<div class="jb-corow"><span class="jb-co">'+esc(v.co)+'</span><span class="jb-tag '+(v.push?'push':'own')+'">'+(v.push?T.push:T.own)+'</span></div><h2 id="jb-dt">'+esc(L(v.t))+'</h2>'
+   +'<div class="jb-corow"><span class="jb-co">'+esc(v.co)+'</span><span class="jb-tag '+kind(v)+'">'+T[kind(v)]+'</span></div><h2 id="jb-dt">'+esc(L(v.t))+'</h2>'
    +'<div class="jb-facts"><div class="jb-fact"><small>'+T.fs+'</small><b>'+sal(v)+'</b></div><div class="jb-fact"><small>'+T.fh+'</small><b>'+T.hours_s(v.h[0],v.h[1])+'</b></div><div class="jb-fact"><small>'+T.fl+'</small><b>'+esc(L(v.lt))+'</b></div><div class="jb-fact"><small>'+T.ft+'</small><b>'+T.types[v.type]+'</b></div></div>'
    +sec(T.about,L(v.about)?'<p>'+esc(L(v.about))+'</p>':'')+sec(T.tasks,ul(L(v.tasks)))+sec(T.want,ul(L(v.want)))+sec(T.offer,ul(L(v.offer)))
    +'<div class="jb-apply" id="jb-ap">'+applyHtml+'</div>';
@@ -405,6 +421,7 @@ function use(list,failed){
   nEl.textContent=V.length;var chip=document.querySelector('.jb-chip.a');if(chip)chip.hidden=!V.length;
   buildTabs();buildFilters();
   $('jb-note').hidden=!usingSample;
+  $('jb-cnote').innerHTML=T.cn;$('jb-cnote').hidden=!V.some(function(v){return v.curated});
   if(failed){grid.removeAttribute('aria-busy');grid.innerHTML=emptyBox(T.empty,TX.err);cnt.textContent='';return}
   render();onScroll()}
 function useSample(){usingSample=true;use(SAMPLE.slice(),false)}

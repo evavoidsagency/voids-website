@@ -40,6 +40,7 @@ to contact@voids.agency instead of writing to Notion.
 ## Notion
 
 - Jobboard: HOME BASE > 09. Website & Jobboard > "VOIDS Vacatures". Status `Live` puts a vacancy online (cached about 5 minutes).
+- Curated vacancies (Soort `Gecureerd`, other companies' vacancies selected by VOIDS): follow [`CURATED_VACANCIES.md`](CURATED_VACANCIES.md); the opt-out mail is in [`CURATED_MAIL.md`](CURATED_MAIL.md). The API only shows them when all rules are met.
 - ATS: 05. Operations > Talent > ATS > "ATS Kandidaten". Column "Career pager" tracks the manual career pager process.
 
 ## Header, menu, footer, mobile
