@@ -27,6 +27,12 @@ const LOOKING_FOR: Record<string, string> = {
   board: "Bestuurs- of vrijwilligersrol",
   impact: "Impactwerk",
 };
+// Matters for work rights in the Netherlands (Notion column "Type student").
+const STUDENT_TYPES: Record<string, string> = {
+  nl: "Nederlandse student",
+  eu: "EU/EER-student",
+  noneu: "Niet-EU/EER-student",
+};
 const FIELDS: Record<string, string> = {
   bizdev: "Business Development",
   comms: "Communicatie",
@@ -191,6 +197,9 @@ export async function POST(request: Request) {
     if (birth && !isDate(birth)) throw new BadRequest("birth");
     if (str(data, "consent") !== "on") throw new BadRequest("consent");
 
+    const studentType = STUDENT_TYPES[str(data, "studenttype")];
+    if (!studentType) throw new BadRequest("studenttype");
+
     const looking = list(data, "looking").map((k) => LOOKING_FOR[k]).filter(Boolean);
     if (looking.length === 0) throw new BadRequest("looking");
     const fields = list(data, "field").map((k) => FIELDS[k]).filter(Boolean);
@@ -249,6 +258,7 @@ export async function POST(request: Request) {
         `Geboortedatum: ${birth || "-"}`,
         `Bachelor: ${bachelor}${master ? ` | Master: ${master}` : ""}`,
         `Onderwijsinstelling: ${school}`,
+        `Type student: ${studentType}`,
         `(Verwacht) afstudeerjaar: ${gradYear}`,
         `Uren per week: ${hours}`,
         `Gewenste startdatum: ${start}`,
@@ -292,6 +302,7 @@ export async function POST(request: Request) {
       Taal: { select: { name: lang } },
       Bachelor: { rich_text: rich(bachelor) },
       Onderwijsinstelling: { rich_text: rich(school) },
+      "Type student": { select: { name: studentType } },
       "Afstudeerjaar (verwacht)": { number: gradYear },
       "Uren per week": { number: hours },
       "Gewenste startdatum": { date: { start } },
