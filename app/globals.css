@@ -59,8 +59,8 @@
   --focus-ring: var(--voids-blue);
 
   /* --- Typography --- */
-  --font-display: var(--font-anton), "Arial Narrow", sans-serif;
-  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Anton", "Arial Narrow", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --fw-regular: 400;
   --fw-medium: 500;
