@@ -53,3 +53,7 @@ The header (with the mobile menu) and the footer are written into every page by 
 `<!--k-header-->` and `<!--k-footer-->` comments), so they are real HTML, not injected by JavaScript. Edit their text and links in
 `finalize.py` (`LABELS`, `nav_items`), not in the pages. The home page has its own header; `finalize.py` adds the burger, menu and footer
 to it and links `chrome.css`. Mobile-only styling lives in `public/site/mobile.css` (always linked last, so it wins over page styles).
+
+## FAQ at the end of a post
+
+A block with `h2: "Veelgestelde vragen"` (EN: "Frequently asked questions") turns every following `p` that starts with a question (text up to the first "? ") into a FAQ item: the question is shown bold on its own line, and genblog adds FAQPage structured data for Google. Format: `{ h2: "Veelgestelde vragen", p: "Vraag? Antwoord." }`, then `{ p: "Vraag? Antwoord." }` per question.

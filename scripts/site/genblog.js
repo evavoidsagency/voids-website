@@ -54,14 +54,19 @@ fs.writeFileSync(root+OUT+'/blog.html',head('Blog | VOIDS','blog')+`
 <script>(function(){var b=document.querySelectorAll('#bt button'),c=document.querySelectorAll('#bg .b-card');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.classList.toggle('on',y===x)});var f=x.getAttribute('data-f');c.forEach(function(k){var a=k.getAttribute('data-aud');k.style.display=(f==='alle'||a===f||a==='beide')?'':'none'})})})})();</script>
 `+foot);
 fs.mkdirSync(root+OUT+'/blog',{recursive:true});
-const valid=new Set(posts.map(p=>p.slug)),LINKS=new Map(),BODY=new Map(),INB={};
+const valid=new Set(posts.map(p=>p.slug)),LINKS=new Map(),BODY=new Map(),INB={},FAQS=new Map(),FAQ_H2=/^(Veelgestelde vragen|Frequently asked questions)$/i;
 for(const p of posts){const segs=[];p.body[LANG].forEach(b=>{if(b.p)segs.push(inl(esc(b.p)));if(b.ul)b.ul.forEach(li=>segs.push(inl(esc(li))))});
   const r=linkPost(segs,{lang:LANG,self:p.slug,pfx:PFX,valid,postAud:p.aud,inbound:INB});LINKS.set(p.slug,r.targets);let k=0;
-  BODY.set(p.slug,p.body[LANG].map(b=>{let h='';if(b.h2)h+=`<h2>${esc(b.h2)}</h2>`;if(b.p)h+=`<p>${r.blocks[k++]}</p>`;if(b.ul)h+=`<ul>${b.ul.map(()=>`<li>${r.blocks[k++]}</li>`).join('')}</ul>`;return h}).join('\n'));}
+  let faq=false;const FQ=[];
+  BODY.set(p.slug,p.body[LANG].map(b=>{let h='';if(b.h2){h+=`<h2>${esc(b.h2)}</h2>`;faq=FAQ_H2.test(b.h2)}
+    if(b.p){let x=r.blocks[k++];const q=faq&&b.p.indexOf('? ');
+      if(faq&&q>0){const xi=x.indexOf('? ');x=`<strong class="k-faq-q">${x.slice(0,xi+1)}</strong>${x.slice(xi+1)}`;FQ.push([b.p.slice(0,q+1),b.p.slice(q+2).replace(/\s*\[\d+\]/g,'')])}
+      h+=faq&&q>0?`<p class="k-faq">${x}</p>`:`<p>${x}</p>`;}if(b.ul)h+=`<ul>${b.ul.map(()=>`<li>${r.blocks[k++]}</li>`).join('')}</ul>`;return h}).join('\n'));FAQS.set(p.slug,FQ);}
 const REL=new Map();posts.forEach(p=>REL.set(p.slug,rel(p)));
 let n=0;
 for(const p of posts){
-  const body=BODY.get(p.slug);
+  const fq=FAQS.get(p.slug)||[];
+  const body=BODY.get(p.slug)+(fq.length?`\n<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',inLanguage:EN?'en-US':'nl-NL',mainEntity:fq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}).replace(/</g,'\\u003c')}</script>`:'');
   const [ct,cs]=CTA[p.aud];
   const srcHtml=(p.sources&&p.sources.length)?`<h2 style="margin-top:44px">${EN?'Sources':'Bronnen'}</h2><ol style="font-size:14.5px;line-height:1.6">${p.sources.map((x,i)=>`<li id="bron-${i+1}">${esc(x.publisher)}${x.year?' ('+esc(x.year)+')':''}: <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>, ${EN?'accessed':'geraadpleegd'} ${fmtD(x.accessed)}.</li>`).join('')}</ol>`:'';
   const intNote=p.commercialInterest?`<p style="font-size:13px;color:var(--muted);margin-top:22px">${EN?'Transparency: VOIDS connects working students with organisations and therefore has an interest in this topic. We back up facts with sources and connect research and trends to our own experience from practice.':'Transparantie: VOIDS bemiddelt tussen werkstudenten en organisaties en heeft dus een belang bij dit onderwerp. We onderbouwen feiten met bronnen en koppelen onderzoek en trends aan onze eigen ervaringen uit de praktijk.'}</p>`:'';

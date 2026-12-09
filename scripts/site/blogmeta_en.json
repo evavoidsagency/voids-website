@@ -1801,8 +1801,8 @@
  },
  {
   "slug": "motivatiebrief-werkstudent",
-  "title": "Working student cover letter: structure, tips, example",
-  "description": "How to write a cover letter for a working-student job: a five-part structure, example sentences and the mistakes recruiters see most often.",
+  "title": "Working student cover letter: structure and example",
+  "description": "Cover letter for a working-student job: the five-paragraph structure, a full example letter, an unsolicited version and tailoring it in 15 minutes.",
   "photo": "/photography/blog/motivatiebrief-werkstudent.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
@@ -1816,8 +1816,8 @@
  },
  {
   "slug": "cv-maken-als-student",
-  "title": "Student CV without work experience: tips and structure",
-  "description": "How do you write a strong student CV without much work experience? What belongs in it, how to describe a side job or association and what to leave out.",
+  "title": "Student CV without work experience: example and tips",
+  "description": "Writing a student CV without much work experience? An example CV section by section, strong bullet points, tips for international students and PDF layout.",
   "photo": "/photography/blog/cv-maken-als-student.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
@@ -1833,6 +1833,11 @@
     "publisher": "SEO Economisch Onderzoek"
    },
    {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
     "title": "Personal data of applicants",
     "url": "https://www.autoriteitpersoonsgegevens.nl/en/themes/employment-and-benefits/job-applications/personal-data-of-applicants",
     "publisher": "Autoriteit Persoonsgegevens"
@@ -1842,30 +1847,50 @@
  {
   "slug": "sollicitatiegesprek-werkstudent-voorbereiden",
   "title": "Working student interview: questions and preparation",
-  "description": "Interview for a working-student job? The questions to expect, how to answer with examples, what to say about pay and what to ask yourself.",
+  "description": "Working-student interview? Ten questions with an approach, a plan for the last 24 hours, a video call checklist and an example thank-you email.",
   "photo": "/photography/blog/sollicitatiegesprek-werkstudent-voorbereiden.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
   "sources": [
    {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
     "title": "Bedragen minimumloon 2026",
     "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
     "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Personal data of applicants",
+    "url": "https://www.autoriteitpersoonsgegevens.nl/en/themes/employment-and-benefits/job-applications/personal-data-of-applicants",
+    "publisher": "Autoriteit Persoonsgegevens"
    }
   ]
  },
  {
   "slug": "werkstudent-amsterdam",
   "title": "Working student Amsterdam: find a relevant student job",
-  "description": "Looking for a working-student job in Amsterdam? Where to look, what you earn, what applies to international students and how to find a role that fits.",
+  "description": "Seeking a working-student job in Amsterdam? Where the work is around UvA, VU and HvA, what you earn, rules for international students and a search plan.",
   "photo": "/photography/blog/werkstudent-amsterdam.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
   "sources": [
    {
-    "title": "Talent: community, jobboard en talentpool",
-    "url": "https://voids.agency/talent",
-    "publisher": "VOIDS"
+    "title": "UvA campus",
+    "url": "https://www.uva.nl/en/education/uva-campus",
+    "publisher": "Universiteit van Amsterdam"
+   },
+   {
+    "title": "De VU en Innovation District Zuidas",
+    "url": "https://vu.nl/nl/over-de-vu/meer-over/de-vu-en-innovatiedistrict-zuidas",
+    "publisher": "Vrije Universiteit Amsterdam"
+   },
+   {
+    "title": "Over de HvA",
+    "url": "https://www.hva.nl/over-de-hva",
+    "publisher": "Hogeschool van Amsterdam"
    },
    {
     "title": "Bedragen minimumloon 2026",
@@ -1876,13 +1901,18 @@
     "title": "Werkvergunning werkstudent",
     "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
     "publisher": "UWV"
+   },
+   {
+    "title": "Talent: community, jobboard en talentpool",
+    "url": "https://voids.agency/talent",
+    "publisher": "VOIDS"
    }
   ]
  },
  {
   "slug": "werkstudent-startup-of-corporate",
-  "title": "Working student at a startup or corporate: differences",
-  "description": "Becoming a working student at a startup, scale-up or corporate? The differences in responsibility, guidance, pace and CV value, and questions to ask.",
+  "title": "Working student at a startup, SME or corporate?",
+  "description": "Working student at a startup, scale-up, SME, impact organisation or corporate? Decision matrix, questions and warning signs per type, and CV value.",
   "photo": "/photography/blog/werkstudent-startup-of-corporate.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
@@ -1897,7 +1927,7 @@
  {
   "slug": "recruitmentbureau-werkstudenten-kiezen",
   "title": "Recruitment agency for working students: 8 questions",
-  "description": "Looking for a recruitment partner for working students? Eight questions on candidates, selection, costs, guarantees, employment and privacy.",
+  "description": "Choosing an agency for working students? Eight questions with strong and weak answers, a comparison list, red flags and tips for the intake.",
   "photo": "/photography/blog/recruitmentbureau-werkstudenten-kiezen.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
@@ -1926,13 +1956,18 @@
     "title": "Algemene voorwaarden",
     "url": "https://voids.agency/terms",
     "publisher": "VOIDS"
+   },
+   {
+    "title": "Community & jobboard",
+    "url": "https://voids.agency/companies/community-jobboard",
+    "publisher": "VOIDS"
    }
   ]
  },
  {
   "slug": "taken-voor-een-werkstudent",
   "title": "Tasks for a working student: examples per department",
-  "description": "Which tasks can you give a working student? Examples for marketing, sales, operations, finance, data and HR, and how to fit the work around studies.",
+  "description": "Which tasks suit a working student? Examples per team, a three-month plan for two roles, and how to write the role and fit it into 16 to 24 hours.",
   "photo": "/photography/blog/taken-voor-een-werkstudent.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
@@ -1947,15 +1982,534 @@
  {
   "slug": "werkstudenten-werven-amsterdam",
   "title": "Hiring working students in Amsterdam: employer tips",
-  "description": "Hiring a working student in Amsterdam? Where to recruit, what makes your vacancy stand out, what applies to international students and when best to start.",
+  "description": "Hiring a working student in Amsterdam? Recruit per campus, make your vacancy stand out, hire international students properly and select on potential.",
   "photo": "/photography/blog/werkstudenten-werven-amsterdam.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
   "sources": [
    {
-    "title": "Hoger onderwijs; ingeschrevenen, onderwijssoort, opleidingsfase en -vorm (tabel 85423NED)",
-    "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85423NED",
-    "publisher": "CBS StatLine"
+    "title": "UvA campus",
+    "url": "https://www.uva.nl/en/education/uva-campus",
+    "publisher": "Universiteit van Amsterdam"
+   },
+   {
+    "title": "Over de HvA",
+    "url": "https://www.hva.nl/over-de-hva",
+    "publisher": "Hogeschool van Amsterdam"
+   },
+   {
+    "title": "De VU en Innovation District Zuidas",
+    "url": "https://vu.nl/nl/over-de-vu/meer-over/de-vu-en-innovatiedistrict-zuidas",
+    "publisher": "Vrije Universiteit Amsterdam"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werving & selectie (incl. cases)",
+    "url": "https://voids.agency/companies/recruitment-selection",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Community & jobboard",
+    "url": "https://voids.agency/companies/community-jobboard",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Algemene voorwaarden",
+    "url": "https://voids.agency/terms",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "selecteren-op-potentie",
+  "title": "Selecting for potential: junior talent without experience",
+  "description": "Assessing a candidate without experience? An interview guide with six questions, a 1 to 5 scorecard, a fair short assignment and common mistakes.",
+  "photo": "/photography/blog/selecteren-op-potentie.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Scholieren voortgezet onderwijs werkten derde kwartaal 11 uur per week (met tabellen gebruikelijke arbeidsduur en top 3 beroepen)",
+    "url": "https://www.cbs.nl/nl-nl/nieuws/2023/49/scholieren-voortgezet-onderwijs-werkten-derde-kwartaal-11-uur-per-week",
+    "publisher": "CBS"
+   },
+   {
+    "title": "Birds of a Feather: Homophily in Social Networks (McPherson, Smith-Lovin & Cook), Annual Review of Sociology 27, 415-444",
+    "url": "https://doi.org/10.1146/annurev.soc.27.1.415",
+    "publisher": "Annual Review of Sociology"
+   },
+   {
+    "title": "Werving & selectie (incl. cases)",
+    "url": "https://voids.agency/companies/recruitment-selection",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudent-aansturen-planning",
+  "title": "Managing a working student: planning around studies",
+  "description": "How do you manage a working student? A sample week, a weekly check format, planning around exams, giving feedback and a handover document.",
+  "photo": "/photography/blog/werkstudent-aansturen-planning.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": []
+ },
+ {
+  "slug": "werkstudent-rotterdam",
+  "title": "Working student Rotterdam: find a relevant student job",
+  "description": "Working-student job in Rotterdam? From port to healthcare: which sectors hire students, what you earn, travel time and tips for international students.",
+  "photo": "/photography/blog/werkstudent-rotterdam.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Campus Woudestein",
+    "url": "https://www.eur.nl/campus/locaties/campus-woudestein",
+    "publisher": "Erasmus Universiteit Rotterdam"
+   },
+   {
+    "title": "Hogeschool Rotterdam (homepage: werken aan de opgaven van de Rotterdamse regio)",
+    "url": "https://www.hogeschoolrotterdam.nl/",
+    "publisher": "Hogeschool Rotterdam"
+   },
+   {
+    "title": "Over het Havenbedrijf",
+    "url": "https://www.portofrotterdam.com/nl/over-het-havenbedrijf",
+    "publisher": "Havenbedrijf Rotterdam"
+   },
+   {
+    "title": "Over de EUR (nieuwsbericht: Rotterdam en Delft bundelen krachten voor een toonaangevende innovatieregio)",
+    "url": "https://www.eur.nl/over-de-eur",
+    "publisher": "Erasmus Universiteit Rotterdam"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Talent: community, jobboard en talentpool",
+    "url": "https://voids.agency/talent",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudent-utrecht",
+  "title": "Working student Utrecht: find a relevant student job",
+  "description": "Working-student job in Utrecht? Openings at Utrecht Science Park and in the city, what you earn, commuting from the centre of the country and more tips.",
+  "photo": "/photography/blog/werkstudent-utrecht.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Cijfers en feiten",
+    "url": "https://www.uu.nl/organisatie/over-ons/cijfers-en-feiten",
+    "publisher": "Universiteit Utrecht"
+   },
+   {
+    "title": "Utrecht Science Park",
+    "url": "https://www.uu.nl/bachelors/algemene-informatie/informatie-voor-nederlandse-studenten/studeren-utrecht/utrecht-science-park",
+    "publisher": "Universiteit Utrecht"
+   },
+   {
+    "title": "Over HKU",
+    "url": "https://www.hku.nl/over-hku",
+    "publisher": "HKU"
+   },
+   {
+    "title": "Utrecht Science Park",
+    "url": "https://utrechtsciencepark.nl/en",
+    "publisher": "Utrecht Science Park"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Talent: community, jobboard en talentpool",
+    "url": "https://voids.agency/talent",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudenten-werven-rotterdam",
+  "title": "Hiring working students in Rotterdam: employer tips",
+  "description": "Hiring a working student in Rotterdam? Recruit at EUR and Hogeschool Rotterdam, make your location accessible, search the region and select smartly.",
+  "photo": "/photography/blog/werkstudenten-werven-rotterdam.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Over het Havenbedrijf",
+    "url": "https://www.portofrotterdam.com/nl/over-het-havenbedrijf",
+    "publisher": "Havenbedrijf Rotterdam"
+   },
+   {
+    "title": "Campus Woudestein",
+    "url": "https://www.eur.nl/campus/locaties/campus-woudestein",
+    "publisher": "Erasmus Universiteit Rotterdam"
+   },
+   {
+    "title": "Hogeschool Rotterdam (homepage: werken aan de opgaven van de Rotterdamse regio)",
+    "url": "https://www.hogeschoolrotterdam.nl/",
+    "publisher": "Hogeschool Rotterdam"
+   },
+   {
+    "title": "Over de EUR (nieuwsbericht: Rotterdam en Delft bundelen krachten voor een toonaangevende innovatieregio)",
+    "url": "https://www.eur.nl/over-de-eur",
+    "publisher": "Erasmus Universiteit Rotterdam"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werving & selectie (incl. cases)",
+    "url": "https://voids.agency/companies/recruitment-selection",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Community & jobboard",
+    "url": "https://voids.agency/companies/community-jobboard",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Algemene voorwaarden",
+    "url": "https://voids.agency/terms",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudenten-werven-utrecht",
+  "title": "Hiring working students in Utrecht: employer tips",
+  "description": "Hiring a working student in Utrecht? Recruit at UU, HU and HKU, plan around the Science Park, search all of central Netherlands and select smartly.",
+  "photo": "/photography/blog/werkstudenten-werven-utrecht.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Cijfers en feiten",
+    "url": "https://www.uu.nl/organisatie/over-ons/cijfers-en-feiten",
+    "publisher": "Universiteit Utrecht"
+   },
+   {
+    "title": "Utrecht Science Park",
+    "url": "https://www.uu.nl/bachelors/algemene-informatie/informatie-voor-nederlandse-studenten/studeren-utrecht/utrecht-science-park",
+    "publisher": "Universiteit Utrecht"
+   },
+   {
+    "title": "Over HKU",
+    "url": "https://www.hku.nl/over-hku",
+    "publisher": "HKU"
+   },
+   {
+    "title": "Utrecht Science Park",
+    "url": "https://utrechtsciencepark.nl/en",
+    "publisher": "Utrecht Science Park"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werving & selectie (incl. cases)",
+    "url": "https://voids.agency/companies/recruitment-selection",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Community & jobboard",
+    "url": "https://voids.agency/companies/community-jobboard",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Algemene voorwaarden",
+    "url": "https://voids.agency/terms",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudent-den-haag",
+  "title": "Working student The Hague: find a relevant role",
+  "description": "Looking for a working-student role in The Hague? Government and international organisations, English-speaking roles, pay, commuting and how to stand out.",
+  "photo": "/photography/blog/werkstudent-den-haag.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Universiteit Leiden in Den Haag",
+    "url": "https://www.universiteitleiden.nl/den-haag",
+    "publisher": "Universiteit Leiden"
+   },
+   {
+    "title": "Faciliteiten",
+    "url": "https://dehaagsehogeschool.nl/over-de-haagse/faciliteiten",
+    "publisher": "De Haagse Hogeschool"
+   },
+   {
+    "title": "Nederland gastland",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/internationale-organisaties-in-nederland/nederland-gastland",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Talent: community, jobboard en talentpool",
+    "url": "https://voids.agency/talent",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudenten-werven-den-haag",
+  "title": "Recruiting working students in The Hague: tips",
+  "description": "Hiring a working student in The Hague? How to stand out next to government and international organisations, recruit regionally and keep selection fast.",
+  "photo": "/photography/blog/werkstudenten-werven-den-haag.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Universiteit Leiden in Den Haag",
+    "url": "https://www.universiteitleiden.nl/den-haag",
+    "publisher": "Universiteit Leiden"
+   },
+   {
+    "title": "Faciliteiten",
+    "url": "https://dehaagsehogeschool.nl/over-de-haagse/faciliteiten",
+    "publisher": "De Haagse Hogeschool"
+   },
+   {
+    "title": "Nederland gastland",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/internationale-organisaties-in-nederland/nederland-gastland",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Community & jobboard",
+    "url": "https://voids.agency/companies/community-jobboard",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Werving & selectie (incl. cases)",
+    "url": "https://voids.agency/companies/recruitment-selection",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Algemene voorwaarden",
+    "url": "https://voids.agency/terms",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudent-leiden",
+  "title": "Working student Leiden: find a relevant student job",
+  "description": "Looking for a working-student role in Leiden? The Bio Science Park, research, education and care, work around practicals, your pay and jobs in the region.",
+  "photo": "/photography/blog/werkstudent-leiden.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Feiten en cijfers",
+    "url": "https://www.universiteitleiden.nl/over-ons/feiten-en-cijfers",
+    "publisher": "Universiteit Leiden"
+   },
+   {
+    "title": "Over ons",
+    "url": "https://www.hsleiden.nl/over-ons",
+    "publisher": "Hogeschool Leiden"
+   },
+   {
+    "title": "Leiden Bio Science Park",
+    "url": "https://leidenbiosciencepark.nl/",
+    "publisher": "Leiden Bio Science Park"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Talent: community, jobboard en talentpool",
+    "url": "https://voids.agency/talent",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudenten-werven-leiden",
+  "title": "Recruiting working students in Leiden: tips",
+  "description": "Hiring a working student in Leiden? Where to find candidates, how to recruit around the Bio Science Park and how to plan around practicals and exams.",
+  "photo": "/photography/blog/werkstudenten-werven-leiden.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Feiten en cijfers",
+    "url": "https://www.universiteitleiden.nl/over-ons/feiten-en-cijfers",
+    "publisher": "Universiteit Leiden"
+   },
+   {
+    "title": "Over ons",
+    "url": "https://www.hsleiden.nl/over-ons",
+    "publisher": "Hogeschool Leiden"
+   },
+   {
+    "title": "Leiden Bio Science Park",
+    "url": "https://leidenbiosciencepark.nl/",
+    "publisher": "Leiden Bio Science Park"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Community & jobboard",
+    "url": "https://voids.agency/companies/community-jobboard",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Werving & selectie (incl. cases)",
+    "url": "https://voids.agency/companies/recruitment-selection",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Algemene voorwaarden",
+    "url": "https://voids.agency/terms",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudent-delft",
+  "title": "Working student Delft: find a relevant tech job",
+  "description": "Looking for a working-student role in Delft? Tech startups, technical and other roles, project work, your pay and jobs in The Hague and Rotterdam.",
+  "photo": "/photography/blog/werkstudent-delft.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "More first-year students at TU Delft",
+    "url": "https://www.tudelft.nl/en/2026/tu-delft/more-first-year-students-at-tu-delft",
+    "publisher": "TU Delft"
+   },
+   {
+    "title": "Faciliteiten",
+    "url": "https://dehaagsehogeschool.nl/over-de-haagse/faciliteiten",
+    "publisher": "De Haagse Hogeschool"
+   },
+   {
+    "title": "YES!Delft",
+    "url": "https://www.yesdelft.com/",
+    "publisher": "YES!Delft"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Talent: community, jobboard en talentpool",
+    "url": "https://voids.agency/talent",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudenten-werven-delft",
+  "title": "Recruiting working students in Delft: tips",
+  "description": "Hiring a technical working student in Delft? How to write a vacancy for engineers, test skills fairly and choose the right contract.",
+  "photo": "/photography/blog/werkstudenten-werven-delft.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "More first-year students at TU Delft",
+    "url": "https://www.tudelft.nl/en/2026/tu-delft/more-first-year-students-at-tu-delft",
+    "publisher": "TU Delft"
+   },
+   {
+    "title": "Faciliteiten",
+    "url": "https://dehaagsehogeschool.nl/over-de-haagse/faciliteiten",
+    "publisher": "De Haagse Hogeschool"
+   },
+   {
+    "title": "YES!Delft",
+    "url": "https://www.yesdelft.com/",
+    "publisher": "YES!Delft"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
    },
    {
     "title": "Werkvergunning werkstudent",
@@ -1971,36 +2525,87 @@
     "title": "Werving & selectie (incl. cases)",
     "url": "https://voids.agency/companies/recruitment-selection",
     "publisher": "VOIDS"
-   }
-  ]
- },
- {
-  "slug": "selecteren-op-potentie",
-  "title": "Selecting for potential: junior talent without experience",
-  "description": "How do you assess a working student without work experience? Selecting for potential with fixed questions, concrete examples, a short task and a scorecard.",
-  "photo": "/photography/blog/selecteren-op-potentie.jpg",
-  "published": "2026-12-09",
-  "updated": "2026-12-09",
-  "sources": [
-   {
-    "title": "Scholieren voortgezet onderwijs werkten derde kwartaal 11 uur per week (met tabellen gebruikelijke arbeidsduur en top 3 beroepen)",
-    "url": "https://www.cbs.nl/nl-nl/nieuws/2023/49/scholieren-voortgezet-onderwijs-werkten-derde-kwartaal-11-uur-per-week",
-    "publisher": "CBS"
    },
    {
-    "title": "Werving & selectie (incl. cases)",
-    "url": "https://voids.agency/companies/recruitment-selection",
+    "title": "Algemene voorwaarden",
+    "url": "https://voids.agency/terms",
     "publisher": "VOIDS"
    }
   ]
  },
  {
-  "slug": "werkstudent-aansturen-planning",
-  "title": "Managing a working student: planning around studies",
-  "description": "How do you manage a working student who works two or three days? Tips on schedules, exam periods, handovers and weekly alignment so the work keeps moving.",
-  "photo": "/photography/blog/werkstudent-aansturen-planning.jpg",
+  "slug": "werkstudent-haarlem",
+  "title": "Working student Haarlem: find a relevant student job",
+  "description": "Looking for a working-student role in Haarlem? Working near home or near campus, applying to Haarlem companies, your pay and hybrid work with Amsterdam.",
+  "photo": "/photography/blog/werkstudent-haarlem.jpg",
   "published": "2026-12-09",
   "updated": "2026-12-09",
-  "sources": []
+  "sources": [
+   {
+    "title": "Informatica, Hogeschool Inholland (hbo-bachelor)",
+    "url": "https://www.studiekeuze123.nl/opleidingen/1637-informatica-hogeschool-inholland-hbo-bachelor",
+    "publisher": "Studiekeuze123"
+   },
+   {
+    "title": "Provinciehuis",
+    "url": "https://www.noord-holland.nl/Bestuur/Provinciehuis",
+    "publisher": "Provincie Noord-Holland"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Talent: community, jobboard en talentpool",
+    "url": "https://voids.agency/talent",
+    "publisher": "VOIDS"
+   }
+  ]
+ },
+ {
+  "slug": "werkstudenten-werven-haarlem",
+  "title": "Recruiting working students in Haarlem: tips",
+  "description": "Hiring a working student in Haarlem? How to reach students who live here but study elsewhere, use your location as an asset and plan around lecture days.",
+  "photo": "/photography/blog/werkstudenten-werven-haarlem.jpg",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "sources": [
+   {
+    "title": "Informatica, Hogeschool Inholland (hbo-bachelor)",
+    "url": "https://www.studiekeuze123.nl/opleidingen/1637-informatica-hogeschool-inholland-hbo-bachelor",
+    "publisher": "Studiekeuze123"
+   },
+   {
+    "title": "Bedragen minimumloon 2026",
+    "url": "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+    "publisher": "Rijksoverheid"
+   },
+   {
+    "title": "Werkvergunning werkstudent",
+    "url": "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+    "publisher": "UWV"
+   },
+   {
+    "title": "Community & jobboard",
+    "url": "https://voids.agency/companies/community-jobboard",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Werving & selectie (incl. cases)",
+    "url": "https://voids.agency/companies/recruitment-selection",
+    "publisher": "VOIDS"
+   },
+   {
+    "title": "Algemene voorwaarden",
+    "url": "https://voids.agency/terms",
+    "publisher": "VOIDS"
+   }
+  ]
  }
 ]

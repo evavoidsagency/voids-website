@@ -310,6 +310,12 @@ h1,h2,h3,.k-h1,.k-h2{text-wrap:balance}
 .k-lead,.im-intro,.ab-sub,.rs-top .k-lead,.sheet-head p{font-size:clamp(17px,1.25vw,19px);line-height:1.55;letter-spacing:-.011em;font-weight:400;color:var(--rd-ink);max-width:36em;text-wrap:balance}
 /* body */
 .k-p,.k-prose p,.ps-body p,.bn-card p,.pb-row p{font-size:clamp(15px,1.05vw,16.5px);line-height:1.65;letter-spacing:-.006em;color:var(--rd-ink);opacity:.86}
+/* lists in articles: same size, colour and rhythm as the paragraphs around them */
+.k-prose ul,.k-prose ol{font-size:clamp(15px,1.05vw,16.5px);line-height:1.65;letter-spacing:-.006em;color:var(--rd-ink);opacity:.86}
+/* source markers must not push lines apart */
+.k-prose sup{font-size:.7em;line-height:0;vertical-align:super}
+/* FAQ at the end of articles: the question on its own line, the answer below it */
+.k-prose .k-faq-q{display:block;font-weight:600;margin-bottom:4px}
 .k-head .k-lead{max-width:34em}
 /* small supporting text keeps comfortable contrast */
 .k-tile .k-p,.c-svc-card .k-p{opacity:1}
