@@ -17,7 +17,11 @@ The old React pages under `app/(nl)` and `app/en` are shadowed by those rewrites
    `"Dutch sentence": "English sentence"`). The script prints strings it could not translate; names, logos and
    a few attribute leftovers are expected, anything else needs a pair.
 3. **Blog** comes from `lib/content/blog-posts.ts`: `node scripts/site/genblog.js nl` and `node scripts/site/genblog.js en`
-   (writes `public/site/blog/*.html`, `public/site/en/blog/*.html`, the blog index and `blogmeta_*.json`).
+   (writes `public/site/blog/<slug>` and `public/site/en/blog/<slug>`, the blog index and `blogmeta_*.json`).
+   The site serves `<slug>.html`, so copy every generated `<slug>` file to `<slug>.html` before `finalize.py`.
+   Internal links between posts (in-text links and "Ook interessant") come from `bloglinks.js`: when you write
+   "ons artikel over …" / "our article on …" in a post, add that phrase to `REFS` there.
+   A post keeps its own photo when `photo` points to `/photography/blog/`; otherwise it gets one from the shared pool.
 4. **Finish with** `python3 scripts/site/finalize.py`: writes the static header, mobile menu and footer, title, meta description,
    canonical, hreflang, Open Graph, JSON-LD, links `mobile.css` last and puts a content-hash version on `kit.css` / `kit.js` into every page. Titles and descriptions come from `meta.json`
    (pages) and `blogmeta_*.json` (blog). Never edit the `<!--seo-->` block by hand.

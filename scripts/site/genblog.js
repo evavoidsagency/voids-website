@@ -9,7 +9,8 @@ const posts=m.exports.BLOG_POSTS;
 const MAR=[1,2,3,4,5,6,8,9,10,11].map(n=>'/photography/mariselle-'+n+'.jpg');
 const HG=['03','12','05','10','00','14','11','13','02','17','04','21','01','18','20','15','08','09','16','19','07'].map(n=>'/photography/hg-'+n+'.jpg');
 const POOL=[];for(let i=0;i<Math.max(MAR.length,HG.length);i++){if(HG[i])POOL.push(HG[i]);if(MAR[i])POOL.push(MAR[i]);}
-posts.forEach((p,i)=>{p.photo=POOL[i%POOL.length]});
+/* posts with their own photo in /photography/blog/ keep it; the rest get one from the pool */
+posts.forEach((p,i)=>{if(!String(p.photo).startsWith('/photography/blog/'))p.photo=POOL[i%POOL.length]});
 const PORT=['07','08','09','15','16','19','20'].map(n=>'/photography/hg-'+n+'.jpg');
 const POS={'hg-16':'50% 92%','hg-09':'50% 62%','hg-08':'50% 18%','hg-05':'50% 20%','hg-15':'50% 25%'};
 const posOf=ph=>{const k=ph.replace('/photography/','').replace('.jpg','');return POS[k]||(PORT.includes(ph)?'50% 30%':'50% 40%')};
@@ -41,7 +42,7 @@ const head=(t,nav)=>`<!doctype html><html lang="${LANG}"><head><meta charset="ut
 @media(max-width:960px){.b-grid,.b-rel{grid-template-columns:1fr}.b-art,.b-art-hero{grid-template-columns:1fr;gap:32px}.b-side{position:static}}
 </style></head><body data-nav="${nav}"><div id="k-header"></div>`;
 const foot='<div id="k-footer"></div><script src="/site/kit.js"></script></body></html>';
-const rel=(p)=>{const o=posts.filter(x=>x.slug!==p.slug);const same=o.filter(x=>x.aud===p.aud||x.aud==='beide'||p.aud==='beide');return same.slice(0,3)};
+const {linkPost,related}=require('./bloglinks');const rel=(p)=>related(p,posts,LINKS,6,INB);
 // list
 const filt=`<div class="k-tabs" id="bt"><button class="on" data-f="alle">${EN?'All':'Alle'}</button><button data-f="bedrijf">${AUD.bedrijf}</button><button data-f="talent">${AUD.talent}</button></div>`;
 fs.writeFileSync(path.join(__dirname,'blogmap_'+LANG+'.json'),JSON.stringify(posts.map(p=>({slug:p.slug,title:p.title[LANG],photo:p.photo,pos:posOf(p.photo),read:p.read?p.read[LANG]:'',aud:p.aud}))));
@@ -53,14 +54,19 @@ fs.writeFileSync(root+OUT+'/blog.html',head('Blog | VOIDS','blog')+`
 <script>(function(){var b=document.querySelectorAll('#bt button'),c=document.querySelectorAll('#bg .b-card');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.classList.toggle('on',y===x)});var f=x.getAttribute('data-f');c.forEach(function(k){var a=k.getAttribute('data-aud');k.style.display=(f==='alle'||a===f||a==='beide')?'':'none'})})})})();</script>
 `+foot);
 fs.mkdirSync(root+OUT+'/blog',{recursive:true});
+const valid=new Set(posts.map(p=>p.slug)),LINKS=new Map(),BODY=new Map(),INB={};
+for(const p of posts){const segs=[];p.body[LANG].forEach(b=>{if(b.p)segs.push(inl(esc(b.p)));if(b.ul)b.ul.forEach(li=>segs.push(inl(esc(li))))});
+  const r=linkPost(segs,{lang:LANG,self:p.slug,pfx:PFX,valid,postAud:p.aud,inbound:INB});LINKS.set(p.slug,r.targets);let k=0;
+  BODY.set(p.slug,p.body[LANG].map(b=>{let h='';if(b.h2)h+=`<h2>${esc(b.h2)}</h2>`;if(b.p)h+=`<p>${r.blocks[k++]}</p>`;if(b.ul)h+=`<ul>${b.ul.map(()=>`<li>${r.blocks[k++]}</li>`).join('')}</ul>`;return h}).join('\n'));}
+const REL=new Map();posts.forEach(p=>REL.set(p.slug,rel(p)));
 let n=0;
 for(const p of posts){
-  const body=p.body[LANG].map(b=>{let h='';if(b.h2)h+=`<h2>${esc(b.h2)}</h2>`;if(b.p)h+=`<p>${inl(esc(b.p))}</p>`;if(b.ul)h+=`<ul>${b.ul.map(li=>`<li>${inl(esc(li))}</li>`).join('')}</ul>`;return h}).join('\n');
+  const body=BODY.get(p.slug);
   const [ct,cs]=CTA[p.aud];
   const srcHtml=(p.sources&&p.sources.length)?`<h2 style="margin-top:44px">${EN?'Sources':'Bronnen'}</h2><ol style="font-size:14.5px;line-height:1.6">${p.sources.map((x,i)=>`<li id="bron-${i+1}">${esc(x.publisher)}${x.year?' ('+esc(x.year)+')':''}: <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>, ${EN?'accessed':'geraadpleegd'} ${fmtD(x.accessed)}.</li>`).join('')}</ol>`:'';
   const intNote=p.commercialInterest?`<p style="font-size:13px;color:var(--muted);margin-top:22px">${EN?'Transparency: VOIDS connects working students with organisations and therefore has an interest in this topic. We back up facts with sources and connect research and trends to our own experience from practice.':'Transparantie: VOIDS bemiddelt tussen werkstudenten en organisaties en heeft dus een belang bij dit onderwerp. We onderbouwen feiten met bronnen en koppelen onderzoek en trends aan onze eigen ervaringen uit de praktijk.'}</p>`:'';
   const dates=`<span style="margin-left:16px">${EN?'Published':'Gepubliceerd'} ${fmtD(p.published||'2026-08-09')}</span>${p.updated?`<span style="margin-left:16px">${EN?'Updated':'Bijgewerkt'} ${fmtD(p.updated)}</span>`:''}`;
-  const rl=rel(p).map(r=>`<a href="${PFX}/blog/${r.slug}"><img src="${r.photo}" alt=""><span>${esc(r.title[LANG])}</span></a>`).join('');
+  const rl=REL.get(p.slug).map(r=>`<a href="${PFX}/blog/${r.slug}"><img src="${r.photo}" alt=""><span>${esc(r.title[LANG])}</span></a>`).join('');
   const html=head(((p.metaTitle&&p.metaTitle[LANG])||p.title[LANG])+' | VOIDS','blog').replace('href="/site/kit.css"','href="/site/kit.css"')+`
 <section class="k-hero k-lav"><div class="k-wrap b-art-hero"><div><a class="k-go" href="${PFX}/blog" style="font-size:14px">${EN?'← Back to blog':'← Terug naar blog'}</a><div class="b-tags" style="margin-top:22px"><span class="b-tag${p.aud==='talent'?' sky':''}">${esc(p.tag[LANG])}</span><span class="b-tag">${AUD[p.aud]}</span><span class="k-muted" style="font-size:13px">${esc(p.read[LANG])}${dates}</span></div><h1 class="k-h2" style="margin-top:16px;font-size:clamp(26.6px,3.4vw,50px)">${esc(p.title[LANG].toUpperCase())}</h1><p class="k-lead" style="margin-top:18px">${esc(p.excerpt[LANG])}</p></div><div class="k-photo r54"><img src="${p.photo}" alt=""></div></div></section>
 <section class="k-sec tight k-beige"><div class="k-wrap"><div class="b-art"><article class="k-prose">${p.legalTopic?`<div class="k-note" style="margin-bottom:34px">${esc(LEGAL)}</div>`:''}${body}${srcHtml}${intNote}</article>

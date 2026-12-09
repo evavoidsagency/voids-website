@@ -6836,11 +6836,11 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Kun je naast je studie zoveel werken als je wilt?",
-          p: "DUO meldt dat je sinds 2020 onbeperkt mag bijverdienen zonder dat er een bijverdiengrens geldt voor je studiefinanciering [5]. Hoeveel uur haalbaar is naast je studie verschilt per persoon en per periode; daar bestaat geen vaste norm voor. Ben je een internationale student van buiten de EER, dan gelden aparte regels, zie ons artikel daarover. Over belasting en toeslagen lees je meer in ons artikel over studiefinanciering en werken.",
+          p: "DUO meldt dat je sinds 2020 onbeperkt mag bijverdienen zonder dat er een bijverdiengrens geldt voor je studiefinanciering [5]. Hoeveel uur haalbaar is naast je studie verschilt per persoon en per periode; daar bestaat geen vaste norm voor. Ben je een internationale student van buiten de EER, dan gelden aparte regels, zie ons artikel over werken als internationale student. Over belasting en toeslagen lees je meer in ons artikel over studiefinanciering en werken.",
         },
         {
           h2: "Hoe herken je een betrouwbare vacature?",
-          p: "De Fraudehelpdesk waarschuwt voor nepvacatures, vaak voor thuiswerk, waarbij je ongevraagd wordt benaderd, moet overstappen naar WhatsApp en eerst geld moet overmaken om taken te kunnen doen. Reageer niet op ongevraagde werkaanbiedingen en betaal niet voor werk waarvoor jij juist betaald moet worden [6]. Daarnaast mag een werkgever volgens de Autoriteit Persoonsgegevens in de sollicitatiefase geen kopie van je identiteitsbewijs en geen burgerservicenummer vragen; dat mag pas als je in dienst komt [7]. Meer over het herkennen van nepvacatures staat in ons artikel daarover.",
+          p: "De Fraudehelpdesk waarschuwt voor nepvacatures, vaak voor thuiswerk, waarbij je ongevraagd wordt benaderd, moet overstappen naar WhatsApp en eerst geld moet overmaken om taken te kunnen doen. Reageer niet op ongevraagde werkaanbiedingen en betaal niet voor werk waarvoor jij juist betaald moet worden [6]. Daarnaast mag een werkgever volgens de Autoriteit Persoonsgegevens in de sollicitatiefase geen kopie van je identiteitsbewijs en geen burgerservicenummer vragen; dat mag pas als je in dienst komt [7]. Meer over het herkennen ervan staat in ons artikel over nepvacatures.",
         },
         {
           h2: "Wat biedt VOIDS studenten?",
@@ -6867,11 +6867,11 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Can you work as much as you like next to your studies?",
-          p: "DUO states that since 2020 you may earn without limit, with no earnings ceiling affecting your student finance [5]. How many hours are feasible next to your studies differs per person and per period; there's no fixed norm. If you're an international student from outside the EEA, separate rules apply, see our article on that. Read more about tax and benefits in our article on student finance and working.",
+          p: "DUO states that since 2020 you may earn without limit, with no earnings ceiling affecting your student finance [5]. How many hours are feasible next to your studies differs per person and per period; there's no fixed norm. If you're an international student from outside the EEA, separate rules apply, see our article on working as an international student. Read more about tax and benefits in our article on student finance and working.",
         },
         {
           h2: "How do you recognise a reliable vacancy?",
-          p: "The Dutch Fraud Helpdesk warns about fake job ads, often for work from home, in which you're approached unasked, have to move to WhatsApp and must first transfer money to be able to do tasks. Don't respond to unsolicited job offers and don't pay for work for which you should be the one being paid [6]. In addition, according to the Dutch data protection authority, an employer may not ask for a copy of your identity document or your citizen service number during the application stage; that's only allowed once you start working there [7]. More on recognising fake job ads is in our article on that.",
+          p: "The Dutch Fraud Helpdesk warns about fake job ads, often for work from home, in which you're approached unasked, have to move to WhatsApp and must first transfer money to be able to do tasks. Don't respond to unsolicited job offers and don't pay for work for which you should be the one being paid [6]. In addition, according to the Dutch data protection authority, an employer may not ask for a copy of your identity document or your citizen service number during the application stage; that's only allowed once you start working there [7]. More on recognising them is in our article on fake job ads.",
         },
         {
           h2: "What does VOIDS offer students?",
@@ -7431,7 +7431,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Hoeveel uur mag je in totaal werken?",
-          p: "Heb je meerdere banen, dan geldt de Arbeidstijdenwet volgens de Rijksoverheid op al je werkzaamheden: je telt de werktijden bij elkaar op om na te gaan wat je werktijden en rusttijden moeten zijn [3]. De wet noemt voor werknemers van 18 jaar en ouder onder meer maximaal 12 uur per dienst en maximaal 60 uur per week, gemiddeld 55 uur over vier weken en gemiddeld 48 uur over zestien weken, en na een werkdag minimaal 11 aaneengesloten uren rust [4]. Voor jongeren onder de 18 gelden aparte, strengere regels [3]. Dat zijn wettelijke bovengrenzen, geen aanbevelingen voor wat verstandig is naast een studie. Ben je een internationale student van buiten de EER, dan gelden aparte urengrenzen; zie ons artikel daarover.",
+          p: "Heb je meerdere banen, dan geldt de Arbeidstijdenwet volgens de Rijksoverheid op al je werkzaamheden: je telt de werktijden bij elkaar op om na te gaan wat je werktijden en rusttijden moeten zijn [3]. De wet noemt voor werknemers van 18 jaar en ouder onder meer maximaal 12 uur per dienst en maximaal 60 uur per week, gemiddeld 55 uur over vier weken en gemiddeld 48 uur over zestien weken, en na een werkdag minimaal 11 aaneengesloten uren rust [4]. Voor jongeren onder de 18 gelden aparte, strengere regels [3]. Dat zijn wettelijke bovengrenzen, geen aanbevelingen voor wat verstandig is naast een studie. Ben je een internationale student van buiten de EER, dan gelden aparte urengrenzen; zie ons artikel over werken als internationale student.",
         },
         {
           h2: "Raakt een tweede baan je studiefinanciering?",
@@ -7462,7 +7462,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "How many hours may you work in total?",
-          p: "If you have several jobs, according to the Dutch government the Working Time Act applies to all your work: you add up the working times to work out what your working and rest times must be [3]. For employees aged 18 and over, the law sets, among other things, a maximum of 12 hours per shift and 60 hours per week, an average of 55 hours over four weeks and an average of 48 hours over sixteen weeks, and at least 11 consecutive hours of rest after a working day [4]. Separate, stricter rules apply to people under 18 [3]. These are statutory upper limits, not recommendations for what's sensible alongside a study. If you're an international student from outside the EEA, separate hour limits apply; see our article on that.",
+          p: "If you have several jobs, according to the Dutch government the Working Time Act applies to all your work: you add up the working times to work out what your working and rest times must be [3]. For employees aged 18 and over, the law sets, among other things, a maximum of 12 hours per shift and 60 hours per week, an average of 55 hours over four weeks and an average of 48 hours over sixteen weeks, and at least 11 consecutive hours of rest after a working day [4]. Separate, stricter rules apply to people under 18 [3]. These are statutory upper limits, not recommendations for what's sensible alongside a study. If you're an international student from outside the EEA, separate hour limits apply; see our article on working as an international student.",
         },
         {
           h2: "Does a second job affect your student finance?",
@@ -7962,6 +7962,1413 @@ export const BLOG_POSTS: BlogPost[] = [
             "Ask whether the student and pupil scheme applies to you and read the conditions at the Tax Administration",
             "Ask for your agreements in writing, including hours, hourly wage and arrangements around exams",
           ],
+        },
+      ],
+    },
+  },
+  // 54 ---------------------------------------------------------------------
+  {
+    slug: "motivatiebrief-werkstudent",
+    aud: "talent",
+    photo: "/photography/blog/motivatiebrief-werkstudent.jpg",
+    tag: { nl: "Solliciteren", en: "Applying" },
+    title: {
+      nl: "Motivatiebrief voor een werkstudentpositie: opbouw en voorbeeld",
+      en: "Cover letter for a working-student job: structure and example",
+    },
+    excerpt: {
+      nl: "Geen ervaring om op te scheppen? Hoeft ook niet. Zo bouw je een korte motivatiebrief op die laat zien wie je bent, hoe je werkt en waarom juist deze rol, met voorbeeldzinnen.",
+      en: "No experience to show off? You don't need it. How to build a short cover letter that shows who you are, how you work and why this role, with example sentences.",
+    },
+    read: { nl: "4 min", en: "4 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Motivatiebrief werkstudent: opbouw, tips en voorbeeld",
+      en: "Working student cover letter: structure, tips, example",
+    },
+    metaDescription: {
+      nl: "Zo schrijf je een motivatiebrief voor een werkstudentpositie: de opbouw in vijf alinea's, voorbeeldzinnen en de fouten die recruiters het vaakst zien.",
+      en: "How to write a cover letter for a working-student job: a five-part structure, example sentences and the mistakes recruiters see most often.",
+    },
+    keywords: {
+      nl: [
+        "motivatiebrief werkstudent",
+        "sollicitatiebrief student",
+        "motivatiebrief zonder werkervaring",
+        "motivatiebrief voorbeeld student",
+        "solliciteren als werkstudent",
+      ],
+      en: [
+        "working student cover letter",
+        "student cover letter Netherlands",
+        "cover letter no work experience",
+        "cover letter example student",
+        "apply working student job",
+      ],
+    },
+    sources: [
+      {
+        title: "Werving & selectie (incl. cases)",
+        publisher: "VOIDS",
+        url: "https://voids.agency/companies/recruitment-selection",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Een goede motivatiebrief voor een werkstudentpositie is kort, specifiek en gaat over de rol, niet over jezelf in het algemeen. Je laat in een paar alinea's zien waarom juist deze rol je trekt, met één of twee concrete voorbeelden van hoe je werkt, en je bent eerlijk over hoeveel uur je beschikbaar bent naast je studie. Meer ervaring heb je daar niet voor nodig: wat telt is dat iemand na het lezen denkt “die snapt wat we doen”.",
+        },
+        {
+          h2: "De opbouw in vijf alinea's",
+          ul: [
+            "Opening: begin niet met “Hierbij solliciteer ik naar…”. Begin met wat je aan deze rol of dit bedrijf trok, in één concrete zin.",
+            "Waarom deze rol: koppel de taken uit de vacature aan wat je studeert of wat je al deed. Noem één vak, project of onderwerp dat echt aansluit.",
+            "Bewijs: één situatie uit je studie, bijbaan, vereniging of vrijwilligerswerk die laat zien hoe je werkt. Wat was de situatie, wat deed jij en wat was het resultaat?",
+            "Wat je zoekt en je beschikbaarheid: hoeveel uur per week je kunt werken, welke dagen en hoe je met tentamenperiodes omgaat. Dat maakt het voor een werkgever makkelijk om ja te zeggen.",
+            "Afsluiting: kort en actief. Bijvoorbeeld dat je het graag in een gesprek toelicht, zonder overdreven beleefdheidsformules.",
+          ],
+        },
+        {
+          h2: "Voorbeeldzinnen die je kunt aanpassen",
+          ul: [
+            "Opening: “Toen ik jullie campagne over tweedehands kleding zag, wilde ik meteen weten hoe jullie die doelgroep zo goed bereiken. Daar wil ik aan meewerken.”",
+            "Waarom deze rol: “In mijn studie communicatie werk ik dit blok aan een onderzoek naar contentstrategie voor jonge doelgroepen; jullie rol sluit daar precies op aan.”",
+            "Bewijs: “Als penningmeester van mijn studievereniging heb ik de ledenadministratie overgezet naar een nieuw systeem. Dat kostte een maand uitzoekwerk, maar het scheelt het bestuur nu elke week tijd.”",
+            "Beschikbaarheid: “Ik kan 16 tot 20 uur per week werken, op maandag, dinsdag en vrijdag. In tentamenweken schuif ik graag uren naar de weken ervoor of erna.”",
+          ],
+        },
+        {
+          h2: "Hoe lang mag een motivatiebrief zijn?",
+          p: "Houd het op een halve tot hooguit één pagina. Recruiters lezen veel brieven achter elkaar; drie sterke alinea's zeggen meer dan een volle pagina algemene zinnen. Vraagt een vacature om een korte motivatie in een formulier, schrijf dan dezelfde opbouw in een paar zinnen.",
+        },
+        {
+          h2: "Fouten die we het vaakst zien",
+          ul: [
+            "Dezelfde brief voor elke vacature, met alleen de bedrijfsnaam aangepast",
+            "Bijvoeglijke naamwoorden zonder bewijs: “leergierig”, “gedreven”, “teamspeler”",
+            "Alleen vertellen wat het bedrijf jou oplevert, niet wat jij het bedrijf oplevert",
+            "Geen woord over uren en beschikbaarheid, terwijl dat voor een werkstudentpositie de eerste praktische vraag is",
+            "Je cv in lopende tekst herhalen in plaats van er één ding uit te lichten",
+          ],
+        },
+        {
+          h2: "Motivatiebrief of matchprofiel?",
+          p: "Een motivatiebrief schrijf je voor één vacature. Een matchprofiel beschrijft wie je bent en hoe je werkt, zodat een bureau of werkgever je ook voor rollen kan voordragen die je zelf nog niet kende. Bij VOIDS kijken we bij een match naar drijfveren, werkstijl en cultuur, niet alleen naar een lijst vaardigheden [1]. Hoe je zo'n profiel schrijft, lees je in ons artikel over een matchprofiel dat opvalt.",
+        },
+      ],
+      en: [
+        {
+          p: "A good cover letter for a working-student job is short, specific and about the role, not about you in general. In a few paragraphs you show why this particular role draws you, with one or two concrete examples of how you work, and you are honest about how many hours you're available next to your studies. You don't need more experience for that: what counts is that someone finishes reading and thinks “they get what we do”.",
+        },
+        {
+          h2: "The structure in five paragraphs",
+          ul: [
+            "Opening: don't start with “I hereby apply for…”. Start with what drew you to this role or company, in one concrete sentence.",
+            "Why this role: link the tasks in the vacancy to what you study or what you've already done. Name one course, project or topic that really fits.",
+            "Evidence: one situation from your studies, side job, association or volunteering that shows how you work. What was the situation, what did you do and what was the result?",
+            "What you're looking for and your availability: how many hours a week you can work, which days and how you handle exam periods. That makes it easy for an employer to say yes.",
+            "Closing: short and active. For example, that you'd be happy to explain more in a conversation, without over-the-top politeness.",
+          ],
+        },
+        {
+          h2: "Example sentences you can adapt",
+          ul: [
+            "Opening: “When I saw your campaign about second-hand clothing, I immediately wanted to know how you reach that audience so well. I'd like to help build that.”",
+            "Why this role: “In my communication studies I'm working this term on research into content strategy for young audiences; your role fits that exactly.”",
+            "Evidence: “As treasurer of my study association I moved the membership administration to a new system. It took a month of figuring things out, but it now saves the board time every week.”",
+            "Availability: “I can work 16 to 20 hours a week, on Mondays, Tuesdays and Fridays. In exam weeks I'm happy to move hours to the weeks before or after.”",
+          ],
+        },
+        {
+          h2: "How long should a cover letter be?",
+          p: "Keep it to half a page, one page at most. Recruiters read many letters in a row; three strong paragraphs say more than a full page of general sentences. If a vacancy asks for a short motivation in a form, use the same structure in a few sentences.",
+        },
+        {
+          h2: "Mistakes we see most often",
+          ul: [
+            "The same letter for every vacancy, with only the company name changed",
+            "Adjectives without evidence: “eager to learn”, “driven”, “team player”",
+            "Only describing what the company gives you, not what you give the company",
+            "Not a word about hours and availability, while for a working-student role that's the first practical question",
+            "Repeating your CV as running text instead of highlighting one thing from it",
+          ],
+        },
+        {
+          h2: "Cover letter or match profile?",
+          p: "You write a cover letter for one vacancy. A match profile describes who you are and how you work, so an agency or employer can also put you forward for roles you didn't know about yet. At VOIDS we look at drives, working style and culture when matching, not just a list of skills [1]. How to write such a profile is in our article on a match profile that stands out.",
+        },
+      ],
+    },
+  },
+  // 55 ---------------------------------------------------------------------
+  {
+    slug: "cv-maken-als-student",
+    aud: "talent",
+    photo: "/photography/blog/cv-maken-als-student.jpg",
+    tag: { nl: "Solliciteren", en: "Applying" },
+    title: {
+      nl: "Cv maken als student: zo vul je het zonder veel werkervaring",
+      en: "Writing a CV as a student: how to fill it without much work experience",
+    },
+    excerpt: {
+      nl: "Een leeg cv bestaat niet, alleen een cv dat de verkeerde dingen laat zien. Wat er als student in hoort, hoe je een bijbaan of vereniging sterk opschrijft en wat je beter weglaat.",
+      en: "There's no such thing as an empty CV, only one that shows the wrong things. What belongs in it as a student, how to write up a side job or association well and what to leave out.",
+    },
+    read: { nl: "4 min", en: "4 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Cv maken als student zonder werkervaring: tips en opbouw",
+      en: "Student CV without work experience: tips and structure",
+    },
+    metaDescription: {
+      nl: "Hoe maak je als student een sterk cv zonder veel werkervaring? Wat erin hoort, hoe je een bijbaan of vereniging opschrijft en wat je weglaat.",
+      en: "How do you write a strong student CV without much work experience? What belongs in it, how to describe a side job or association and what to leave out.",
+    },
+    keywords: {
+      nl: [
+        "cv maken student",
+        "cv zonder werkervaring",
+        "cv werkstudent",
+        "cv tips student",
+        "bijbaan op cv",
+        "nevenactiviteiten cv",
+      ],
+      en: [
+        "student CV Netherlands",
+        "CV without work experience",
+        "working student CV",
+        "CV tips student",
+        "side job on CV",
+        "extracurricular activities CV",
+      ],
+    },
+    sources: [
+      {
+        title: "Scholieren voortgezet onderwijs werkten derde kwartaal 11 uur per week (met tabellen gebruikelijke arbeidsduur en top 3 beroepen)",
+        publisher: "CBS",
+        url: "https://www.cbs.nl/nl-nl/nieuws/2023/49/scholieren-voortgezet-onderwijs-werkten-derde-kwartaal-11-uur-per-week",
+        year: "2023",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Studie & Werk HO: de arbeidsmarktpositie van hbo- en wo-alumni (Bussink, Van der Ven & Klinker, in opdracht van EW Magazine)",
+        publisher: "SEO Economisch Onderzoek",
+        url: "https://www.seo.nl/wp-content/uploads/2023/07/2023-74-Studie-Werk-HO.pdf",
+        year: "2023",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Personal data of applicants",
+        publisher: "Autoriteit Persoonsgegevens",
+        url: "https://www.autoriteitpersoonsgegevens.nl/en/themes/employment-and-benefits/job-applications/personal-data-of-applicants",
+        year: "2025",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Als student maak je een sterk cv door niet alleen op te sommen wát je deed, maar te laten zien wat je daarin leerde en bereikte. Je opleiding, projecten, bijbaan, vereniging en vrijwilligerswerk tellen allemaal mee. Werkende hbo- en wo-studenten werkten in het derde kwartaal van 2023 het vaakst in de detailhandel, de horeca of als vakkenvuller [1]; dat is dus heel normaal, en het zegt meer over je dan je denkt als je het goed opschrijft.",
+        },
+        {
+          h2: "Wat hoort er op een studenten-cv?",
+          ul: [
+            "Contactgegevens: naam, telefoonnummer, e-mailadres, woonplaats en eventueel je LinkedIn-profiel.",
+            "Een korte profieltekst van twee of drie zinnen: wat je studeert, wat je zoekt en wat je typeert, met één concreet detail.",
+            "Opleiding: studie, instelling, verwachte afstudeerdatum en de vakken of projecten die bij de rol passen.",
+            "Werkervaring: ook je bijbaan, met per functie twee of drie punten over wat je deed en wat het opleverde.",
+            "Nevenactiviteiten: bestuur, commissie, sport, vrijwilligerswerk of een eigen project.",
+            "Vaardigheden en talen: concreet (“Excel: draaitabellen en verticaal zoeken”) in plaats van algemeen (“goed met computers”).",
+            "Beschikbaarheid: hoeveel uur per week en vanaf wanneer. Voor een werkstudentpositie is dat vaak de eerste vraag.",
+          ],
+        },
+        {
+          h2: "Zo schrijf je een bijbaan sterk op",
+          p: "Uit onderzoek van SEO Economisch Onderzoek blijkt dat afgestudeerden met een bijbaan in een relevante sector gemiddeld sneller een eerste substantiële baan vonden [2]. Maar ook een bijbaan buiten je vakgebied laat zien hoe je werkt. Vergelijk “Medewerker bediening” met “Verantwoordelijk voor het inwerken van nieuwe collega's; op drukke avonden coördineerde ik zes tafels tegelijk”. Begin elk punt met een werkwoord, maak het concreet en noem waar het kan een getal of resultaat.",
+        },
+        {
+          h2: "Een vereniging of project telt ook",
+          p: "Bestuurswerk, een commissie of een project dat je zelf opzette, laat verantwoordelijkheid zien. Schrijf het op zoals werkervaring: wat was je rol, wat heb je georganiseerd of verbeterd, en voor hoeveel mensen? Een studieproject waarin je met een echte opdrachtgever werkte, kan onder werkervaring of onder opleiding, zolang de inhoud concreet is.",
+        },
+        {
+          h2: "Wat laat je beter weg?",
+          ul: [
+            "Je burgerservicenummer en een kopie van je identiteitsbewijs. Volgens de Autoriteit Persoonsgegevens mag een werkgever daar in de sollicitatiefase ook niet om vragen; pas als je in dienst komt [3].",
+            "Lijsten met eigenschappen zonder voorbeeld",
+            "Een volledige lijst met alle vakken die je ooit volgde; kies wat relevant is",
+            "Middelbareschooldetails als je al een tijd studeert, tenzij ze iets toevoegen",
+          ],
+        },
+        {
+          h2: "Opmaak en lengte",
+          p: "Eén pagina is voor de meeste studenten genoeg. Kies een rustige opmaak, zet het meest recente bovenaan en sla het op als pdf met je naam in de bestandsnaam. Een foto, geboortedatum en nationaliteit zijn niet verplicht; laat ze weg als ze niets toevoegen voor de rol. Pas je profieltekst en de volgorde van je punten aan per vacature; de rest kan meestal blijven staan.",
+        },
+        {
+          h2: "Klaar? Gebruik het",
+          p: "Een cv is je startpunt, niet je hele verhaal. Combineer het met een korte motivatiebrief of een matchprofiel en laat in een gesprek zien hoe je denkt. Daarover lees je meer in onze artikelen over de motivatiebrief en over werkstudent worden zonder ervaring.",
+        },
+      ],
+      en: [
+        {
+          p: "As a student you make a strong CV by not just listing what you did, but showing what you learned and achieved. Your studies, projects, side job, association and volunteering all count. Working higher-education students in the third quarter of 2023 most often worked in retail, hospitality or as shelf stockers [1]; that's completely normal, and it says more about you than you think if you write it up well.",
+        },
+        {
+          h2: "What belongs on a student CV?",
+          ul: [
+            "Contact details: name, phone number, email address, city and possibly your LinkedIn profile.",
+            "A short profile of two or three sentences: what you study, what you're looking for and what characterises you, with one concrete detail.",
+            "Education: programme, institution, expected graduation date and the courses or projects that fit the role.",
+            "Work experience: your side job too, with two or three points per role about what you did and what it achieved.",
+            "Extracurricular activities: board, committee, sport, volunteering or a project of your own.",
+            "Skills and languages: concrete (“Excel: pivot tables and VLOOKUP”) rather than general (“good with computers”).",
+            "Availability: how many hours a week and from when. For a working-student role that's often the first question.",
+          ],
+        },
+        {
+          h2: "How to write up a side job well",
+          p: "Research by SEO Economic Research found that graduates with a side job in a relevant sector found a first substantial job faster on average [2]. But a side job outside your field also shows how you work. Compare “Waiting staff” with “Responsible for training new colleagues; on busy evenings I coordinated six tables at once”. Start each point with a verb, keep it concrete and mention a number or result where you can.",
+        },
+        {
+          h2: "An association or project counts too",
+          p: "Board work, a committee or a project you set up yourself shows responsibility. Write it up like work experience: what was your role, what did you organise or improve, and for how many people? A study project with a real client can go under work experience or education, as long as the content is concrete.",
+        },
+        {
+          h2: "What should you leave out?",
+          ul: [
+            "Your citizen service number and a copy of your identity document. According to the Dutch data protection authority, an employer may not ask for these during the application stage either; only once you start working there [3].",
+            "Lists of traits without an example",
+            "A complete list of every course you ever took; choose what's relevant",
+            "Secondary-school details if you've been studying for a while, unless they add something",
+          ],
+        },
+        {
+          h2: "Layout and length",
+          p: "One page is enough for most students. Choose a calm layout, put the most recent things at the top and save it as a PDF with your name in the file name. A photo, date of birth and nationality aren't required; leave them out if they add nothing for the role. Adapt your profile text and the order of your points per vacancy; the rest can usually stay.",
+        },
+        {
+          h2: "Done? Use it",
+          p: "A CV is your starting point, not your whole story. Combine it with a short cover letter or a match profile and show how you think in an interview. Read more in our articles on the cover letter and on becoming a working student without experience.",
+        },
+      ],
+    },
+  },
+  // 56 ---------------------------------------------------------------------
+  {
+    slug: "sollicitatiegesprek-werkstudent-voorbereiden",
+    aud: "talent",
+    photo: "/photography/blog/sollicitatiegesprek-werkstudent-voorbereiden.jpg",
+    tag: { nl: "Solliciteren", en: "Applying" },
+    title: {
+      nl: "Sollicitatiegesprek als werkstudent: vragen en voorbereiding",
+      en: "Working-student job interview: questions and preparation",
+    },
+    excerpt: {
+      nl: "De vragen die je bijna zeker krijgt, hoe je ze beantwoordt zonder ingestudeerd te klinken, wat je zegt over salaris en welke vragen jij zelf stelt.",
+      en: "The questions you'll almost certainly get, how to answer them without sounding rehearsed, what to say about pay and which questions you ask yourself.",
+    },
+    read: { nl: "4 min", en: "4 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Sollicitatiegesprek werkstudent: vragen en voorbereiding",
+      en: "Working student interview: questions and preparation",
+    },
+    metaDescription: {
+      nl: "Sollicitatiegesprek als werkstudent? De vragen die je kunt verwachten, antwoorden met voorbeelden, wat je zegt over salaris en wat je zelf vraagt.",
+      en: "Interview for a working-student job? The questions to expect, how to answer with examples, what to say about pay and what to ask yourself.",
+    },
+    keywords: {
+      nl: [
+        "sollicitatiegesprek werkstudent",
+        "sollicitatiegesprek voorbereiden student",
+        "sollicitatievragen student",
+        "salarisverwachting werkstudent",
+        "vragen stellen sollicitatiegesprek",
+        "STAR-methode",
+      ],
+      en: [
+        "working student interview",
+        "prepare job interview student",
+        "interview questions student Netherlands",
+        "salary expectations working student",
+        "questions to ask in an interview",
+        "STAR method",
+      ],
+    },
+    sources: [
+      {
+        title: "Bedragen minimumloon 2026",
+        publisher: "Rijksoverheid",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+        year: "2026",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Een sollicitatiegesprek voor een werkstudentpositie draait meestal om drie vragen: snap je wat de rol inhoudt, hoe werk je, en is het praktisch haalbaar naast je studie? Bereid je voor met twee of drie concrete voorbeelden uit je studie, bijbaan of vereniging, een helder antwoord over je beschikbaarheid en een paar eigen vragen. Dan hoef je niets uit je hoofd te leren.",
+        },
+        {
+          h2: "Vragen die je bijna zeker krijgt",
+          ul: [
+            "“Vertel eens wat over jezelf.” Houd het bij twee minuten: wat je studeert, wat je energie geeft en waarom deze rol daar nu bij past.",
+            "“Waarom deze rol, en waarom bij ons?” Noem iets specifieks dat je over het bedrijf hebt gelezen of gezien, en koppel het aan wat je wilt leren.",
+            "“Hoe combineer je dit met je studie?” Noem het aantal uur, je vaste dagen en hoe je met tentamenperiodes omgaat. Een concreet voorstel stelt gerust.",
+            "“Vertel over een situatie waarin iets misging.” Kies een echt voorbeeld en focus op wat je deed en wat je ervan leerde.",
+            "“Wat wil je over een jaar kunnen?” Hier mag je ambitie laten zien; het helpt een werkgever om te zien of de rol meegroeit.",
+          ],
+        },
+        {
+          h2: "Antwoorden met voorbeelden: de STAR-methode",
+          p: "Bij vragen naar hoe je werkt, helpt de STAR-opbouw: Situatie, Taak, Actie, Resultaat. Bijvoorbeeld: in je bijbaan viel een collega uit (situatie), de zaterdag moest toch draaien (taak), jij hebt het rooster omgegooid en twee mensen ingewerkt (actie), en de dag liep zonder klachten (resultaat). Bereid twee of drie van zulke verhalen voor; je kunt ze voor meerdere vragen gebruiken.",
+        },
+        {
+          h2: "Wat zeg je over salaris?",
+          p: "Zoek vooraf uit wat redelijk is. Per 1 juli 2026 is het wettelijk minimumloon € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor 15 tot en met 20 jaar [1]; daaronder mag een werkgever niet gaan. Vraagt men naar je verwachting, noem dan een bandbreedte en vraag welke ruimte er is. Meer achtergrond staat in onze artikelen over het minimumloon en over wat een werkstudent gemiddeld verdient.",
+        },
+        {
+          h2: "Vragen die jij stelt",
+          ul: [
+            "Wie wordt mijn aanspreekpunt, en hoe vaak spreken we elkaar?",
+            "Hoe ziet een gewone werkweek eruit voor deze rol?",
+            "Hoe gaan jullie om met tentamenperiodes en vakanties?",
+            "Wat moet ik na drie maanden kunnen of hebben gedaan?",
+            "Welk contract, hoeveel uur per week en wat is het uurloon?",
+          ],
+        },
+        {
+          h2: "Online of op kantoor",
+          p: "Bij een online gesprek: test je camera en verbinding vooraf, zorg voor een rustige plek en houd je cv en de vacature open in een ander venster. Op kantoor: plan je reis met wat marge en neem je vragen op papier mee. In beide gevallen mag je best even pauzeren om na te denken; dat komt eerder doordacht over dan onzeker.",
+        },
+        {
+          h2: "Krijg je een vraag die niet mag?",
+          p: "Een werkgever mag niet alles vragen, bijvoorbeeld naar je gezondheid of je plannen voor een gezin. Welke vragen wel en niet mogen en hoe je daarop reageert, lees je in ons artikel over welke vragen een werkgever mag stellen.",
+        },
+      ],
+      en: [
+        {
+          p: "An interview for a working-student role usually comes down to three questions: do you understand what the role involves, how do you work, and is it practically feasible next to your studies? Prepare two or three concrete examples from your studies, side job or association, a clear answer about your availability and a few questions of your own. Then there's nothing to memorise.",
+        },
+        {
+          h2: "Questions you'll almost certainly get",
+          ul: [
+            "“Tell me something about yourself.” Keep it to two minutes: what you study, what gives you energy and why this role fits that right now.",
+            "“Why this role, and why with us?” Mention something specific you've read or seen about the company, and link it to what you want to learn.",
+            "“How will you combine this with your studies?” Name the number of hours, your fixed days and how you handle exam periods. A concrete proposal reassures.",
+            "“Tell me about a situation where something went wrong.” Choose a real example and focus on what you did and what you learned from it.",
+            "“What do you want to be able to do a year from now?” This is where you can show ambition; it helps an employer see whether the role can grow with you.",
+          ],
+        },
+        {
+          h2: "Answering with examples: the STAR method",
+          p: "For questions about how you work, the STAR structure helps: Situation, Task, Action, Result. For example: at your side job a colleague called in sick (situation), Saturday still had to run (task), you reworked the schedule and trained two people (action), and the day ran without complaints (result). Prepare two or three such stories; you can use them for several questions.",
+        },
+        {
+          h2: "What do you say about pay?",
+          p: "Find out in advance what's reasonable. As of 1 July 2026 the statutory minimum wage is € 14.99 gross per hour from age 21, with lower amounts for ages 15 to 20 [1]; an employer may not go below that. If you're asked about your expectations, give a range and ask how much room there is. More background is in our articles on the minimum wage and on what a working student earns on average.",
+        },
+        {
+          h2: "Questions you ask",
+          ul: [
+            "Who will be my point of contact, and how often will we talk?",
+            "What does a normal working week look like in this role?",
+            "How do you handle exam periods and holidays?",
+            "What should I be able to do, or have done, after three months?",
+            "Which contract, how many hours a week and what is the hourly wage?",
+          ],
+        },
+        {
+          h2: "Online or at the office",
+          p: "For an online interview: test your camera and connection beforehand, find a quiet spot and keep your CV and the vacancy open in another window. At the office: plan your journey with some margin and bring your questions on paper. In both cases it's fine to pause briefly to think; that comes across as thoughtful rather than unsure.",
+        },
+        {
+          h2: "Asked a question that isn't allowed?",
+          p: "An employer may not ask everything, for example about your health or your plans for a family. Which questions are and aren't allowed and how to respond is in our article on which questions an employer may ask.",
+        },
+      ],
+    },
+  },
+  // 57 ---------------------------------------------------------------------
+  {
+    slug: "werkstudent-amsterdam",
+    aud: "talent",
+    commercialInterest: true,
+    photo: "/photography/blog/werkstudent-amsterdam.jpg",
+    tag: { nl: "Gids", en: "Guide" },
+    title: {
+      nl: "Werkstudent in Amsterdam: zo vind je een relevante baan in de stad",
+      en: "Working student in Amsterdam: how to find a relevant job in the city",
+    },
+    excerpt: {
+      nl: "Van startup tot corporate: in Amsterdam zoeken veel bedrijven junior talent. Waar je zoekt, waar je op let als internationale student en wat je mag verwachten qua salaris en uren.",
+      en: "From startups to corporates: many Amsterdam companies are looking for junior talent. Where to look, what to watch as an international student and what to expect for pay and hours.",
+    },
+    read: { nl: "3 min", en: "3 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Werkstudent Amsterdam: relevante bijbaan vinden",
+      en: "Working student Amsterdam: find a relevant student job",
+    },
+    metaDescription: {
+      nl: "Werkstudentpositie zoeken in Amsterdam? Waar je zoekt, wat je verdient, wat geldt voor internationale studenten en hoe je een rol vindt die past.",
+      en: "Looking for a working-student job in Amsterdam? Where to look, what you earn, what applies to international students and how to find a role that fits.",
+    },
+    keywords: {
+      nl: [
+        "werkstudent Amsterdam",
+        "bijbaan Amsterdam student",
+        "werkstudent vacatures Amsterdam",
+        "relevante bijbaan Amsterdam",
+        "werken bij startup Amsterdam student",
+        "student job Amsterdam",
+      ],
+      en: [
+        "working student Amsterdam",
+        "student job Amsterdam",
+        "part-time job Amsterdam student",
+        "English speaking student job Amsterdam",
+        "startup job Amsterdam student",
+      ],
+    },
+    sources: [
+      {
+        title: "Talent: community, jobboard en talentpool",
+        publisher: "VOIDS",
+        url: "https://voids.agency/talent",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Bedragen minimumloon 2026",
+        publisher: "Rijksoverheid",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+        year: "2026",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Werkvergunning werkstudent",
+        publisher: "UWV",
+        url: "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "In Amsterdam vind je een relevante werkstudentpositie door verder te kijken dan de grote vacaturesites: veel startups, scale-ups, impactorganisaties en mkb-bedrijven werven via hun netwerk, via communities of via een bureau. Bepaal eerst welk soort werk je zoekt en hoeveel uur je kunt, zoek dan in meerdere kanalen tegelijk en vraag vóór je tekent naar uurloon, uren en flexibiliteit rond tentamens. In een stad waar huur en levensonderhoud flink oplopen, is een betaalde rol die ook nog bij je studie past geen luxe.",
+        },
+        {
+          h2: "Waar zoek je in Amsterdam?",
+          ul: [
+            "Het career-centrum of stagebureau van je universiteit of hogeschool, en de vacaturebank van je studievereniging.",
+            "Communities en jobboards voor studenten. VOIDS zit in Amsterdam, deelt via een WhatsApp-community wekelijks passende vacatures, heeft een jobboard en een talentpool waarin we je proactief matchen [1].",
+            "Bedrijven zelf: veel jonge bedrijven hebben geen vaste vacature, maar staan open voor een goede open sollicitatie.",
+            "Je netwerk: docenten, oud-studiegenoten en evenementen op de campus of bij bedrijven in de stad.",
+          ],
+        },
+        {
+          h2: "Welke rollen zijn er?",
+          p: "Werkstudentrollen bij Amsterdamse bedrijven liggen vaak in marketing en content, sales en business development, operations, data en onderzoek, en HR en recruitment. Bij een startup of scale-up krijg je meestal snel verantwoordelijkheid; bij een grotere organisatie meer structuur en begeleiding. Welke kant jou past, lees je in ons artikel over werkstudent bij een startup of een corporate.",
+        },
+        {
+          h2: "Wat verdien je?",
+          p: "De wettelijke ondergrens geldt overal hetzelfde: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor 15 tot en met 20 jaar [2]. Veel werkgevers betalen meer, afhankelijk van de rol en je studiefase. Vraag altijd naar het uurloon en of er een reiskostenvergoeding is; hoe dat zit, staat in ons artikel over reiskosten voor werkstudenten.",
+        },
+        {
+          h2: "Internationale student in Amsterdam?",
+          p: "Veel Amsterdamse bedrijven werken in het Engels, dus er zijn rollen waarvoor Nederlands geen eis is. Kom je van buiten de EER, dan heeft je werkgever een tewerkstellingsvergunning nodig en mag je volgens UWV maximaal 16 uur per week werken, of fulltime in juni, juli en augustus [3]. Kom je uit de EER of Zwitserland, dan heb je geen werkvergunning nodig. Meer staat in ons artikel over werken als internationale student.",
+        },
+        {
+          h2: "Hybride werken en reistijd",
+          p: "In Amsterdam is reistijd tussen campus, huis en kantoor vaak een praktische factor. Vraag hoeveel dagen per week je op kantoor wordt verwacht en of je dagen kunt afstemmen op je collegerooster. Een vaste kantoordag in de week helpt meestal om snel ingewerkt te raken.",
+        },
+        {
+          h2: "Meedoen met VOIDS",
+          p: "Volgens onze website is meedoen voor studenten en starters altijd gratis: bedrijven betalen voor plaatsingen. We delen je profiel alleen met een werkgever als er een concrete match is [1].",
+        },
+      ],
+      en: [
+        {
+          p: "In Amsterdam you find a relevant working-student role by looking beyond the big job sites: many startups, scale-ups, impact organisations and SMEs recruit through their network, through communities or through an agency. First decide what kind of work you're after and how many hours you can do, then search several channels at once and, before you sign, ask about the hourly wage, the hours and flexibility around exams. In a city where rent and living costs keep rising, a paid role that also fits your studies is no luxury.",
+        },
+        {
+          h2: "Where to look in Amsterdam",
+          ul: [
+            "The career centre or internship office of your university or university of applied sciences, and your study association's vacancy board.",
+            "Communities and job boards for students. VOIDS is based in Amsterdam, shares suitable vacancies every week in a WhatsApp community, has a job board and a talent pool in which we match you proactively [1].",
+            "Companies themselves: many young companies have no open vacancy but are open to a good unsolicited application.",
+            "Your network: lecturers, former classmates and events on campus or at companies in the city.",
+          ],
+        },
+        {
+          h2: "What kinds of roles are there?",
+          p: "Working-student roles at Amsterdam companies are often in marketing and content, sales and business development, operations, data and research, and HR and recruitment. At a startup or scale-up you usually get responsibility quickly; at a larger organisation more structure and guidance. Which side suits you is in our article on being a working student at a startup or a corporate.",
+        },
+        {
+          h2: "What do you earn?",
+          p: "The legal floor is the same everywhere: as of 1 July 2026, € 14.99 gross per hour from age 21, with lower amounts for ages 15 to 20 [2]. Many employers pay more, depending on the role and your stage of study. Always ask about the hourly wage and whether there's a travel allowance; how that works is in our article on travel expenses for working students.",
+        },
+        {
+          h2: "International student in Amsterdam?",
+          p: "Many Amsterdam companies work in English, so there are roles where Dutch isn't required. If you're from outside the EEA, your employer needs an employment permit and according to UWV you may work at most 16 hours a week, or full-time in June, July and August [3]. If you're from the EEA or Switzerland, you don't need a work permit. More is in our article on working as an international student.",
+        },
+        {
+          h2: "Hybrid work and travel time",
+          p: "In Amsterdam, travel time between campus, home and office is often a practical factor. Ask how many days a week you're expected at the office and whether you can align days with your lecture schedule. One fixed office day a week usually helps you settle in quickly.",
+        },
+        {
+          h2: "Join VOIDS",
+          p: "According to our website, taking part is always free for students and starters: companies pay for placements. We only share your profile with an employer if there's a concrete match [1].",
+        },
+      ],
+    },
+  },
+  // 58 ---------------------------------------------------------------------
+  {
+    slug: "werkstudent-startup-of-corporate",
+    aud: "talent",
+    commercialInterest: true,
+    photo: "/photography/blog/werkstudent-startup-of-corporate.jpg",
+    tag: { nl: "Carrière", en: "Career" },
+    title: {
+      nl: "Werkstudent bij een startup of een corporate: wat past bij jou?",
+      en: "Working student at a startup or a corporate: which suits you?",
+    },
+    excerpt: {
+      nl: "Snel veel verantwoordelijkheid of een duidelijk pad met begeleiding? De echte verschillen tussen werken bij een jong bedrijf en een grote organisatie, en hoe je kiest.",
+      en: "Lots of responsibility fast, or a clear path with guidance? The real differences between working at a young company and a large organisation, and how to choose.",
+    },
+    read: { nl: "3 min", en: "3 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Werkstudent bij een startup of corporate: de verschillen",
+      en: "Working student at a startup or corporate: differences",
+    },
+    metaDescription: {
+      nl: "Werkstudent bij een startup, scale-up of corporate? De verschillen in verantwoordelijkheid, begeleiding, tempo en cv-waarde, en vragen om te stellen.",
+      en: "Becoming a working student at a startup, scale-up or corporate? The differences in responsibility, guidance, pace and CV value, and questions to ask.",
+    },
+    keywords: {
+      nl: [
+        "werkstudent startup",
+        "werken bij een startup als student",
+        "startup of corporate",
+        "werkstudent scale-up",
+        "eerste baan startup",
+      ],
+      en: [
+        "working student startup",
+        "student job at a startup",
+        "startup or corporate",
+        "working student scale-up",
+        "first job startup",
+      ],
+    },
+    sources: [
+      {
+        title: "Talent: community, jobboard en talentpool",
+        publisher: "VOIDS",
+        url: "https://voids.agency/talent",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Bij een startup of scale-up krijg je als werkstudent meestal snel verantwoordelijkheid en zie je direct wat je werk oplevert, maar is er minder structuur en wordt zelfstandigheid verwacht. Bij een corporate krijg je vaker vaste processen, begeleiding en een bekende naam op je cv, maar is je invloed kleiner en gaat het tempo anders. Geen van beide is beter: het hangt af van hoe jij leert en wat je nu zoekt.",
+        },
+        {
+          h2: "De verschillen op een rij",
+          ul: [
+            "Verantwoordelijkheid: bij een startup ben je vaak na een paar weken eigenaar van een onderdeel; bij een corporate werk je meestal mee aan een deel van een groter geheel.",
+            "Begeleiding: grote organisaties hebben vaker een vast inwerkprogramma; bij een jong bedrijf leer je veel door te doen en door het zelf te vragen.",
+            "Tempo en verandering: bij een startup kunnen prioriteiten per week verschuiven; een corporate is voorspelbaarder.",
+            "Breedte: bij een klein team doe je vaak van alles; bij een groot bedrijf word je eerder specialist in één onderdeel.",
+            "Cv-waarde: een bekende naam valt op, maar concrete resultaten die je zelf hebt neergezet ook. Wat je in een gesprek kunt vertellen, telt.",
+          ],
+        },
+        {
+          h2: "Wat past bij jou?",
+          ul: [
+            "Krijg je energie van onduidelijkheid en zelf dingen uitzoeken? Dan past een startup of scale-up waarschijnlijk goed.",
+            "Leer je het best met een duidelijke structuur, een vaste begeleider en heldere verwachtingen? Dan ligt een grotere organisatie meer voor de hand.",
+            "Twijfel je over je richting? Een rol met veel afwisseling laat je snel zien wat je leuk vindt.",
+            "Weet je al welk vak je wilt leren? Zoek dan vooral naar een team waar je van ervaren mensen in dat vak kunt leren, ongeacht de grootte.",
+          ],
+        },
+        {
+          h2: "Vragen om te stellen, bij elk type bedrijf",
+          ul: [
+            "Wie is mijn aanspreekpunt, en hoeveel tijd heeft die persoon voor mij?",
+            "Wat heeft de vorige werkstudent in deze rol gedaan, en waar is die nu?",
+            "Hoe gaan jullie om met tentamenperiodes?",
+            "Wat zijn de plannen voor het komende halfjaar, en welke rol speel ik daarin?",
+          ],
+        },
+        {
+          h2: "Een tussenvorm: impactorganisaties en scale-ups",
+          p: "Scale-ups zitten vaak tussen beide in: de energie van een jong bedrijf, met al wat meer structuur. Impactgedreven organisaties combineren betekenisvol werk vaak met een klein team en veel eigen verantwoordelijkheid. VOIDS werkt met startups, scale-ups, impactorganisaties, mkb-bedrijven en corporates. Daardoor kunnen we je helpen kiezen welk type bedrijf bij je past: we matchen op drijfveren en werkstijl, niet alleen op vaardigheden [1].",
+        },
+      ],
+      en: [
+        {
+          p: "At a startup or scale-up you usually get responsibility quickly as a working student and see directly what your work achieves, but there's less structure and independence is expected. At a corporate you more often get fixed processes, guidance and a well-known name on your CV, but your influence is smaller and the pace is different. Neither is better: it depends on how you learn and what you're looking for right now.",
+        },
+        {
+          h2: "The differences at a glance",
+          ul: [
+            "Responsibility: at a startup you often own a part after a few weeks; at a corporate you usually contribute to part of a bigger whole.",
+            "Guidance: large organisations more often have a fixed onboarding programme; at a young company you learn a lot by doing and by asking.",
+            "Pace and change: at a startup priorities can shift every week; a corporate is more predictable.",
+            "Breadth: in a small team you often do a bit of everything; at a large company you're more likely to specialise in one area.",
+            "CV value: a known name stands out, but so do concrete results you delivered yourself. What you can talk about in an interview is what counts.",
+          ],
+        },
+        {
+          h2: "What suits you?",
+          ul: [
+            "Do you get energy from ambiguity and figuring things out yourself? Then a startup or scale-up probably fits well.",
+            "Do you learn best with clear structure, a fixed mentor and clear expectations? Then a larger organisation is the more obvious choice.",
+            "Unsure about your direction? A role with lots of variety quickly shows you what you enjoy.",
+            "Already know which craft you want to learn? Then look above all for a team where you can learn from experienced people in that craft, whatever its size.",
+          ],
+        },
+        {
+          h2: "Questions to ask, at any type of company",
+          ul: [
+            "Who is my point of contact, and how much time do they have for me?",
+            "What did the previous working student in this role do, and where are they now?",
+            "How do you handle exam periods?",
+            "What are the plans for the next six months, and what's my part in them?",
+          ],
+        },
+        {
+          h2: "A middle ground: impact organisations and scale-ups",
+          p: "Scale-ups often sit in between: the energy of a young company with somewhat more structure. Impact-driven organisations often combine meaningful work with a small team and a lot of personal responsibility. VOIDS works with startups, scale-ups, impact organisations, SMEs and corporates. That means we can help you choose which type of company suits you: we match on drives and working style, not just on skills [1].",
+        },
+      ],
+    },
+  },
+  // 59 ---------------------------------------------------------------------
+  {
+    slug: "recruitmentbureau-werkstudenten-kiezen",
+    aud: "bedrijf",
+    commercialInterest: true,
+    legalTopic: true,
+    photo: "/photography/blog/recruitmentbureau-werkstudenten-kiezen.jpg",
+    tag: { nl: "Werven", en: "Hiring" },
+    title: {
+      nl: "Een recruitmentpartner voor werkstudenten kiezen: 8 vragen vooraf",
+      en: "Choosing a recruitment partner for working students: 8 questions to ask",
+    },
+    excerpt: {
+      nl: "Elk bureau belooft goede kandidaten. Met deze acht vragen zie je vóór je tekent hoe een partner werkt: waar de kandidaten vandaan komen, hoe er wordt geselecteerd, wie werkgever is en wat er gebeurt als het niet klikt.",
+      en: "Every agency promises good candidates. With these eight questions you see before you sign how a partner works: where candidates come from, how they're selected, who the employer is and what happens if it doesn't click.",
+    },
+    read: { nl: "4 min", en: "4 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Recruitmentbureau voor werkstudenten kiezen: 8 vragen",
+      en: "Recruitment agency for working students: 8 questions",
+    },
+    metaDescription: {
+      nl: "Een recruitmentpartner voor werkstudenten zoeken? Acht vragen over kandidaten, selectie, kosten, garantie, werkgeverschap en privacy.",
+      en: "Looking for a recruitment partner for working students? Eight questions on candidates, selection, costs, guarantees, employment and privacy.",
+    },
+    keywords: {
+      nl: [
+        "recruitmentbureau werkstudenten",
+        "werkstudent bureau",
+        "werkstudent inhuren",
+        "werving en selectie werkstudent",
+        "recruitment partner junior talent",
+        "bureau voor studenten en starters",
+      ],
+      en: [
+        "recruitment agency working students",
+        "working student agency Netherlands",
+        "hire a working student",
+        "recruitment junior talent",
+        "student recruitment agency Amsterdam",
+      ],
+    },
+    sources: [
+      {
+        title: "Inhuren en uitlenen van arbeidskrachten (Wet allocatie arbeidskrachten door intermediairs)",
+        publisher: "Nederlandse Arbeidsinspectie",
+        url: "https://www.nlarbeidsinspectie.nl/onderwerpen/wet-allocatie-arbeidskrachten-door-intermediairs/inhuren-en-uitlenen-van-arbeidskrachten",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "U heeft personeelstekort of tijdelijk veel werk",
+        publisher: "Ondernemersplein (Rijksoverheid)",
+        url: "https://ondernemersplein.overheid.nl/personeel/inhuren/u-heeft-personeelstekort-of-te-veel-werk/",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Werkvergunning werkstudent",
+        publisher: "UWV",
+        url: "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Werving & selectie (incl. cases)",
+        publisher: "VOIDS",
+        url: "https://voids.agency/companies/recruitment-selection",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Algemene voorwaarden",
+        publisher: "VOIDS",
+        url: "https://voids.agency/terms",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Een goede recruitmentpartner voor werkstudenten herken je aan hoe concreet de antwoorden zijn: waar de kandidaten vandaan komen, waarop er wordt geselecteerd, wie de werkgever wordt, wat het kost en wat er gebeurt als een match niet werkt. Vergelijk bureaus niet alleen op het tarief, maar op wat je ervoor terugkrijgt: tijd, kwaliteit van de shortlist en hoe lang een werkstudent blijft. Deze acht vragen helpen je dat vóór de eerste intake scherp te krijgen.",
+        },
+        {
+          h2: "1. Waar komen de kandidaten vandaan?",
+          p: "Vraag naar het bereik én naar hoe goed het bureau die mensen kent. Een groot bereik in een community of op een jobboard is iets anders dan een talentpool van gescreende kandidaten. Bij VOIDS is de community ruim 4.000 studenten en starters groot; dat is ons bereik, niet de omvang van onze talentpool.",
+        },
+        {
+          h2: "2. Waarop selecteren jullie?",
+          p: "Werkstudenten hebben nog weinig werkervaring, dus een selectie die alleen op cv-regels leunt, zegt weinig. Vraag hoe het bureau motivatie, werkstijl en leervermogen beoordeelt, en of je per kandidaat een onderbouwing krijgt waarom die past. Meer hierover staat in ons artikel over selecteren op potentie.",
+        },
+        {
+          h2: "3. Wie wordt de werkgever?",
+          p: "Bij arbeidsbemiddeling, zoals werving en selectie, sluit jij zelf de arbeidsovereenkomst. Bij uitzenden of detacheren blijft de medewerker in dienst van het bureau [1]. Huur je via uitzenden, detachering of payrolling in, controleer dan of het bureau is ingeschreven in het Handelsregister van de KVK; dat is de Waadi-check [2]. Welke vorm past, lees je in ons artikel over werving en selectie, uitzenden of zelf werven.",
+        },
+        {
+          h2: "4. Wat kost het, en wanneer betaal je?",
+          p: "Vraag naar het tariefmodel: één bedrag bij een geslaagde plaatsing, een vast bedrag per maand, of een uurtarief bij uitzenden. Vraag ook wat er wel en niet in zit, zoals de selectie, de gesprekken en vervanging. Het meest kostenefficiënte bureau is niet per se het bureau met het laagste tarief, maar het bureau dat je de minste tijd en de minste mismatches kost.",
+        },
+        {
+          h2: "5. Wat gebeurt er als het niet klikt?",
+          p: "Vraag naar vervanging of garantie en onder welke voorwaarden. Een werkstudent stopt ook weleens omdat de studie verandert of afloopt; vraag dus ook hoe een bureau dan helpt met opvolging.",
+        },
+        {
+          h2: "6. Kennen jullie de praktische regels rond werkstudenten?",
+          p: "Een goede partner denkt mee over uren naast de studie, tentamenperiodes en contractvormen. En over internationale studenten: studenten van buiten de EER mogen volgens UWV maximaal 16 uur per week werken, of fulltime in juni, juli en augustus, en de werkgever heeft een tewerkstellingsvergunning nodig [3].",
+        },
+        {
+          h2: "7. Hoe gaan jullie om met kandidaatgegevens?",
+          p: "Vraag wie verantwoordelijk is voor de gegevens, hoe lang ze worden bewaard en of kandidaten weten dat hun profiel met jou wordt gedeeld. Lees de voorwaarden voordat je tekent.",
+        },
+        {
+          h2: "8. Hoe snel is er een shortlist, en hoeveel tijd vraagt het van jou?",
+          p: "Vraag naar de gebruikelijke doorlooptijd en wat het bureau van jou nodig heeft: een intake, snelle feedback op kandidaten, ruimte in de agenda voor gesprekken. Een partner die dat vooraf duidelijk maakt, voorkomt dat het proces stilvalt.",
+        },
+        {
+          h2: "Hoe VOIDS deze vragen beantwoordt",
+          p: "Volgens onze website nemen we na een intake het wervingsproces uit handen en kies jij uit een voorgeselecteerde shortlist. Er zijn twee tariefvormen: één tarief alleen bij een geslaagde plaatsing, of een vast bedrag per maand met vervanging inbegrepen zodra een werkstudent stopt [4]. Jij sluit het contract met de werkstudent en neemt de aannamebeslissing; VOIDS werkt op basis van een inspanningsverplichting [5].",
+        },
+      ],
+      en: [
+        {
+          p: "You recognise a good recruitment partner for working students by how concrete the answers are: where candidates come from, what they're selected on, who becomes the employer, what it costs and what happens if a match doesn't work. Don't compare agencies on rate alone, but on what you get back: time, the quality of the shortlist and how long a working student stays. These eight questions help you get that clear before the first intake.",
+        },
+        {
+          h2: "1. Where do the candidates come from?",
+          p: "Ask about the reach and about how well the agency knows those people. A large reach in a community or on a job board is different from a talent pool of screened candidates. At VOIDS the community has over 4,000 students and starters; that's our reach, not the size of our talent pool.",
+        },
+        {
+          h2: "2. What do you select on?",
+          p: "Working students have little work experience yet, so a selection that relies only on CV lines says little. Ask how the agency assesses motivation, working style and ability to learn, and whether you get a rationale per candidate for why they fit. More on this is in our article on selecting for potential.",
+        },
+        {
+          h2: "3. Who becomes the employer?",
+          p: "With recruitment (placement), you sign the employment contract yourself. With temporary agency work or secondment, the worker stays employed by the agency [1]. If you hire through temporary agency work, secondment or payrolling, check that the agency is registered in the Chamber of Commerce's Business Register; that's the Waadi check [2]. Which form fits is in our article on recruitment, temporary agency work or hiring yourself.",
+        },
+        {
+          h2: "4. What does it cost, and when do you pay?",
+          p: "Ask about the pricing model: one fee on a successful placement, a fixed monthly amount, or an hourly rate for agency work. Also ask what is and isn't included, such as selection, interviews and replacement. The most cost-efficient agency isn't necessarily the one with the lowest rate, but the one that costs you the least time and the fewest mismatches.",
+        },
+        {
+          h2: "5. What happens if it doesn't click?",
+          p: "Ask about replacement or guarantees and under which conditions. A working student sometimes stops because their studies change or end; so also ask how an agency helps with a successor.",
+        },
+        {
+          h2: "6. Do you know the practical rules around working students?",
+          p: "A good partner thinks along about hours next to studies, exam periods and contract types. And about international students: according to UWV, students from outside the EEA may work at most 16 hours a week, or full-time in June, July and August, and the employer needs an employment permit [3].",
+        },
+        {
+          h2: "7. How do you handle candidate data?",
+          p: "Ask who is responsible for the data, how long it's kept and whether candidates know their profile is shared with you. Read the terms before you sign.",
+        },
+        {
+          h2: "8. How fast is there a shortlist, and how much time does it take from you?",
+          p: "Ask about the usual lead time and what the agency needs from you: an intake, quick feedback on candidates, room in your calendar for interviews. A partner who makes that clear upfront keeps the process from stalling.",
+        },
+        {
+          h2: "How VOIDS answers these questions",
+          p: "According to our website, after an intake we take the recruitment process off your hands and you choose from a pre-selected shortlist. There are two pricing forms: one fee only on a successful placement, or a fixed monthly amount with replacement included as soon as a working student stops [4]. You sign the contract with the working student and make the hiring decision; VOIDS works on a best-efforts basis [5].",
+        },
+      ],
+    },
+  },
+  // 60 ---------------------------------------------------------------------
+  {
+    slug: "taken-voor-een-werkstudent",
+    aud: "bedrijf",
+    photo: "/photography/blog/taken-voor-een-werkstudent.jpg",
+    tag: { nl: "Praktijk", en: "In practice" },
+    title: {
+      nl: "Welke taken geef je een werkstudent? Voorbeelden per team",
+      en: "Which tasks do you give a working student? Examples per team",
+    },
+    excerpt: {
+      nl: "Een werkstudent is geen extra paar handen voor klusjes, maar een junior die een eigen stuk werk kan dragen. Concrete voorbeelden voor marketing, sales, operations, data, HR en meer.",
+      en: "A working student isn't an extra pair of hands for odd jobs, but a junior who can own a piece of work. Concrete examples for marketing, sales, operations, data, HR and more.",
+    },
+    read: { nl: "4 min", en: "4 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Taken voor een werkstudent: voorbeelden per afdeling",
+      en: "Tasks for a working student: examples per department",
+    },
+    metaDescription: {
+      nl: "Welke taken geef je een werkstudent? Voorbeelden voor marketing, sales, operations, finance, data en HR, en hoe je het werk laat passen naast een studie.",
+      en: "Which tasks can you give a working student? Examples for marketing, sales, operations, finance, data and HR, and how to fit the work around studies.",
+    },
+    keywords: {
+      nl: [
+        "taken werkstudent",
+        "wat doet een werkstudent",
+        "werkstudent marketing",
+        "werkstudent sales",
+        "werkstudent operations",
+        "functieomschrijving werkstudent",
+      ],
+      en: [
+        "working student tasks",
+        "what does a working student do",
+        "working student marketing",
+        "working student sales",
+        "working student job description",
+      ],
+    },
+    sources: [
+      {
+        title: "Scholieren voortgezet onderwijs werkten derde kwartaal 11 uur per week (met tabellen gebruikelijke arbeidsduur en top 3 beroepen)",
+        publisher: "CBS",
+        url: "https://www.cbs.nl/nl-nl/nieuws/2023/49/scholieren-voortgezet-onderwijs-werkten-derde-kwartaal-11-uur-per-week",
+        year: "2023",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Een werkstudent kan meer dan je denkt, zolang het werk een duidelijk eigen onderdeel is dat past bij twee of drie dagen per week. De beste taken zijn terugkerend of projectmatig, hebben een helder resultaat en vragen niet dat iemand elke dag van negen tot vijf bereikbaar is. Werkende hbo- en wo-studenten werkten in 2023 gemiddeld ongeveer 18,7 uur per week [1]; richt de rol daarop in.",
+        },
+        {
+          h2: "Marketing en content",
+          ul: [
+            "Een contentkalender voor social media plannen, maken en inplannen",
+            "Nieuwsbrieven opzetten en resultaten bijhouden",
+            "Klantverhalen en blogs schrijven of redigeren",
+            "Een concurrentie- of doelgroepanalyse maken voor een nieuwe campagne",
+          ],
+        },
+        {
+          h2: "Sales en business development",
+          ul: [
+            "Leadlijsten opbouwen en het CRM schoonhouden",
+            "Eerste contact leggen met nieuwe prospects",
+            "Offertes en salesmateriaal voorbereiden",
+            "Klantfeedback verzamelen en samenvatten voor het team",
+          ],
+        },
+        {
+          h2: "Operations en projecten",
+          ul: [
+            "Processen in kaart brengen en documenteren",
+            "Planning en logistiek van events of projecten",
+            "Een nieuwe tool uitzoeken, inrichten en collega's helpen ermee te werken",
+          ],
+        },
+        {
+          h2: "Finance, data en onderzoek",
+          ul: [
+            "Dashboards en maandrapportages bijhouden",
+            "Facturen en declaraties voorbereiden en controleren",
+            "Marktonderzoek of een impactmeting uitvoeren",
+            "Data opschonen en analyses maken voor een beslissing",
+          ],
+        },
+        {
+          h2: "HR en recruitment",
+          ul: [
+            "Vacatures schrijven en plaatsen",
+            "Kandidaten eerste screenen en gesprekken plannen",
+            "Het inwerkproces voor nieuwe collega's verbeteren",
+          ],
+        },
+        {
+          h2: "Zo maak je de rol werkbaar naast een studie",
+          ul: [
+            "Geef eigenaarschap over een afgebakend onderdeel, niet alleen losse klusjes van verschillende collega's.",
+            "Kies werk dat ook asynchroon kan, met duidelijke overdracht als de werkstudent er een dag niet is.",
+            "Leg vooraf vast wat er na drie maanden af moet zijn.",
+            "Houd rekening met tentamenperiodes; hoe je dat plant, lees je in ons artikel over een werkstudent aansturen.",
+          ],
+        },
+        {
+          h2: "Wat past minder goed?",
+          p: "Rollen die elke dag directe bereikbaarheid vragen, zoals een volledige klantenservicedienst, of verantwoordelijkheden waar het hele team op wacht zonder dat er een vervanger is. Ook werk dat alleen uit kopiëren en plakken bestaat, past niet: daar leert een werkstudent niets van, en dan vertrekt die ook sneller. Wie wil zien hoe je een rol vervolgens goed aankondigt, leest ons artikel over een vacaturetekst die junior talent aanspreekt.",
+        },
+      ],
+      en: [
+        {
+          p: "A working student can do more than you think, as long as the work is a clear part of its own that fits two or three days a week. The best tasks are recurring or project-based, have a clear result and don't require someone to be reachable every day from nine to five. Working higher-education students in 2023 worked about 18.7 hours a week on average [1]; shape the role around that.",
+        },
+        {
+          h2: "Marketing and content",
+          ul: [
+            "Planning, creating and scheduling a social media content calendar",
+            "Setting up newsletters and tracking results",
+            "Writing or editing customer stories and blogs",
+            "Doing a competitor or audience analysis for a new campaign",
+          ],
+        },
+        {
+          h2: "Sales and business development",
+          ul: [
+            "Building lead lists and keeping the CRM clean",
+            "Making first contact with new prospects",
+            "Preparing quotes and sales material",
+            "Collecting and summarising customer feedback for the team",
+          ],
+        },
+        {
+          h2: "Operations and projects",
+          ul: [
+            "Mapping and documenting processes",
+            "Planning and logistics for events or projects",
+            "Researching and setting up a new tool and helping colleagues use it",
+          ],
+        },
+        {
+          h2: "Finance, data and research",
+          ul: [
+            "Maintaining dashboards and monthly reports",
+            "Preparing and checking invoices and expense claims",
+            "Carrying out market research or an impact measurement",
+            "Cleaning data and preparing analyses for a decision",
+          ],
+        },
+        {
+          h2: "HR and recruitment",
+          ul: [
+            "Writing and posting vacancies",
+            "Doing first screening of candidates and scheduling interviews",
+            "Improving the onboarding process for new colleagues",
+          ],
+        },
+        {
+          h2: "How to make the role work next to studies",
+          ul: [
+            "Give ownership of a defined part, not just separate odd jobs from different colleagues.",
+            "Choose work that can also be done asynchronously, with a clear handover when the working student is out for a day.",
+            "Agree upfront what should be done after three months.",
+            "Take exam periods into account; how to plan for them is in our article on managing a working student.",
+          ],
+        },
+        {
+          h2: "What fits less well?",
+          p: "Roles that require direct availability every day, such as a full customer service shift, or responsibilities the whole team waits on without a backup. Work that consists only of copying and pasting doesn't fit either: a working student learns nothing from it, and leaves sooner as a result. To see how to announce a role well, read our article on a vacancy text that appeals to junior talent.",
+        },
+      ],
+    },
+  },
+  // 61 ---------------------------------------------------------------------
+  {
+    slug: "werkstudenten-werven-amsterdam",
+    aud: "bedrijf",
+    commercialInterest: true,
+    photo: "/photography/blog/werkstudenten-werven-amsterdam.jpg",
+    tag: { nl: "Werven", en: "Hiring" },
+    title: {
+      nl: "Werkstudenten werven in Amsterdam: zo vind je de juiste kandidaat",
+      en: "Recruiting working students in Amsterdam: how to find the right candidate",
+    },
+    excerpt: {
+      nl: "Amsterdam heeft veel studenten, maar ook veel bedrijven die om hen strijden. Wat je vacature onderscheidend maakt, hoe je met Engelstalige kandidaten omgaat en wanneer je het best werft.",
+      en: "Amsterdam has a lot of students, but also a lot of companies competing for them. What makes your vacancy stand out, how to handle English-speaking candidates and when to recruit.",
+    },
+    read: { nl: "4 min", en: "4 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Werkstudent werven in Amsterdam: tips voor werkgevers",
+      en: "Hiring working students in Amsterdam: employer tips",
+    },
+    metaDescription: {
+      nl: "Een werkstudent aannemen in Amsterdam? Waar je werft, wat je vacature onderscheidend maakt, wat geldt voor internationale studenten en wanneer je start.",
+      en: "Hiring a working student in Amsterdam? Where to recruit, what makes your vacancy stand out, what applies to international students and when best to start.",
+    },
+    keywords: {
+      nl: [
+        "werkstudent aannemen Amsterdam",
+        "werkstudent werven Amsterdam",
+        "recruitmentbureau Amsterdam studenten",
+        "junior talent Amsterdam",
+        "werkstudent zoeken Amsterdam",
+      ],
+      en: [
+        "hire working student Amsterdam",
+        "recruit students Amsterdam",
+        "student recruitment agency Amsterdam",
+        "junior talent Amsterdam",
+        "find working student Amsterdam",
+      ],
+    },
+    sources: [
+      {
+        title: "Hoger onderwijs; ingeschrevenen, onderwijssoort, opleidingsfase en -vorm (tabel 85423NED)",
+        publisher: "CBS StatLine",
+        url: "https://www.cbs.nl/nl-nl/cijfers/detail/85423NED",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Werkvergunning werkstudent",
+        publisher: "UWV",
+        url: "https://www.uwv.nl/nl/werkvergunning/werkstudent",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Community & jobboard",
+        publisher: "VOIDS",
+        url: "https://voids.agency/companies/community-jobboard",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Werving & selectie (incl. cases)",
+        publisher: "VOIDS",
+        url: "https://voids.agency/companies/recruitment-selection",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Een werkstudent werven in Amsterdam lukt het best met een vacature die concreet is over het werk, de uren en het uurloon, en die je verspreidt via de kanalen waar studenten al zijn: opleidingen, studieverenigingen, communities en gespecialiseerde bureaus. In 2025/26 stonden in Nederland ruim 770.000 studenten ingeschreven in het hbo en wo (voorlopig CBS-cijfer) [1], en Amsterdam is een van de grootste studentensteden. Maar in de stad zitten ook veel startups, scale-ups en grote werkgevers die dezelfde studenten zoeken. Onderscheiden doe je met inhoud, niet met een langere lijst eisen.",
+        },
+        {
+          h2: "Wat maakt je vacature onderscheidend?",
+          ul: [
+            "Concreet werk: wat gaat iemand de eerste drie maanden doen en opleveren?",
+            "Duidelijke uren en vaste dagen, met ruimte rond tentamens.",
+            "Een uurloon of bandbreedte in de vacature. In een dure stad is dat voor veel studenten doorslaggevend.",
+            "Begeleiding: wie is het aanspreekpunt en hoeveel tijd is er voor inwerken?",
+            "Wat iemand leert, en of er na de studie een vervolg mogelijk is.",
+          ],
+        },
+        {
+          h2: "Nederlands, Engels of allebei?",
+          p: "Amsterdam heeft veel internationale studenten. Werkt je team in het Engels, zet de vacature dan ook in het Engels en wees eerlijk of Nederlands een eis is. Voor studenten van buiten de EER heb je als werkgever een tewerkstellingsvergunning nodig, en zij mogen volgens UWV maximaal 16 uur per week werken, of fulltime in juni, juli en augustus [2]. Studenten uit de EER en Zwitserland hebben geen werkvergunning nodig. Houd met de vergunning rekening in je planning: de werkstudent mag pas beginnen als die er is.",
+        },
+        {
+          h2: "Wanneer werf je het best?",
+          p: "Veel studenten zoeken rond de start van het studiejaar en van een nieuw semester, als hun rooster bekend is. Begin een paar weken eerder met werven, zodat iemand kan starten voordat de eerste tentamenperiode begint. En denk vooruit: een werkstudent die afstudeert, kan doorstromen, of helpt de opvolger inwerken.",
+        },
+        {
+          h2: "Hybride en op kantoor",
+          p: "Een vaste kantoordag per week helpt bij het inwerken en de band met het team. Houd bij je kantoorlocatie rekening met reistijd vanaf de campus; dagen die aansluiten op het collegerooster maken je rol een stuk aantrekkelijker.",
+        },
+        {
+          h2: "Zelf werven of met een partner?",
+          p: "Zelf werven kost vooral tijd: vacature schrijven, verspreiden, reacties beoordelen en gesprekken voeren. VOIDS zit in Amsterdam en biedt twee routes: je vacature plaatsen in onze community van ruim 4.000 studenten en starters en op ons jobboard [3], of werving en selectie, waarbij je na een intake uit een voorgeselecteerde shortlist kiest [4]. Waar je op let bij het kiezen van een partner, lees je in ons artikel over een recruitmentpartner voor werkstudenten kiezen.",
+        },
+      ],
+      en: [
+        {
+          p: "Recruiting a working student in Amsterdam works best with a vacancy that's concrete about the work, the hours and the hourly wage, shared through the channels where students already are: their programmes, study associations, communities and specialised agencies. In 2025/26 over 770,000 students were enrolled in higher education in the Netherlands (provisional CBS figure) [1], and Amsterdam is one of the largest student cities. But the city also has many startups, scale-ups and large employers looking for the same students. You stand out with substance, not a longer list of requirements.",
+        },
+        {
+          h2: "What makes your vacancy stand out?",
+          ul: [
+            "Concrete work: what will someone do and deliver in the first three months?",
+            "Clear hours and fixed days, with room around exams.",
+            "An hourly wage or range in the vacancy. In an expensive city that's decisive for many students.",
+            "Guidance: who's the point of contact and how much time is there for onboarding?",
+            "What someone will learn, and whether there's a next step after graduation.",
+          ],
+        },
+        {
+          h2: "Dutch, English or both?",
+          p: "Amsterdam has many international students. If your team works in English, write the vacancy in English too and be honest about whether Dutch is required. For students from outside the EEA you as the employer need an employment permit, and according to UWV they may work at most 16 hours a week, or full-time in June, July and August [2]. Students from the EEA and Switzerland don't need a work permit. Factor the permit into your planning: the working student may only start once it's in place.",
+        },
+        {
+          h2: "When is the best time to recruit?",
+          p: "Many students look around the start of the academic year and of a new semester, once their timetable is known. Start recruiting a few weeks earlier so someone can begin before the first exam period. And think ahead: a working student who graduates can move on into a junior role, or help onboard their successor.",
+        },
+        {
+          h2: "Hybrid and at the office",
+          p: "One fixed office day a week helps with onboarding and the bond with the team. Bear in mind travel time from campus to your office; days that fit the lecture schedule make your role a lot more attractive.",
+        },
+        {
+          h2: "Recruit yourself or with a partner?",
+          p: "Recruiting yourself mainly costs time: writing the vacancy, sharing it, reviewing responses and holding interviews. VOIDS is based in Amsterdam and offers two routes: posting your vacancy in our community of over 4,000 students and starters and on our job board [3], or recruitment and selection, where you choose from a pre-selected shortlist after an intake [4]. What to look for when choosing a partner is in our article on choosing a recruitment partner for working students.",
+        },
+      ],
+    },
+  },
+  // 62 ---------------------------------------------------------------------
+  {
+    slug: "selecteren-op-potentie",
+    aud: "bedrijf",
+    photo: "/photography/blog/selecteren-op-potentie.jpg",
+    tag: { nl: "Selectie", en: "Selection" },
+    title: {
+      nl: "Selecteren op potentie: kandidaten beoordelen zonder werkervaring",
+      en: "Selecting for potential: assessing candidates without work experience",
+    },
+    excerpt: {
+      nl: "Wie alleen op cv-regels selecteert, kiest vaak voor wie zich een onbetaalde stage kon veroorloven. Zo beoordeel je junior kandidaten op motivatie, leervermogen en werkstijl.",
+      en: "If you select only on CV lines, you often pick whoever could afford an unpaid internship. How to assess junior candidates on motivation, ability to learn and working style.",
+    },
+    read: { nl: "4 min", en: "4 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Selecteren op potentie: junior talent zonder ervaring",
+      en: "Selecting for potential: junior talent without experience",
+    },
+    metaDescription: {
+      nl: "Hoe beoordeel je een werkstudent zonder werkervaring? Selecteren op potentie met vaste vragen, concrete voorbeelden, een korte opdracht en een scorekaart.",
+      en: "How do you assess a working student without work experience? Selecting for potential with fixed questions, concrete examples, a short task and a scorecard.",
+    },
+    keywords: {
+      nl: [
+        "selecteren op potentie",
+        "kandidaat zonder werkervaring beoordelen",
+        "junior selectie",
+        "gestructureerd interview",
+        "eerlijk selecteren",
+        "werkstudent selectie",
+      ],
+      en: [
+        "hiring for potential",
+        "assess candidate without experience",
+        "junior selection",
+        "structured interview",
+        "fair hiring",
+        "working student selection",
+      ],
+    },
+    sources: [
+      {
+        title: "Scholieren voortgezet onderwijs werkten derde kwartaal 11 uur per week (met tabellen gebruikelijke arbeidsduur en top 3 beroepen)",
+        publisher: "CBS",
+        url: "https://www.cbs.nl/nl-nl/nieuws/2023/49/scholieren-voortgezet-onderwijs-werkten-derde-kwartaal-11-uur-per-week",
+        year: "2023",
+        accessed: "2026-10-11",
+      },
+      {
+        title: "Werving & selectie (incl. cases)",
+        publisher: "VOIDS",
+        url: "https://voids.agency/companies/recruitment-selection",
+        accessed: "2026-10-11",
+      },
+    ],
+    body: {
+      nl: [
+        {
+          p: "Selecteren op potentie betekent dat je junior kandidaten beoordeelt op wat ze kunnen leren en hoe ze werken, in plaats van op wat ze toevallig al op hun cv hebben staan. Dat doe je met vaste vragen voor elke kandidaat, concrete voorbeelden uit hun studie, bijbaan of vereniging, eventueel een korte opdracht en een scorekaart die je vooraf maakt. Zo vergelijk je kandidaten eerlijker, en vind je talent dat anderen over het hoofd zien.",
+        },
+        {
+          h2: "Waarom cv-regels misleiden bij junior talent",
+          p: "Een relevante stage of een bekende naam op een cv zegt bij studenten vaak meer over hun mogelijkheden dan over hun kunnen. Wie zich een onbetaalde stage kon veroorloven, heeft die op het cv; wie moest werken om de huur te betalen, staat vaker in een winkel of de horeca. Werkende hbo- en wo-studenten werkten in 2023 het vaakst in de detailhandel, de horeca of als vakkenvuller [1]. Ook daar leer je verantwoordelijkheid, klantcontact en omgaan met drukte, alleen staat het minder mooi op papier.",
+        },
+        {
+          h2: "Waar kijk je dan naar?",
+          ul: [
+            "Motivatie: begrijpt de kandidaat wat de rol is, en wat trekt de kandidaat erin aan?",
+            "Leervermogen: hoe ging de kandidaat om met iets nieuws of iets wat misging?",
+            "Werkstijl: zelfstandig of liever in overleg, snel schakelen of grondig uitzoeken? Past dat bij hoe jouw team werkt?",
+            "Drijfveren: wat geeft energie, en sluit dat aan bij het werk?",
+            "Praktische haalbaarheid: uren, dagen en tentamenperiodes.",
+          ],
+        },
+        {
+          h2: "Zo maak je je gesprek eerlijker",
+          ul: [
+            "Stel vooraf drie tot vijf criteria op en wat een goed antwoord per criterium is.",
+            "Stel elke kandidaat dezelfde kernvragen, in dezelfde volgorde.",
+            "Vraag naar concrete situaties (“Vertel over een keer dat…”) in plaats van hypothetische (“Wat zou je doen als…”).",
+            "Laat iedere interviewer eerst zelf scoren, en bespreek pas daarna samen.",
+            "Let op “klik”: die zegt vaak meer over overeenkomsten met jezelf dan over geschiktheid voor de rol.",
+          ],
+        },
+        {
+          h2: "Een korte opdracht: wel of niet?",
+          p: "Een kleine opdracht laat zien hoe iemand denkt, maar houd hem kort: een uur of minder, of samen tijdens het gesprek. Langere opdrachten benadelen juist de kandidaten die naast hun studie werken. Gebruik nooit echt werk dat je zelf gaat gebruiken zonder ervoor te betalen.",
+        },
+        {
+          h2: "Hoe VOIDS hiernaar kijkt",
+          p: "VOIDS is opgericht omdat relevante werkervaring niet alleen beschikbaar moet zijn voor studenten die zich onbetaalde stages kunnen veroorloven. Bij een match kijken we naar drijfveren, werkstijl en cultuur, niet alleen naar een lijst vaardigheden [2]. Meer over een bredere instroom lees je in ons artikel over diversiteit in junior recruitment.",
+        },
+      ],
+      en: [
+        {
+          p: "Selecting for potential means assessing junior candidates on what they can learn and how they work, rather than on what they happen to have on their CV. You do that with fixed questions for every candidate, concrete examples from their studies, side job or association, possibly a short task and a scorecard you make in advance. That way you compare candidates more fairly, and find talent others overlook.",
+        },
+        {
+          h2: "Why CV lines mislead with junior talent",
+          p: "For students, a relevant internship or a known name on a CV often says more about their opportunities than their ability. Those who could afford an unpaid internship have one on their CV; those who had to work to pay rent are more often found in a shop or in hospitality. Working higher-education students in 2023 most often worked in retail, hospitality or as shelf stockers [1]. There too you learn responsibility, customer contact and handling pressure; it just looks less impressive on paper.",
+        },
+        {
+          h2: "So what do you look at?",
+          ul: [
+            "Motivation: does the candidate understand the role, and why does it appeal to them?",
+            "Ability to learn: how did the candidate handle something new or something that went wrong?",
+            "Working style: independent or collaborative, quick to switch or thorough? Does that match how your team works?",
+            "Drives: what gives them energy, and does that fit the work?",
+            "Practical feasibility: hours, days and exam periods.",
+          ],
+        },
+        {
+          h2: "How to make your interview fairer",
+          ul: [
+            "Set three to five criteria in advance, and what a good answer looks like for each.",
+            "Ask every candidate the same core questions, in the same order.",
+            "Ask about concrete situations (“Tell me about a time when…”) rather than hypothetical ones (“What would you do if…”).",
+            "Have each interviewer score on their own first, and only then discuss together.",
+            "Be wary of “click”: it often says more about similarity to yourself than about fit for the role.",
+          ],
+        },
+        {
+          h2: "A short task: yes or no?",
+          p: "A small task shows how someone thinks, but keep it short: an hour or less, or done together during the interview. Longer tasks put candidates who work next to their studies at a disadvantage. Never use real work you'll use yourself without paying for it.",
+        },
+        {
+          h2: "How VOIDS looks at this",
+          p: "VOIDS was founded because relevant work experience shouldn't only be available to students who can afford unpaid internships. When matching we look at drives, working style and culture, not just a list of skills [2]. More on broader intake is in our article on diversity in junior recruitment.",
+        },
+      ],
+    },
+  },
+  // 63 ---------------------------------------------------------------------
+  {
+    slug: "werkstudent-aansturen-planning",
+    aud: "bedrijf",
+    photo: "/photography/blog/werkstudent-aansturen-planning.jpg",
+    tag: { nl: "Praktijk", en: "In practice" },
+    title: {
+      nl: "Een werkstudent aansturen: plannen rond colleges en tentamens",
+      en: "Managing a working student: planning around lectures and exams",
+    },
+    excerpt: {
+      nl: "Twee of drie dagen per week, een rooster dat per blok verandert en tentamenweken die altijd te vroeg komen. Zo plan en stuur je een werkstudent zodat het werk doorloopt.",
+      en: "Two or three days a week, a timetable that changes every term and exam weeks that always come too soon. How to plan and manage a working student so the work keeps moving.",
+    },
+    read: { nl: "3 min", en: "3 min" },
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    metaTitle: {
+      nl: "Werkstudent aansturen: planning rond studie en tentamens",
+      en: "Managing a working student: planning around studies",
+    },
+    metaDescription: {
+      nl: "Hoe stuur je een werkstudent aan die twee of drie dagen werkt? Tips voor roosters, tentamenperiodes, overdracht en wekelijkse afstemming.",
+      en: "How do you manage a working student who works two or three days? Tips on schedules, exam periods, handovers and weekly alignment so the work keeps moving.",
+    },
+    keywords: {
+      nl: [
+        "werkstudent aansturen",
+        "werkstudent begeleiden",
+        "werkstudent rooster",
+        "werkstudent tentamenperiode",
+        "leidinggeven aan werkstudent",
+      ],
+      en: [
+        "managing a working student",
+        "supervise working student",
+        "working student schedule",
+        "working student exam period",
+        "leading part-time junior",
+      ],
+    },
+    body: {
+      nl: [
+        {
+          p: "Een werkstudent stuur je goed aan door vooruit te plannen per studieperiode, het werk zo in te richten dat het niet stilvalt als iemand er een dag niet is, en een vast moment per week te hebben om af te stemmen. Vraag aan het begin van elk blok of semester het rooster en de tentamendata op, spreek vaste werkdagen af en geef eigenaarschap over een afgebakend stuk werk. Dan is een werkstudent geen planningsprobleem, maar een stabiele kracht in je team.",
+        },
+        {
+          h2: "Plan per blok of semester",
+          ul: [
+            "Vraag aan het begin van elke periode het rooster en de tentamendata op, en zet die in de teamagenda.",
+            "Spreek vaste werkdagen af; dat geeft het team houvast en de werkstudent ritme.",
+            "Spreek af hoe uren rond tentamens worden verschoven: eerder werken, later inhalen of tijdelijk minder uren. Wat er wettelijk geldt, lees je in ons artikel over tentamenweken.",
+            "Leg afspraken over uren vast in het contract; het verschil tussen vaste uren en een nulurencontract staat in ons artikel over een nulurencontract of werkstudentcontract.",
+          ],
+        },
+        {
+          h2: "Richt het werk in voor twee of drie dagen",
+          ul: [
+            "Geef eigenaarschap over een duidelijk onderdeel, met deadlines die passen bij de werkdagen.",
+            "Leg vast waar het werk staat en wat de status is, zodat collega's niet hoeven te wachten.",
+            "Maak afspraken over bereikbaarheid op niet-werkdagen: in de regel niet, tenzij anders afgesproken.",
+            "Plan overleggen waar de werkstudent bij moet zijn op diens werkdagen.",
+          ],
+        },
+        {
+          h2: "Wekelijks afstemmen",
+          p: "Een kort vast overleg van een kwartier aan het begin van de werkweek werkt vaak beter dan losse vragen tussendoor. Bespreek wat er af is, wat deze week prioriteit heeft en waar de werkstudent vastloopt. Plan daarnaast elke paar maanden een gesprek over wat iemand leert en waar die naartoe wil.",
+        },
+        {
+          h2: "Als het studieschema verandert",
+          p: "Stages, buitenlandsemesters en afstuderen veranderen de beschikbaarheid. Vraag er vroeg naar en maak een overdrachtsplan, zodat kennis niet verdwijnt. Een vertrekkende werkstudent kan de opvolger inwerken, of zelf doorstromen naar een junior rol. Hoe dat werkt, lees je in ons artikel over junior instroom die blijft.",
+        },
+        {
+          h2: "Begint er net iemand?",
+          p: "De eerste maand bepaalt veel. Hoe je die inricht, met een vast aanspreekpunt en een eerste concreet resultaat, staat in ons artikel over een werkstudent onboarden in de eerste maand.",
+        },
+      ],
+      en: [
+        {
+          p: "You manage a working student well by planning ahead per study period, shaping the work so it doesn't stall when someone is out for a day, and having a fixed moment each week to align. At the start of each term or semester, ask for the timetable and exam dates, agree fixed working days and give ownership of a defined piece of work. Then a working student isn't a scheduling problem, but a stable force in your team.",
+        },
+        {
+          h2: "Plan per term or semester",
+          ul: [
+            "At the start of each period, ask for the timetable and exam dates and put them in the team calendar.",
+            "Agree fixed working days; that gives the team something to rely on and the working student a rhythm.",
+            "Agree how hours around exams are moved: working earlier, catching up later or temporarily fewer hours. What applies legally is in our article on exam weeks.",
+            "Put agreements on hours in the contract; the difference between fixed hours and a zero-hours contract is in our article on a zero-hours or working-student contract.",
+          ],
+        },
+        {
+          h2: "Shape the work for two or three days",
+          ul: [
+            "Give ownership of a clear part, with deadlines that fit the working days.",
+            "Record where the work lives and what its status is, so colleagues don't have to wait.",
+            "Agree on availability on non-working days: as a rule not, unless agreed otherwise.",
+            "Schedule meetings the working student needs to attend on their working days.",
+          ],
+        },
+        {
+          h2: "Align every week",
+          p: "A short fixed check of fifteen minutes at the start of the working week often works better than loose questions in between. Discuss what's done, what has priority this week and where the working student is stuck. In addition, every few months plan a conversation about what they're learning and where they want to go.",
+        },
+        {
+          h2: "When the study schedule changes",
+          p: "Internships, semesters abroad and graduation change availability. Ask about them early and make a handover plan so knowledge doesn't disappear. A departing working student can onboard their successor, or move on into a junior role. How that works is in our article on junior intake that sticks.",
+        },
+        {
+          h2: "Someone just starting?",
+          p: "The first month counts for a lot. How to set it up, with a fixed point of contact and a first concrete result, is in our article on onboarding a working student in the first month.",
         },
       ],
     },
