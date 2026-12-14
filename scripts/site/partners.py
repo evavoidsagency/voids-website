@@ -97,11 +97,13 @@ def home_block(shown, lang, data, v):
     c = data["copy"]["home"][lang]
     note = ""
     items = [f'<li style="--i:{i}">{link_open(p)}{logo}</a></li>' for i, (p, logo) in enumerate(shown)]
+    # carousel: the row is repeated once (hidden from screen readers and keyboard) so it loops without a gap
+    dup = ['<li class="pt-dup" aria-hidden="true">' + link_open(p).replace(">", ' tabindex="-1">', 1) + logo + "</a></li>" for p, logo in shown]
     return (
         f'{note}<section class="pt-strip pt" id="community-partners" aria-labelledby="pt-h">\n'
         f'  <link rel="stylesheet" href="/site/partners.css?v={v}">\n'
         f'  <div class="pt-in"><h2 id="pt-h">{esc(c["heading"])}</h2>\n'
-        f'    <ul class="pt-row">' + "".join(items) + "</ul>\n"
+        f'    <div class="pt-mq"><ul class="pt-row" style="--n:{len(shown)}">' + "".join(items + dup) + "</ul></div>\n"
         f'    <a class="pt-all" href="{BAND_PATH[lang]}">{esc(c["link"])} &rarr;</a></div>\n'
         f"</section>\n"
         # entrance: logos rise in one by one when the strip scrolls into view (skipped for reduced motion)
