@@ -42,6 +42,11 @@
       "order": 4,
       "nl": "Stichting/fonds",
       "en": "Foundation / fund"
+    },
+    "impactorganisatie": {
+      "order": 5,
+      "nl": "Impactorganisatie",
+      "en": "Impact organisation"
     }
   },
   "partners": [
@@ -109,6 +114,45 @@
       },
       "approved": true,
       "notes": "Zin komt uit de tracker (Tekst voor website). Het logo is het SDG-kleurenwiel dat hun site zelf als logo gebruikt; Eva: mag zo blijven. Aantal (1525) niet door partner bevestigd."
+    },
+    {
+      "slug": "de-kiesmannen",
+      "name": "De Kiesmannen",
+      "category": "impactorganisatie",
+      "website": "https://www.dekiesmannen.nl",
+      "logo": "de-kiesmannen",
+      "text": {
+        "nl": "Maakt democratie toegankelijk voor jongeren, met verkiezingsshows in theaters en op scholen, campagnes en lesprogramma's.",
+        "en": "Makes democracy accessible to young people, with election shows in theatres and schools, campaigns and lesson programmes."
+      },
+      "approved": true,
+      "notes": "Toegevoegd op verzoek van Eva (2026-12-14). Logo van de eigen website: het K-beeldmerk, in hun eigen neongroen op hun eigen donkergroen gezet zodat het zichtbaar is op wit."
+    },
+    {
+      "slug": "stichting-anne-bo",
+      "name": "Stichting Anne-Bo",
+      "category": "stichting",
+      "website": "https://stichtinganne-bo.nl",
+      "logo": "stichting-anne-bo",
+      "text": {
+        "nl": "Helpt jonge vrouwen die het financieel lastig hebben om te gaan studeren, met een studiebeurs, een persoonlijke coach en een eigen academie.",
+        "en": "Helps young women facing financial barriers to go to university, with a scholarship, a personal coach and its own academy."
+      },
+      "approved": true,
+      "notes": "Toegevoegd op verzoek van Eva (2026-12-14). Logo van de eigen website: de witte tekst omgezet naar hun eigen donkerblauw (#233057) zodat het zichtbaar is op wit."
+    },
+    {
+      "slug": "solve-consulting",
+      "name": "SOLVE Consulting",
+      "category": "studentenorganisatie",
+      "website": "https://www.solve-consulting.nl",
+      "logo": "solve-consulting",
+      "text": {
+        "nl": "Studentenadviesbureau waar teams van universitaire studenten uit verschillende richtingen non-profits en sociale ondernemingen helpen hun impact te vergroten.",
+        "en": "Student consultancy where teams of university students from different disciplines help non-profits and social enterprises increase their impact."
+      },
+      "approved": true,
+      "notes": "Toegevoegd op verzoek van Eva (2026-12-14). Logo van de eigen website, ongewijzigd."
     }
   ],
   "initiatives": {
