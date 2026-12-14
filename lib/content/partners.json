@@ -153,6 +153,19 @@
       },
       "approved": true,
       "notes": "Toegevoegd op verzoek van Eva (2026-12-14). Logo van de eigen website, ongewijzigd."
+    },
+    {
+      "slug": "maa",
+      "name": "Marketing Association of Amsterdam (MAA)",
+      "category": "studentenorganisatie",
+      "website": "https://www.ma-amsterdam.nl",
+      "logo": "maa",
+      "text": {
+        "nl": "Studievereniging voor studenten marketing, communicatie, management en consultancy aan de UvA, VU en Nyenrode, met commissies, evenementen en contact met bedrijven.",
+        "en": "Student association for students in marketing, communication, management and consultancy at UvA, VU and Nyenrode, with committees, events and connections to companies."
+      },
+      "approved": true,
+      "notes": "Toegevoegd op verzoek van Eva (2026-12-14). Logo van de eigen website; witte letters donker gemaakt zodat ze zichtbaar zijn op witte kaartjes."
     }
   ],
   "initiatives": {
