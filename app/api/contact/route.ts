@@ -1,50 +1,27 @@
-import { NextResponse } from "next/server";
-import { Resend } from "resend";
+import { SERVICES, type ServiceKey, field, missingFields, sendCompanyMail } from "@/lib/company-mail";
 
-const TO_ADDRESS = "contact@voids.agency";
-const FROM_ADDRESS = "VOIDS website <noreply@voids.agency>";
+// General contact form on /about#contact: the only form where the visitor picks the service.
+// `route` is the button that brought them here (?route=... in the link).
+const ROUTES = ["contact-header", "contact-blog", "overzicht-meer-info"];
+const DEFAULT_ROUTE = "contact-pagina";
 
 export async function POST(request: Request) {
-  const { name, company, email, message } = await request.json();
+  const body = await request.json();
+  const name = field(body.name);
+  const email = field(body.email);
+  const message = field(body.message);
+  const service = field(body.service);
 
-  if (!name || !email || !message) {
-    return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
+  if (!name || !email || !body.consent || !Object.hasOwn(SERVICES, service) || (service === "anders" && !message)) {
+    return missingFields();
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-
-  if (!apiKey) {
-    console.error("Contact form: RESEND_API_KEY env var is not set.");
-    return NextResponse.json({ error: "Mail is not configured" }, { status: 500 });
-  }
-
-  const resend = new Resend(apiKey);
-
-  try {
-    const { error } = await resend.emails.send({
-      from: FROM_ADDRESS,
-      to: TO_ADDRESS,
-      replyTo: email,
-      subject: `Nieuw contactformulier bericht van ${name}${company ? ` (${company})` : ""}`,
-      text: `Naam: ${name}\nBedrijf: ${company || "-"}\nE-mail: ${email}\n\nBericht:\n${message}`,
-      html: `<p><strong>Naam:</strong> ${escapeHtml(name)}</p><p><strong>Bedrijf:</strong> ${escapeHtml(company || "-")}</p><p><strong>E-mail:</strong> ${escapeHtml(email)}</p><p><strong>Bericht:</strong></p><p>${escapeHtml(message).replace(/\n/g, "<br>")}</p>`,
-    });
-    if (error) {
-      console.error("Contact form send failed:", error);
-      return NextResponse.json({ error: "Failed to send" }, { status: 502 });
-    }
-    return NextResponse.json({ ok: true });
-  } catch (err) {
-    console.error("Contact form send failed:", err);
-    return NextResponse.json({ error: "Failed to send" }, { status: 502 });
-  }
-}
-
-function escapeHtml(value: string) {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#039;");
+  return sendCompanyMail({
+    service: service as ServiceKey,
+    route: ROUTES.includes(body.route) ? body.route : DEFAULT_ROUTE,
+    name,
+    company: field(body.company),
+    email,
+    text: ["Bericht", message],
+  });
 }

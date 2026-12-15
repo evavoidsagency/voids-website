@@ -28,7 +28,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "VOIDS", "legalName": "VOIDS vof", "url": "https://voids.agency", "logo": "https://voids.agency/logo.svg", "description": "VOIDS is een junior talent agency in Amsterdam die hoogopgeleid junior talent verbindt aan ambitieuze bedrijven via werkstudentschappen, stages en starterrollen.", "founder": [{"@type": "Person", "name": "Eva van Raaij"}, {"@type": "Person", "name": "Wieke Sleutjes"}], "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"}, "email": "contact@voids.agency", "sameAs": ["https://www.linkedin.com/company/voidsagency", "https://www.instagram.com/voids_agency/", "https://www.tiktok.com/@voidstalentagency"]}</script>
 <!--/seo-->
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site/kit.css?v=dd299948">
+<link rel="stylesheet" href="/site/kit.css?v=5da0a572">
 <style>
 /* page-local: about (reworked: big photo, scannable blocks) */
 body{overflow-x:clip}
@@ -171,6 +171,11 @@ a.s2-t:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .ab-soc{display:flex;gap:10px;flex-wrap:wrap}
 .ab-soc a{padding:10px 18px;border-radius:99px;background:#fff;color:var(--purple);font-weight:600;font-size:14px;transition:background .2s,color .2s}
 .ab-soc a:hover{background:var(--blue-200)}
+.ab-direct{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px;font-size:15px;font-weight:500}
+.ab-direct span{flex-basis:100%}
+.ab-ct2>*,.ab-form .k-field,.ab-form select{min-width:0;max-width:100%}
+.ab-direct a{text-decoration:none;padding:9px 16px;border-radius:99px;background:#fff;color:var(--purple);font-weight:600;font-size:14px;transition:background .2s}.ab-direct a:hover{background:var(--purple-100)}
+.ab-opt-l{font-weight:400;color:var(--muted)}
 .ab-form .k-btn{justify-content:center;width:100%}
 .ab-form .k-btn[disabled]{opacity:.7;cursor:progress}
 .ab-err{font-size:14px;line-height:1.5;color:var(--purple);background:var(--purple-100);padding:12px 16px;border-radius:10px}
@@ -224,10 +229,10 @@ a.s2-t:focus-visible{outline:3px solid #fff;outline-offset:3px}
 }
 @media(prefers-reduced-motion:reduce){.ab-adv-card{transition:none}.ab-adv-card:hover{transform:none}}
 </style>
-<link rel="stylesheet" href="/site/mobile.css?v=dd299948">
+<link rel="stylesheet" href="/site/mobile.css?v=5da0a572">
 </head>
 <body data-nav="about">
-<!--k-header--><header class="k-header" id="kh"><a class="k-logo" href="/en"><img src="/logo.svg" alt="VOIDS"></a><nav class="k-nav"><a href="/en/talent" class="">Talent</a><span class="k-dd"><a href="/en/companies" class="">Companies &#9662;</a><span class="k-dd-menu"><a href="/en/companies/community-jobboard">Advertise vacancies</a><a href="/en/companies/recruitment-selection">Recruitment &amp; selection</a><a href="/en/companies/partnerships">Partnerships</a></span></span><a href="/en/impact" class="">Impact</a><a href="/en/about" class="on">About</a><a href="/en/blog" class="">Blog</a><a href="/en/jobboard" class="">Jobs</a></nav><span class="k-sp"></span><span class="k-lang"><a href="/about">NL</a><b>EN</b></span><a class="k-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a><a class="k-hbtn" href="/en/about#contact">Contact</a><a class="k-hbtn p" href="/en/pager">Join the talent pool</a><button class="k-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="k-mnav"><span class="k-bars" aria-hidden="true"><i></i><i></i></span></button><div class="k-mnav" id="k-mnav"><nav aria-label="Menu"><a class="k-mn" href="/en/talent">Talent</a><a class="k-mn" href="/en/companies">Companies</a><div class="k-mn-sub"><a href="/en/companies/community-jobboard">Advertise vacancies</a><a href="/en/companies/recruitment-selection">Recruitment &amp; selection</a><a href="/en/companies/partnerships">Partnerships</a></div><a class="k-mn" href="/en/impact">Impact</a><a class="k-mn on" href="/en/about">About</a><a class="k-mn" href="/en/blog">Blog</a><a class="k-mn" href="/en/jobboard">Jobs</a></nav><div class="k-mn-cta"><a class="k-btn" href="/en/pager">Join the talent pool</a><a class="k-btn ghost" href="/en/about#contact">Contact</a><a class="k-mn-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a></div></div></header><!--/k-header-->
+<!--k-header--><header class="k-header" id="kh"><a class="k-logo" href="/en"><img src="/logo.svg" alt="VOIDS"></a><nav class="k-nav"><a href="/en/talent" class="">Talent</a><span class="k-dd"><a href="/en/companies" class="">Companies &#9662;</a><span class="k-dd-menu"><a href="/en/companies/community-jobboard">Advertise vacancies</a><a href="/en/companies/recruitment-selection">Recruitment &amp; selection</a><a href="/en/companies/partnerships">Partnerships</a></span></span><a href="/en/impact" class="">Impact</a><a href="/en/about" class="on">About</a><a href="/en/blog" class="">Blog</a><a href="/en/jobboard" class="">Jobs</a></nav><span class="k-sp"></span><span class="k-lang"><a href="/about">NL</a><b>EN</b></span><a class="k-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a><a class="k-hbtn" href="/en/about?route=contact-header#contact">Contact</a><a class="k-hbtn p" href="/en/pager">Join the talent pool</a><button class="k-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="k-mnav"><span class="k-bars" aria-hidden="true"><i></i><i></i></span></button><div class="k-mnav" id="k-mnav"><nav aria-label="Menu"><a class="k-mn" href="/en/talent">Talent</a><a class="k-mn" href="/en/companies">Companies</a><div class="k-mn-sub"><a href="/en/companies/community-jobboard">Advertise vacancies</a><a href="/en/companies/recruitment-selection">Recruitment &amp; selection</a><a href="/en/companies/partnerships">Partnerships</a></div><a class="k-mn" href="/en/impact">Impact</a><a class="k-mn on" href="/en/about">About</a><a class="k-mn" href="/en/blog">Blog</a><a class="k-mn" href="/en/jobboard">Jobs</a></nav><div class="k-mn-cta"><a class="k-btn" href="/en/pager">Join the talent pool</a><a class="k-btn ghost" href="/en/about?route=contact-header#contact">Contact</a><a class="k-mn-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a></div></div></header><!--/k-header-->
 
 <!-- HERO -->
 <section class="ab-hero k-beige">
@@ -338,7 +343,7 @@ a.s2-t:focus-visible{outline:3px solid #fff;outline-offset:3px}
       <div class="k-photo ab-ct-ph"><img src="/photography/hg-11.jpg" alt="A colleague on a call at work" style="object-position:55% 30%" loading="lazy"></div>
       <h2 class="k-h2">WANT TO MOVE FAST?</h2>
       <p class="ab-sub">Book an intro call or drop us a message.</p>
-      <a class="k-btn" href="https://calendly.com/wieke-voids/introduction" target="_blank" rel="noopener noreferrer">Book an intro call</a>
+      <a class="k-btn" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&utm_medium=website&utm_campaign=contact" target="_blank" rel="noopener noreferrer">Book an intro call</a>
       <div class="ab-info ab-info-l">
         <div class="ab-il">Direct contact</div>
         <div class="rows">
@@ -353,13 +358,16 @@ a.s2-t:focus-visible{outline:3px solid #fff;outline-offset:3px}
       </div>
     </div>
     <div class="ab-fwrap" data-reveal>
+        <div class="ab-direct"><span>Already know what you need? Go straight to</span><a href="/en/companies/community-jobboard#vacature">Advertise vacancies</a><a href="/en/companies/recruitment-selection#aanvraag">Recruitment &amp; selection</a><a href="/en/companies/partnerships#aanmelden">Partnerships</a></div>
         <form class="k-form ab-form" id="cform">
           <div class="k-row2">
             <label class="k-field">Name<input name="name" autocomplete="name" required></label>
             <label class="k-field">Company<input name="company" autocomplete="organization"></label>
           </div>
           <label class="k-field">Email<input name="email" type="email" autocomplete="email" required></label>
-          <label class="k-field">What can we help you with?<textarea name="message" rows="4" required></textarea></label>
+          <label class="k-field">What are you looking for?<select name="service" required><option value="">Choose</option><option value="vacature">Share a vacancy in the community</option><option value="ws">Recruitment and selection</option><option value="partnership">Partnership</option><option value="anders">Something else</option></select></label>
+          <label class="k-field"><span>What can we help you with? <span class="ab-opt-l">(optional)</span></span><textarea name="message" rows="4"></textarea></label>
+          <label class="k-consent"><input type="checkbox" name="consent" required><span>I have read the <a href="/en/privacy" target="_blank" rel="noopener">privacy policy</a> and give VOIDS permission to use my details to contact me about my question.</span></label>
           <p class="ab-err" role="alert" hidden>Something went wrong while sending. Try again, or email us directly at contact@voids.agency.</p>
           <button class="k-btn" type="submit">Send message</button>
         </form>
@@ -403,17 +411,28 @@ a.s2-t:focus-visible{outline:3px solid #fff;outline-offset:3px}
 </section>
 
 
-<script src="/site/kit.js?v=dd299948"></script>
+<script src="/site/kit.js?v=5da0a572"></script>
 <script>
 /* contact form: posts to /api/contact (same endpoint and mailbox as the live site) */
 (function(){
   var f=document.getElementById('cform'),s=document.getElementById('csent');
   if(f){
+    /* which button brought them here: ?route=... in the link, or a contact button on this page */
+    var route=new URLSearchParams(location.search).get('route')||'';
+    document.addEventListener('click',function(e){
+      var a=e.target.closest('a[href*="route="][href$="#contact"]');
+      if(!a||a.pathname!==location.pathname||e.metaKey||e.ctrlKey||e.shiftKey)return;
+      e.preventDefault();route=new URL(a.href).searchParams.get('route');
+      document.getElementById('contact').scrollIntoView();
+    });
+    /* the message is only required for "something else" */
+    var sv=f.elements.service,msg=f.elements.message,opt=f.querySelector('.ab-opt-l');
+    sv.addEventListener('change',function(){var o=sv.value==='anders';msg.required=o;opt.hidden=o});
     f.addEventListener('submit',function(e){
       e.preventDefault();
       var b=f.querySelector('button'),err=f.querySelector('.ab-err'),label=b.textContent;b.disabled=true;b.textContent='Sending…';err.hidden=true;
       var d=new FormData(f);
-      fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:d.get('name'),company:d.get('company'),email:d.get('email'),message:d.get('message')})})
+      fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:d.get('name'),company:d.get('company'),email:d.get('email'),message:d.get('message'),service:d.get('service'),route:route,consent:!!d.get('consent')})})
         .then(function(r){if(!r.ok)throw 0;f.hidden=true;s.hidden=false})
         .catch(function(){b.disabled=false;b.textContent=label;err.hidden=false});
     });

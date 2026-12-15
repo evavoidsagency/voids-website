@@ -28,7 +28,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "VOIDS", "legalName": "VOIDS vof", "url": "https://voids.agency", "logo": "https://voids.agency/logo.svg", "description": "VOIDS is een junior talent agency in Amsterdam die hoogopgeleid junior talent verbindt aan ambitieuze bedrijven via werkstudentschappen, stages en starterrollen.", "founder": [{"@type": "Person", "name": "Eva van Raaij"}, {"@type": "Person", "name": "Wieke Sleutjes"}], "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"}, "email": "contact@voids.agency", "sameAs": ["https://www.linkedin.com/company/voidsagency", "https://www.instagram.com/voids_agency/", "https://www.tiktok.com/@voidstalentagency"]}</script>
 <!--/seo-->
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site/kit.css?v=dd299948">
+<link rel="stylesheet" href="/site/kit.css?v=5da0a572">
 <style>
 /* hero */
 .r-hero{padding:92px 0 96px}
@@ -142,7 +142,7 @@
 .rh-title{margin:14px 0 36px;font-size:clamp(30px,3.9vw,56px);line-height:.92;color:var(--ink)}
 .rh-row{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
 .rh-row .k-lead{max-width:640px;margin:0}
-.rh-cta{justify-self:start}
+.rh-cta{justify-self:start;display:flex;flex-wrap:wrap;gap:12px}
 .rh-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:64px;padding:36px 40px;border-radius:24px;background:rgba(255,255,255,.28)}
 .rh-stats .r-stat{display:block!important;background:none;padding:0;border-radius:0}
 .rh-stats .r-stat .n{margin-bottom:2px}
@@ -317,9 +317,6 @@
 .rs-quote-sec .r-quote,.rs-quote-sec .r-quote p{color:var(--ink)}
 .rs-quote-sec .r-person b,.rs-quote-sec .r-person span{color:var(--ink)}
 .rs-quote-sec .k-btn.light{background:var(--purple);color:#fff}
-.rs-cta{background:var(--purple-100);color:var(--ink)}
-.rs-cta .k-h2{color:var(--ink)}
-.rs-cta .k-btn.ghost{color:var(--purple)}
 .rs-num{background-size:cover!important;background-repeat:no-repeat;color:#fff!important;display:flex!important;align-items:flex-end;justify-content:flex-start!important;padding:20px;font-size:46px!important;position:relative;isolation:isolate;overflow:hidden}
 .rs-num::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(24,6,80,.7),rgba(24,6,80,0) 55%)}
 @media(max-width:860px){.rs-num{min-height:120px;font-size:34px!important}}
@@ -430,11 +427,27 @@
 .rf-gu h3{font-family:Anton,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(26px,2.6vw,38px);line-height:1.05;text-transform:uppercase}
 .rf-gu p{font-size:17px;color:rgba(255,255,255,.9)}
 @media(max-width:960px){.rf-g{grid-template-columns:1fr}.rf-b{width:100%!important}.rf-b.b2{width:94%!important}.rf-b.b3{width:88%!important}.rf-b.b4{width:82%!important}.rf-gu{padding:26px 22px}}
+/* aanvraagformulier */
+#aanvraag{scroll-margin-top:70px}
+.rs-ap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.rs-ap .k-form{color:var(--ink)}.rs-ap .k-form .k-btn{justify-content:center}
+.rs-ap-l{display:grid;gap:14px}
+.rs-ap-s{list-style:none;padding:0;display:grid;gap:14px}
+.rs-ap-s li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;padding:20px 22px;border-radius:18px;background:rgba(255,255,255,.1)}
+.rs-ap-s i{font-style:normal;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--purple);display:grid;place-items:center;font:400 22px Anton,sans-serif}
+.rs-ap-s b{display:block;font-size:17px;margin-bottom:2px}
+.rs-ap-s span{font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.84)}
+.rs-ap-call{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 22px;border-radius:18px;background:rgba(255,255,255,.1);font-weight:600}
+.rs-ap-err{font-size:14px;color:#b3261e}
+.rs-ap-sent{padding:40px;border-radius:20px;background:#fff;color:var(--ink)}
+.rs-ap-sent .anton{font-size:32px;text-transform:uppercase;color:var(--purple);margin-bottom:10px}
+@media(max-width:600px){.rh-cta{justify-self:stretch}.rh-cta .k-btn{width:100%;justify-content:center}}
+@media(max-width:960px){.rs-ap{grid-template-columns:1fr;gap:28px}}
 </style>
-<link rel="stylesheet" href="/site/mobile.css?v=dd299948">
+<link rel="stylesheet" href="/site/mobile.css?v=5da0a572">
 </head>
 <body data-nav="companies">
-<!--k-header--><header class="k-header" id="kh"><a class="k-logo" href="/"><img src="/logo.svg" alt="VOIDS"></a><nav class="k-nav"><a href="/talent" class="">Talent</a><span class="k-dd"><a href="/companies" class="on">Bedrijven &#9662;</a><span class="k-dd-menu"><a href="/companies/community-jobboard">Vacatures adverteren</a><a href="/companies/recruitment-selection">Werving &amp; selectie</a><a href="/companies/partnerships">Partnerships</a></span></span><a href="/impact" class="">Impact</a><a href="/about" class="">Over ons</a><a href="/blog" class="">Blog</a><a href="/jobboard" class="">Jobs</a></nav><span class="k-sp"></span><span class="k-lang"><b>NL</b><a href="/en/companies/recruitment-selection">EN</a></span><a class="k-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a><a class="k-hbtn" href="/about#contact">Contact</a><a class="k-hbtn p" href="/pager">Word lid van de talentpool</a><button class="k-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="k-mnav"><span class="k-bars" aria-hidden="true"><i></i><i></i></span></button><div class="k-mnav" id="k-mnav"><nav aria-label="Menu"><a class="k-mn" href="/talent">Talent</a><a class="k-mn on" href="/companies">Bedrijven</a><div class="k-mn-sub"><a href="/companies/community-jobboard">Vacatures adverteren</a><a href="/companies/recruitment-selection">Werving &amp; selectie</a><a href="/companies/partnerships">Partnerships</a></div><a class="k-mn" href="/impact">Impact</a><a class="k-mn" href="/about">Over ons</a><a class="k-mn" href="/blog">Blog</a><a class="k-mn" href="/jobboard">Jobs</a></nav><div class="k-mn-cta"><a class="k-btn" href="/pager">Word lid van de talentpool</a><a class="k-btn ghost" href="/about#contact">Contact</a><a class="k-mn-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a></div></div></header><!--/k-header-->
+<!--k-header--><header class="k-header" id="kh"><a class="k-logo" href="/"><img src="/logo.svg" alt="VOIDS"></a><nav class="k-nav"><a href="/talent" class="">Talent</a><span class="k-dd"><a href="/companies" class="on">Bedrijven &#9662;</a><span class="k-dd-menu"><a href="/companies/community-jobboard">Vacatures adverteren</a><a href="/companies/recruitment-selection">Werving &amp; selectie</a><a href="/companies/partnerships">Partnerships</a></span></span><a href="/impact" class="">Impact</a><a href="/about" class="">Over ons</a><a href="/blog" class="">Blog</a><a href="/jobboard" class="">Jobs</a></nav><span class="k-sp"></span><span class="k-lang"><b>NL</b><a href="/en/companies/recruitment-selection">EN</a></span><a class="k-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a><a class="k-hbtn" href="/about?route=contact-header#contact">Contact</a><a class="k-hbtn p" href="/pager">Word lid van de talentpool</a><button class="k-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="k-mnav"><span class="k-bars" aria-hidden="true"><i></i><i></i></span></button><div class="k-mnav" id="k-mnav"><nav aria-label="Menu"><a class="k-mn" href="/talent">Talent</a><a class="k-mn on" href="/companies">Bedrijven</a><div class="k-mn-sub"><a href="/companies/community-jobboard">Vacatures adverteren</a><a href="/companies/recruitment-selection">Werving &amp; selectie</a><a href="/companies/partnerships">Partnerships</a></div><a class="k-mn" href="/impact">Impact</a><a class="k-mn" href="/about">Over ons</a><a class="k-mn" href="/blog">Blog</a><a class="k-mn" href="/jobboard">Jobs</a></nav><div class="k-mn-cta"><a class="k-btn" href="/pager">Word lid van de talentpool</a><a class="k-btn ghost" href="/about?route=contact-header#contact">Contact</a><a class="k-mn-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a></div></div></header><!--/k-header-->
 
 <!-- 1 HERO: wide blue statement, process-first -->
 <section class="k-blue rh-hero">
@@ -443,7 +456,7 @@
       <span class="k-eyebrow">Werving &amp; selectie</span>
       <h1 class="k-h1 rh-title">HET HELE PROCES,<br>UIT HANDEN.</h1>
       <p class="k-lead">Wij zoeken in opdracht van jouw organisatie naar junior talent, van werkstudent tot stagiair en starter. Wij filteren en spreken de kandidaten, jij krijgt een shortlist van 3 tot 5 geselecteerden en kiest wie het best past.</p>
-      <div class="rh-cta"><a class="k-btn light" href="https://calendly.com/wieke-voids/introduction" target="_blank" rel="noopener">Plan een kennismaking</a></div>
+      <div class="rh-cta"><a class="k-btn light" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&amp;utm_medium=website&amp;utm_campaign=werving-selectie" target="_blank" rel="noopener">Plan een kennismaking</a><a class="k-btn ghost" href="#aanvraag">Vertel ons wat je zoekt</a></div>
     </div>
     <div class="rh-stats">
       <div class="r-stat" data-reveal><span class="n">3-5</span><p>geselecteerde kandidaten per shortlist, allemaal al gesproken</p></div>
@@ -584,7 +597,7 @@
     </div>
     
     <div class="rs-toggle"><button type="button" class="on" data-o="0">Per plaatsing</button><button type="button" class="" data-o="1">Vaker werven?</button></div>
-    <div class="rs-ops"><div class="rs-op on" data-p="0"><div class="big anton">Per plaatsing</div><span class="k-badge">Eenmalig</span><ul class="k-list"><li>Eén tarief, alleen bij een succesvolle plaatsing</li><li>Geen doorlopende verplichting of vast contract</li><li>Ideaal voor een concrete, eenmalige vacature</li></ul><div class="ft"><a class="k-btn blue" href="https://calendly.com/wieke-voids/introduction" target="_blank" rel="noopener">Vraag naar het per-plaatsing tarief</a></div></div><div class="rs-op" data-p="1"><div class="big anton">Vaker werven?</div><span class="k-badge">Via een partnership</span><p class="rs-vl">Voorbeelden van voordelen als partner:</p><ul class="k-list"><li>Gunstiger tarief bij doorlopend werven</li><li>Naadloze vervanging zodra een werkstudent stopt</li><li>Binnen 30 dagen versterking uit onze community van 4.000+ studenten</li></ul><div class="ft"><a class="k-btn" href="/companies/partnerships">Bekijk partnerships</a><p class="rs-pn">Een partnership is maatwerk en alles is bespreekbaar. Het kan ook alleen over zichtbaarheid gaan, bijvoorbeeld employer branding of inhouse dagen.</p></div></div></div>
+    <div class="rs-ops"><div class="rs-op on" data-p="0"><div class="big anton">Per plaatsing</div><span class="k-badge">Eenmalig</span><ul class="k-list"><li>Eén tarief, alleen bij een succesvolle plaatsing</li><li>Geen doorlopende verplichting of vast contract</li><li>Ideaal voor een concrete, eenmalige vacature</li></ul><div class="ft"><a class="k-btn blue" href="#aanvraag">Vraag naar het per-plaatsing tarief</a></div></div><div class="rs-op" data-p="1"><div class="big anton">Vaker werven?</div><span class="k-badge">Via een partnership</span><p class="rs-vl">Voorbeelden van voordelen als partner:</p><ul class="k-list"><li>Gunstiger tarief bij doorlopend werven</li><li>Naadloze vervanging zodra een werkstudent stopt</li><li>Binnen 30 dagen versterking uit onze community van 4.000+ studenten</li></ul><div class="ft"><a class="k-btn" href="/companies/partnerships">Bekijk partnerships</a><p class="rs-pn">Een partnership is maatwerk en alles is bespreekbaar. Het kan ook alleen over zichtbaarheid gaan, bijvoorbeeld employer branding of inhouse dagen.</p></div></div></div>
   </div>
 </section>
 
@@ -639,12 +652,35 @@
   </div>
 </section>
 
-<section class="k-cta rs-cta">
+<!-- 9 AANVRAAG: own form, so the service is always known -->
+<section class="k-sec k-purple" id="aanvraag">
   <div class="k-wrap">
-    <h2 class="k-h2">KLAAR OM TE SCHALEN?</h2>
-    <div class="c-actions">
-      <a class="k-btn ghost" href="/about#contact" style="color:#000">Vraag meer info aan</a>
-      <a class="k-btn" href="https://calendly.com/wieke-voids/introduction" target="_blank" rel="noopener">Plan een kennismaking</a>
+    <div class="k-head">
+      <h2 class="k-h2" data-reveal>KLAAR OM TE SCHALEN?</h2>
+      <p class="k-lead" data-reveal data-delay="80">Vertel ons wie je zoekt, dan nemen we contact op om de werving en selectie samen door te spreken.</p>
+    </div>
+    <div class="rs-ap">
+      <div class="rs-ap-l">
+        <ol class="rs-ap-s" data-reveal>
+          <li><i>1</i><div><b>Jij vertelt wie je zoekt</b><span>Twee minuten werk: de rol, de uren en wanneer je wilt starten.</span></div></li>
+          <li><i>2</i><div><b>Wij nemen contact op</b><span>Voor een kennismaking en om de rol goed te begrijpen.</span></div></li>
+          <li><i>3</i><div><b>Wij zoeken, jij kiest</b><span>Je krijgt een shortlist van 3 tot 5 kandidaten die we al gesproken hebben.</span></div></li>
+        </ol>
+        <div class="rs-ap-call" data-reveal><span>Liever meteen sparren?</span><a class="k-btn ghost" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&amp;utm_medium=website&amp;utm_campaign=werving-selectie" target="_blank" rel="noopener">Plan een kennismaking</a></div>
+      </div>
+      <div data-reveal data-delay="100">
+        <form class="k-form" id="rform" novalidate>
+          <div class="k-row2"><label class="k-field">Naam<input name="name" autocomplete="name" required></label><label class="k-field">Bedrijf<input name="company" autocomplete="organization" required></label></div>
+          <div class="k-row2"><label class="k-field">E-mail<input name="email" type="email" autocomplete="email" required></label><label class="k-field">Rol<input name="role" required></label></div>
+          <div class="k-row2"><label class="k-field">Uren per week<input name="hours" required></label><label class="k-field">Gewenste startdatum<input name="start" placeholder="Een datum of zo snel mogelijk" required></label></div>
+          <label class="k-field">Werkplek<select name="workplace" required><option value="">Kies</option><option value="office">Op kantoor</option><option value="hybrid">Hybride</option><option value="remote">Remote</option></select></label>
+          <label class="k-field">Toelichting (optioneel)<textarea name="note" rows="3"></textarea></label>
+          <label class="k-consent"><input type="checkbox" name="consent" required><span>Ik heb het <a href="/privacy" target="_blank" rel="noopener">privacybeleid</a> gelezen en geef VOIDS toestemming om mijn gegevens te gebruiken om contact met me op te nemen over mijn aanvraag.</span></label>
+          <p class="rs-ap-err" role="alert" hidden>Er ging iets mis bij het versturen. Probeer het nog eens, of mail ons direct op contact@voids.agency.</p>
+          <button class="k-btn" type="submit" data-sending="Versturen…">Verstuur aanvraag</button>
+        </form>
+        <div class="rs-ap-sent" role="status" aria-live="polite" hidden><div class="anton">Aanvraag verstuurd.</div><p>Dankjewel. We nemen op korte termijn contact met je op.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -666,11 +702,22 @@
 })();
 </script>
 <!--k-footer--><footer class="k-footer"><div class="k-wrap"><div><a class="k-logo" href="/" style="padding:0"><img src="/logo.svg" alt="VOIDS" style="height:24px;filter:brightness(0) invert(1)"></a><p>Wij verbinden hoogopgeleid talent aan ambitieuze organisaties.</p></div><div><h4>Menu</h4><a href="/talent">Talent</a><a href="/companies">Bedrijven</a><a href="/impact">Impact</a><a href="/about">Over ons</a><a href="/blog">Blog</a><a href="/jobboard">Jobs</a></div><div><h4>Meer</h4><a href="/faq">FAQ</a><a href="/terms">Voorwaarden</a><a href="/privacy">Privacy</a></div><div><h4>Blijf op de hoogte</h4><a href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener" style="padding:0">Vacaturemeldingen en community-updates via WhatsApp</a><a href="https://linktr.ee/voidsagency" target="_blank" rel="noopener" style="padding:0;margin-top:8px">Vacatures van deze week &rarr;</a><div class="k-soc"><a href="https://www.linkedin.com/company/voidsagency" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/voids_agency/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@voidstalentagency" target="_blank" rel="noopener">TikTok</a></div></div><div class="k-base"><span>© 2026 VOIDS.agency, Amsterdam</span><span>contact@voids.agency</span></div></div></footer><!--/k-footer-->
-<script src="/site/kit.js?v=dd299948"></script>
+<script src="/site/kit.js?v=5da0a572"></script>
 <script>
 (function(){
   var tb=[].slice.call(document.querySelectorAll('.rm-tabs button')),pn=[].slice.call(document.querySelectorAll('.rm-panel'));
   tb.forEach(function(b){b.addEventListener('click',function(){var m=b.getAttribute('data-m');tb.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});pn.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-m')===m)})})});
+  /* request form */
+  var f=document.getElementById('rform'),sent=document.querySelector('.rs-ap-sent'),err=f.querySelector('.rs-ap-err');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return}
+    var b=f.querySelector('[type=submit]'),label=b.textContent,d=new FormData(f);
+    b.disabled=true;b.textContent=b.getAttribute('data-sending');err.hidden=true;
+    fetch('/api/recruitment-request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:d.get('name'),company:d.get('company'),email:d.get('email'),role:d.get('role'),hours:d.get('hours'),start:d.get('start'),workplace:d.get('workplace'),note:d.get('note'),consent:!!d.get('consent')})})
+      .then(function(r){if(!r.ok)throw 0;f.hidden=true;sent.hidden=false})
+      .catch(function(){err.hidden=false;b.disabled=false;b.textContent=label});
+  });
 })();
 </script>
 </body>

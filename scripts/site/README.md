@@ -29,6 +29,21 @@ The old React pages under `app/(nl)` and `app/en` are shadowed by those rewrites
 Order: edit NL page -> `run_tr.py` -> (`genblog.js` if blog changed) -> `partners.py` -> `finalize.py`.
 `partners.py` fills the impact partner blocks (Impact page and home) from `lib/content/partners.json`; see [`PARTNERS.md`](PARTNERS.md).
 
+## Company forms and mails
+
+All company forms mail contact@voids.agency via `lib/company-mail.ts`, with the same subject
+(`Nieuwe aanvraag van {Bedrijf}: {Dienst} (via {Route})`) and Dienst and Route on top of the body.
+
+| Form | API route | Dienst | Route |
+| --- | --- | --- | --- |
+| `/companies/community-jobboard#vacature` | `/api/vacancy-request` | Vacature delen | `jobboard-formulier` |
+| `/companies/recruitment-selection#aanvraag` | `/api/recruitment-request` | Werving en selectie | `ws-formulier` |
+| `/companies/partnerships#aanmelden` | `/api/partner-request` | Partnership | `partnerships-formulier` |
+| `/about#contact` | `/api/contact` | chosen by the visitor | `?route=` in the link: `contact-header`, `contact-blog`, `overzicht-meer-info`; otherwise `contact-pagina` |
+
+A new button to the general form needs its own `?route=` value, also in `ROUTES` in `app/api/contact/route.ts`.
+Calendly links carry `utm_campaign` with the page they are on. The talent pool mails are separate (`/api/talent-signup`).
+
 ## Environment variables
 
 | Variable | Used for |

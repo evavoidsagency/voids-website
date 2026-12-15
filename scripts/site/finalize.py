@@ -211,7 +211,7 @@ def mnav_html(lang, cur):
             rows += '<div class="k-mn-sub">' + "".join(f'<a href="{u}">{esc(t)}</a>' for t, u in serv) + "</div>"
     return (f'<div class="k-mnav" id="k-mnav"><nav aria-label="Menu">{rows}</nav><div class="k-mn-cta">'
             f'<a class="k-btn" href="{U(lang, "pager")}">{esc(L["pool"])}</a>'
-            f'<a class="k-btn ghost" href="{U(lang, "about")}#contact">{esc(L["contact"])}</a>'
+            f'<a class="k-btn ghost" href="{U(lang, "about")}?route=contact-header#contact">{esc(L["contact"])}</a>'
             f'<a class="k-mn-wa" href="{WA_URL}" target="_blank" rel="noopener">{WA_ICON}{esc(L["wa"])}</a></div></div>')
 
 
@@ -234,7 +234,7 @@ def header_html(lang, cur, other_url):
     return (f'<header class="k-header" id="kh"><a class="k-logo" href="{U(lang, "")}"><img src="/logo.svg" alt="VOIDS"></a>'
             f'<nav class="k-nav">{links}</nav><span class="k-sp"></span>{pill}'
             f'<a class="k-wa" href="{WA_URL}" target="_blank" rel="noopener">{WA_ICON}{esc(L["wa"])}</a>'
-            f'<a class="k-hbtn" href="{U(lang, "about")}#contact">{esc(L["contact"])}</a>'
+            f'<a class="k-hbtn" href="{U(lang, "about")}?route=contact-header#contact">{esc(L["contact"])}</a>'
             f'<a class="k-hbtn p" href="{U(lang, "pager")}">{esc(L["pool"])}</a>{BURGER}{mnav_html(lang, cur)}</header>')
 
 
