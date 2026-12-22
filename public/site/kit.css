@@ -436,3 +436,13 @@ body[data-nav=companies] .k-hbtn.p{background:none;color:var(--ink);box-shadow:i
 body[data-nav=companies] .k-header .k-burger{order:2}body[data-nav=companies] .k-header .k-mnav{order:3}
 body[data-nav=companies] .k-mn-cta .k-btn:not(.ghost){background:none;color:var(--purple);box-shadow:inset 0 0 0 1.5px currentColor}
 body[data-nav=companies] .k-mn-cta .k-btn.ghost{order:-1;background:var(--purple);color:#fff;box-shadow:none}
+
+/* section heads: intro text always sits under the heading, never floating beside it */
+@media(min-width:961px){
+  .k-sec .k-head,.k-head{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}
+  .k-head>.k-h2{padding-right:0}
+  .k-sec .k-head>.k-lead,.k-sec .k-head>.k-p{grid-column:1!important;grid-row:3!important;max-width:46em!important;padding-top:16px!important;text-wrap:balance!important}
+  .k-sec .k-head[data-wide]>.k-lead{max-width:none!important;text-wrap:pretty!important}
+  .k-hero.solo .k-wrap>div:first-child{grid-template-columns:minmax(0,1fr)}
+  .k-hero.solo .k-wrap>div:first-child>.k-lead{grid-column:1;grid-row:3;max-width:46em!important;margin-top:18px!important}
+}
