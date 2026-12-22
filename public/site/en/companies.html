@@ -28,66 +28,19 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "VOIDS", "legalName": "VOIDS vof", "url": "https://voids.agency", "logo": "https://voids.agency/logo.svg", "description": "VOIDS is een junior talent agency in Amsterdam die hoogopgeleid junior talent verbindt aan ambitieuze bedrijven via werkstudentschappen, stages en starterrollen.", "founder": [{"@type": "Person", "name": "Eva van Raaij"}, {"@type": "Person", "name": "Wieke Sleutjes"}], "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"}, "email": "contact@voids.agency", "sameAs": ["https://www.linkedin.com/company/voidsagency", "https://www.instagram.com/voids_agency/", "https://www.tiktok.com/@voidstalentagency"]}</script>
 <!--/seo-->
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site/kit.css?v=db573e31">
+<link rel="stylesheet" href="/site/kit.css?v=6bb3ba12">
 <style>
 /* hero */
-.c-hero{padding:92px 0 96px}
-.c-hero .k-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center}
-.c-hero h1{margin:16px 0 26px}
 .c-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
 .c-chips .k-badge{background:rgba(255,255,255,.16);color:#fff}
-.c-hero .k-lead{max-width:560px}
-.c-stats{display:grid;gap:14px}
-.c-stat{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:baseline;padding:24px 28px;border-radius:18px;background:rgba(255,255,255,.1)}
-.c-stat .n{font-family:Anton,"Arial Narrow",sans-serif;font-size:clamp(26.7px,2.9vw,40px);line-height:1;color:#fff;white-space:nowrap}
-.c-stat p{font-size:14.5px;line-height:1.45;color:var(--purple-100)}
-
-/* services tabs */
-.c-svc{display:grid;grid-template-columns:1fr 1.05fr;gap:28px;align-items:stretch}
-.c-svc .k-photo{height:100%;min-height:320px;aspect-ratio:auto}
-
 /* services: one wide photo stage, copy on a calm gradient */
-.c-svc{position:relative;display:block;min-height:500px;border-radius:24px;overflow:hidden;isolation:isolate}
-.c-svc .k-photo{position:absolute;inset:0;height:100%;min-height:0;border-radius:0;background:#27097a}
-.c-svc .k-photo img{position:absolute;top:0;right:0;left:auto;width:70%;height:100%;object-fit:cover}
-.c-svc::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,#27097a 0%,#27097a 30%,rgba(39,9,122,0) 52%);pointer-events:none}
-.c-svc .c-svc-card{position:relative;z-index:1;background:none;color:#fff;max-width:520px;min-height:500px;padding:48px;justify-content:flex-end;border-radius:0}
-.c-svc-card .k-eyebrow{color:var(--purple-200)}
-.c-svc-card h3.anton,.c-svc-card .k-p{color:#fff}
-.c-svc-card .k-p{color:rgba(255,255,255,.86)}
-.c-svc-card .c-link{color:#fff}
-.c-svc-card .k-badge{background:rgba(255,255,255,.16);color:#fff}
-@media(max-width:960px){.c-svc::after{background:linear-gradient(0deg,rgba(24,6,80,.92) 0%,rgba(24,6,80,.5) 60%,rgba(24,6,80,.1) 100%)}.c-svc .c-svc-card{max-width:none;padding:28px 22px;min-height:460px}.c-svc .k-photo img{width:100%;left:0}}
-.c-svc-card{padding:44px 44px;border-radius:20px;background:var(--beige);display:flex;flex-direction:column;justify-content:center}
-.c-svc-card .k-eyebrow{margin-bottom:10px}
-.c-svc-card h3.anton{font-size:clamp(22.7px,2.4vw,34px);line-height:1.05;margin-bottom:16px}
-.c-svc-card .k-p{font-size:17px;margin-bottom:22px}
-.c-buy{font-weight:700;font-size:15px;letter-spacing:.01em;color:#fff;margin:-6px 0 14px}
-.c-chiprow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-
 .c-link{font-weight:700;font-size:15px;color:var(--purple);text-decoration:none;display:inline-block;transition:transform .2s}
 .c-link:hover{transform:translateX(4px)}
 .c-link.light{color:#fff}
-
-/* profiles */
-
 /* talent block: headline left, copy + chips right (full-width, no dead right side) */
-.c-tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,80px);align-items:start}
-.c-tl-e{grid-column:1/-1;margin-bottom:12px}
-.c-tl-l{display:flex;flex-direction:column;gap:12px;align-items:flex-start}.c-tl-l .k-h2{margin:0}.c-tl-r{padding-top:.2em}.c-tl-r .k-lead{padding-top:0!important}
-.c-tl-l .k-go{margin-top:18px}
-.k-sec .c-tl-r p.k-lead{margin:0;max-width:none!important}
-@media(min-width:1100px){.c-tl-roles .c-roles{flex-wrap:nowrap;gap:8px}.c-tl-roles .c-roles span{flex:1 1 auto;padding:10px 8px;font-size:clamp(12px,.98vw,14px);white-space:nowrap;min-width:0}}
-.c-tl-roles{margin-top:34px}.c-tl-roles .c-roles{margin:0 0 26px}
-@media(max-width:960px){.c-tl{grid-template-columns:1fr;gap:20px}}
 .c-roles{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 32px}
 .c-roles span{background:var(--purple-100);color:var(--purple)}
 .c-roles span:nth-child(even){background:var(--blue-100);color:var(--blue-700)}
-
-/* band */
-.c-band{position:relative;width:100%;aspect-ratio:3/1;max-height:560px;overflow:hidden}
-.c-band img{width:100%;height:100%;object-fit:cover}
-
 /* why ws */
 .c-bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(250px,auto);gap:16px}
 .bt{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:26px 26px 28px;border-radius:26px;background:#fff;overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
@@ -101,11 +54,6 @@
 .bt-a .bt-ic{background:rgba(255,255,255,.16);color:#fff}.bt-a p{color:rgba(255,255,255,.8);max-width:22em}
 .bt-a h3{font-size:clamp(26px,2.6vw,38px)}
 .bt-top{display:flex;justify-content:space-between;align-items:flex-start}
-.bt-bars{display:flex;align-items:flex-end;gap:9px;height:96px}
-.bt-bars i{display:block;width:16px;height:var(--h);border-radius:8px;background:rgba(255,255,255,.28);transform-origin:bottom;transform:scaleY(.25);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.bt-a.in .bt-bars i{transform:scaleY(1);animation:btb 5s ease-in-out infinite}
-.bt-bars i:nth-child(2){transition-delay:.1s;animation-delay:.6s!important}.bt-bars i:nth-child(3){transition-delay:.2s;animation-delay:1.2s!important}.bt-bars i:nth-child(4){transition-delay:.3s;animation-delay:1.8s!important}.bt-bars i:nth-child(5){transition-delay:.4s;animation-delay:2.4s!important}
-.bt-bars i:nth-child(4){background:#fff}
 @keyframes btb{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.72)}}
 .bt-c{color:#fff;background:var(--ink)}
 .bt-c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
@@ -114,76 +62,24 @@
 .bt-c .bt-ic{background:#fff}.bt-c p{color:rgba(255,255,255,.85)}
 .bt-d{background:var(--blue-100,#e4ecff)}.bt-d .bt-ic{background:#fff}
 .bt-e .bt-ic{background:var(--purple-100)}
-.bt-f{grid-column:span 2;flex-direction:row;align-items:center;justify-content:flex-start;gap:clamp(24px,3.4vw,48px);background:var(--ink);color:#fff}
-.bt-f .n{font-family:Anton,"Arial Narrow",sans-serif;font-size:clamp(64px,7vw,104px);line-height:.9;color:#fff;flex:none}
-.bt-f .bt-fx{display:grid;gap:12px;align-content:center}
-.bt-f .k-eyebrow{color:rgba(255,255,255,.62)}
-.bt-f p{font-size:clamp(15px,1.15vw,17px);color:rgba(255,255,255,.86);max-width:30em}
-/* benefits: five equal tiles (one benefit each), the 81% fact as a separate callout below */
 /* why-head: heading over tile columns 1-2, intro over columns 3-5 (same grid as the five tiles) */
-.wh-head{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:24px;align-items:start;margin-bottom:8px;grid-template-rows:auto auto auto}
-.wh-e{grid-column:1/-1;grid-row:1;margin-bottom:12px}.wh-h{grid-column:1/-1;grid-row:2;margin:0;padding-top:.08em}
-.wh-r{grid-column:1/-1;grid-row:3;display:grid;gap:12px;align-self:start;margin-top:22px}
-.wh-lead{margin:0;font-size:clamp(20px,1.9vw,27px);line-height:1.22;font-weight:600;letter-spacing:-.02em;color:var(--ink);text-wrap:pretty}
-.wh-sub{margin:0;font-size:16px;line-height:1.6;color:var(--soft);max-width:none!important}
-@media(max-width:1100px){.wh-head{grid-template-columns:1fr;row-gap:18px}.wh-e,.wh-h,.wh-r{grid-column:1;grid-row:auto}}
-.bt-label{margin:56px 0 24px}
 .c-bento{grid-template-columns:repeat(5,minmax(0,1fr))!important;grid-auto-rows:auto!important;gap:24px!important}
 .bt{justify-content:flex-start!important;gap:20px!important;min-height:0!important;padding:32px 28px 34px}
-.bt-a{grid-column:auto!important}.bt-bars{display:none}
+.bt-a{grid-column:auto!important}
 .bt-top{display:block}
 .bt-a h3{font-size:clamp(20px,1.7vw,24px)!important}
 .bt-c{background:color-mix(in srgb,var(--purple) 20%,#fff)!important;color:var(--ink)!important}.bt-c img,.bt-c::after{display:none!important}.bt-c p{color:var(--soft)!important}.bt-c .bt-ic{background:#fff!important}
 .bt-d{background:var(--blue-100,#e4ecff)}
-.bt-f{grid-column:1/-1!important;padding:36px 48px!important;margin-top:8px}.bt-f p{max-width:none!important;font-size:clamp(17px,1.5vw,21px)!important;line-height:1.5}.bt-f .bt-fx{flex:1}
-.bt-tx{margin-top:0}.bt:not(.bt-f) h3{min-height:2.3em;display:flex;align-items:flex-end;margin-bottom:8px!important}.bt-f{background:var(--purple-700,#27097a)!important}.bt-f .n{font-size:clamp(56px,6vw,88px)!important}.bt-f .bt-fx{gap:8px}
+.bt-tx{margin-top:0}
 @media(max-width:1100px){.c-bento{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:640px){.c-bento{grid-template-columns:1fr!important}}
 @media(max-width:1100px){.c-bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.c-bento{grid-template-columns:1fr}.bt-a,.bt-f{grid-column:auto}.bt-f{flex-direction:column;align-items:flex-start}}
-@media(prefers-reduced-motion:reduce){.bt-a.in .bt-bars i{animation:none}.bt-bars i{transition:none;transform:none}}
-.c-why{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.c-why .k-tile{padding:26px 22px}
-.c-why .k-icon{width:48px;height:48px;border-radius:50%}
-.c-why .k-h3{font-family:Inter,sans-serif;font-size:24px;line-height:1.1;font-weight:600;letter-spacing:-.01em;text-transform:none}
-.c-retention{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;margin-top:20px;padding:34px 40px;border-radius:20px;background:var(--purple);color:#fff}
-.c-retention .n{font-family:Anton,"Arial Narrow",sans-serif;font-size:clamp(34.3px,4.3vw,60px);line-height:.95;color:#fff}
-.c-retention .k-eyebrow{color:var(--purple-200);margin-bottom:8px;display:block}
-.c-retention p{font-size:18px;line-height:1.55;max-width:760px;color:rgba(255,255,255,.9)}
-
-/* comparison */
-.c-cmps{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr;gap:0 22px}
-.c-cmp{grid-row:span 3;display:grid;grid-template-rows:subgrid;padding:34px;border-radius:20px;background:var(--beige)}
-.c-cmp .hd .k-h2{font-size:clamp(20.6px,2.1vw,28px)}
-.c-cmp .hd .k-p{margin:12px 0 22px;font-size:15.5px}
-.c-cmp .k-panel.on{display:flex;flex-direction:column}.c-cmp .c-pan{flex:1;display:flex;flex-direction:column}.c-cmp .c-pan ul{flex:1;grid-auto-rows:1fr}.c-cmp .c-pan li{min-height:76px}
-.c-cmp .k-tabs{margin-bottom:18px;align-self:start}
-.c-cmp .k-tabs button{background:#fff}
-.c-cmp .k-tabs button.on{background:var(--purple)}
-.c-cmp .k-tabs.b button.on{background:var(--blue)}
-.c-pan{border-radius:16px;padding:24px;background:var(--purple-100)}
-.c-pan.b{background:var(--blue-100)}
-.c-pan-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-.c-pan-hd .anton{font-size:21px;color:var(--purple)}
-.c-pan.b .c-pan-hd .anton{color:var(--blue-700)}
-.c-pan-hd .k-badge{background:#fff;white-space:nowrap}
-.c-pan ul{list-style:none;padding:0;display:grid;gap:8px}
-.c-pan li{display:flex;gap:12px;align-items:center;padding:13px 16px;border-radius:10px;background:#fff;font-size:14.5px;line-height:1.5;color:var(--soft)}
-.c-pan li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:var(--purple) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.5 10.5l3 3 6-7'/%3E%3C/svg%3E") center/12px no-repeat}
-.c-pan.b li::before{background-color:var(--blue)}
-.c-right{text-align:right;margin-top:26px}
-
+@media(max-width:640px){.c-bento{grid-template-columns:1fr}.bt-a{grid-column:auto}}
 /* calculator */
-.c-calc-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:36px}
 .c-slider{display:flex;align-items:center;gap:20px;padding:22px 28px;border-radius:16px;background:#fff;margin-bottom:18px}
 .c-slider label{font-weight:600;font-size:15px;white-space:nowrap}
 .c-slider input{flex:1;accent-color:var(--purple);height:28px;min-width:0}
 .c-slider output{font-family:Anton,sans-serif;font-size:28px;color:var(--purple);min-width:74px;text-align:right}
-.c-cost{align-items:flex-start}
-.c-cost .nm{font-weight:700;font-size:17px}
-.c-cost .amt{font-family:Anton,"Arial Narrow",sans-serif;font-size:clamp(33.8px,3.7vw,50px);line-height:1;margin:16px 0 8px;color:var(--purple)}
-.c-cost .lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--purple)}
-.c-cost .note{margin-top:auto;padding-top:18px;font-size:14.5px;color:var(--muted)}
 /* tray: details behind toggles, one open at a time */
 .c-tray{margin-top:28px}
 .c-tray-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -205,9 +101,6 @@
 .c-tp.c-stage{margin-top:14px;padding:30px 34px}
 @media(max-width:860px){.c-cols{grid-template-columns:1fr}.c-tp{padding:24px 22px}}
 @media(prefers-reduced-motion:reduce){.c-tp{animation:none}}
-.c-sub-note{margin-top:26px;font-size:15px;color:var(--muted)}
-.c-sub-note a{font-weight:700;color:var(--purple)}
-
 /* stage */
 .c-stage{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin-top:32px;padding:40px;border-radius:22px;background:#fff;scroll-margin-top:90px}
 .c-stage-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -218,41 +111,19 @@
 .c-stage-stats .v{font-family:Anton,"Arial Narrow",sans-serif;font-size:clamp(20.2px,2vw,28px);line-height:1;color:var(--ink);margin-top:auto}
 .c-stage-stats .hl .v{color:var(--purple)}
 .c-stage .k-eyebrow{display:block;margin-bottom:12px}
-.c-foot{margin-top:22px}
-.c-foot summary{cursor:pointer;font-weight:600;font-size:14.5px;color:var(--purple);list-style:none}
-.c-foot summary::-webkit-details-marker{display:none}
-.c-foot summary::after{content:" +"}
-.c-foot[open] summary::after{content:" \2212"}
-.c-foot p{margin-top:12px;font-size:13.5px;line-height:1.65;color:var(--muted);max-width:760px}
-.c-impact{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:20px;padding:30px 36px;border-radius:20px;background:var(--purple-100)}
-.c-impact .ic{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none}
-.c-impact p{flex:1;min-width:260px;font-size:17px;line-height:1.6;font-weight:500}
-
 /* final cta */
 .c-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
-
-@media(max-width:1100px){.c-why{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:960px){
-  .c-hero{padding:64px 0 56px}
-  .c-hero .k-wrap,.c-svc,.c-cmps,.c-calc-head,.c-stage,.c-retention{grid-template-columns:1fr}
-  .c-hero .k-wrap{gap:36px}
-  .c-svc-card{padding:30px 26px}
-  .c-cmps{display:grid;gap:22px}
-  .c-cmp{grid-row:auto;display:flex;flex-direction:column;padding:26px}
-  .c-why{grid-template-columns:repeat(2,1fr)}
-  .c-retention{gap:14px;padding:28px}
+  .c-stage{grid-template-columns:1fr}
   .c-stage{padding:28px 24px;gap:28px}
   .c-actions{justify-content:flex-start}
-  .c-calc-head{gap:12px}
 }
 @media(max-width:600px){
   .k-wrap{padding:0 20px}
-  .c-why{grid-template-columns:1fr}
   .c-stage-stats{grid-template-columns:1fr}
   .c-stage-stats div{flex-direction:row;align-items:baseline;justify-content:space-between}
   .c-slider{flex-wrap:wrap;gap:10px 16px;padding:20px}
   .c-slider input{flex:1 1 100%;order:3}
-  .c-right{text-align:left}
 }
 .ch-hero{padding:64px 0;overflow:hidden}
 .ch-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
@@ -260,37 +131,11 @@
 .ch-text .k-h1{margin:14px 0 20px;font-size:clamp(26.7px,3.6vw,56px)}
 .ch-photo{position:relative;height:clamp(340px,32vw,440px);border-radius:24px;overflow:hidden;background:var(--purple-200)}
 .ch-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.ch-strip{padding:64px 0}
 .ch-hero .k-badge{background:var(--purple);color:#fff}
 @media(max-width:960px){.ch-grid{grid-template-columns:1fr;gap:32px}.ch-text{padding-bottom:0}.ch-photo{height:300px;border-radius:20px}.ch-hero{padding:40px 0 48px}}
 /* page-wide: wider leads, balanced split */
-.c-tl{grid-template-columns:minmax(0,1fr);gap:0}.c-tl .c-tl-r{margin-top:20px}
 .k-sec .k-head{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
 .k-sec .k-head .k-lead{max-width:none}
-.k-split .k-p{max-width:none}
-
-/* stats v2: three cards with live mini-visuals */
-.ch-strip{padding:56px 0}
-.sv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.sv-card{display:flex;flex-direction:column;gap:4px;padding:20px 24px 22px;border-radius:24px;background:#fff}
-.sv-vis{height:68px;margin-bottom:10px;display:flex;align-items:center}
-.sv-vis svg{height:68px;width:68px;transform:rotate(-90deg)}
-.sv-vis circle{fill:none;stroke-width:12;stroke-linecap:round}
-.sv-vis .bg{stroke:var(--purple-100)}
-.sv-vis .fg{stroke:var(--purple);stroke-dasharray:0 100;transition:stroke-dasharray 1.6s cubic-bezier(.2,.8,.2,1) .3s}
-.sv-card.in .sv-vis .fg{stroke-dasharray:var(--len) 100}
-.sv-dots{display:grid;grid-template-columns:repeat(20,1fr);gap:5px;align-content:center}
-.sv-dots i{display:block;aspect-ratio:1;border-radius:50%;background:var(--purple-100);transition:background .4s}
-.sv-dots i.on{background:var(--purple)}
-.sv-card .n{font-size:clamp(34px,3.4vw,48px);line-height:1;color:var(--purple)}
-.sv-card p{margin:2px 0 0;font-size:14px;line-height:1.5;color:var(--soft);max-width:22em}
-.sv-pie svg{transform:none!important;height:68px;width:68px;overflow:visible}
-.sv-pie .rest{fill:var(--purple-100)}
-.sv-pie .cut{fill:var(--purple);transition:transform 1s cubic-bezier(.2,.8,.2,1) .5s}
-.sv-give.in .sv-pie .cut{transform:translate(var(--dx),var(--dy))}
-@media(prefers-reduced-motion:reduce){.sv-pie .cut{transition:none;transform:translate(var(--dx),var(--dy))}}
-@media(max-width:860px){.sv-grid{grid-template-columns:1fr}.sv-vis{height:72px}.sv-vis svg{height:72px;width:72px}}
-@media(prefers-reduced-motion:reduce){.sv-vis .fg{transition:none;stroke-dasharray:var(--len) 100}}
 /* process: the steps VOIDS takes over are big, purple and get ticked off; the client's two moments stay small. One step open, photo follows */
 .td{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,4.5vw,72px);align-items:stretch}
 .td-l{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
@@ -342,10 +187,16 @@
 .tm-city{font:inherit;text-transform:uppercase;white-space:nowrap;border:0;padding:0;background:none;color:#8570cc;cursor:pointer;transition:color .3s}
 .tm-city:hover,.tm-city.on{color:var(--ink)}
 .tm-city:focus-visible,.tm-play:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-.tm-sch{font-size:16px;line-height:1.5;min-height:3em;color:var(--soft);text-wrap:pretty}
-.tm-sch.sw{animation:tmin .45s cubic-bezier(.2,.8,.2,1)}
+/* schools in the chosen city: a line draws in, then each school with the same marker as on the map */
+.tm-sch{position:relative;display:flex;flex-wrap:wrap;align-content:flex-start;gap:12px 34px;min-height:96px;margin-top:6px;padding-top:22px;font-size:17px;font-weight:600;line-height:1.35;color:var(--ink)}
+.tm-sch::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--purple);transform-origin:0 50%}
+.tm-sch b{position:relative;font-weight:600;padding-left:25px;text-wrap:balance}
+.tm-sch b::before{content:"";position:absolute;left:0;top:.2em;width:9px;height:9px;border:3px solid var(--purple);border-radius:50%;background:#fff}
+.tm-sch.sw::before{animation:tmline .7s cubic-bezier(.2,.8,.2,1)}
+.tm-sch.sw b{animation:tmin .45s cubic-bezier(.2,.8,.2,1) both}.tm-sch.sw b:nth-child(2){animation-delay:.09s}.tm-sch.sw b:nth-child(3){animation-delay:.18s}
+@keyframes tmline{from{transform:scaleX(0)}to{transform:none}}
 @keyframes tmin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.tm-play{position:relative;z-index:1;grid-column:2;grid-row:2;justify-self:end;align-self:end;margin:0 -13px -12px 0;width:44px;height:44px;display:grid;place-items:center;border:0;background:none;color:var(--purple);cursor:pointer;opacity:.75;transition:opacity .2s}
+.tm-play{position:absolute;right:-13px;bottom:-12px;width:44px;height:44px;display:grid;place-items:center;border:0;background:none;color:var(--purple);cursor:pointer;opacity:.75;transition:opacity .2s}
 .tm-play[hidden]{display:none}.tm-play:hover{opacity:1}
 .tm-play svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
 .tm-play .pl{display:none;fill:currentColor;stroke-width:1.6}.tm-play.off .pl{display:block}.tm-play.off .pa{display:none}
@@ -357,10 +208,93 @@
 .tm-pin span{position:absolute;left:15px;top:-14px;padding:5px 9px;border-radius:5px;background:var(--purple);color:#fff;font:400 15px/18px Anton,"Arial Narrow",sans-serif;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 0 3px var(--beige);opacity:0;transform:scale(.8);transform-origin:0 50%;transition:opacity .2s,transform .35s cubic-bezier(.2,.8,.2,1)}
 .tm-pin.l span{left:auto;right:15px;transform-origin:100% 50%}
 .tm-pin.on{z-index:2}.tm-pin.on::before{transform:scale(1.5)}.tm-pin.on span{opacity:1;transform:none}
-@media(max-width:760px){#waar .k-wrap{grid-template-columns:1fr}#waar .k-head{margin-bottom:24px}.tm-map{grid-column:1;grid-row:auto;max-width:290px;margin:0 auto 24px}.tm-side{grid-row:auto;gap:14px}.tm-wall{font-size:23px}.tm-play{grid-column:1;grid-row:3}}
-@media(prefers-reduced-motion:reduce){.tm-sch.sw{animation:none}.tm-pin::before,.tm-pin span,.tm-city{transition:none}}
+@media(max-width:760px){#waar .k-wrap{grid-template-columns:1fr}#waar .k-head{margin-bottom:24px}.tm-map{grid-column:1;grid-row:auto;max-width:290px;margin:0 auto 24px}.tm-side{grid-row:auto;gap:14px}.tm-wall{font-size:23px}.tm-sch{flex-direction:column;flex-wrap:nowrap;gap:9px;font-size:16px;min-height:138px}}
+@media(prefers-reduced-motion:reduce){.tm-sch.sw::before,.tm-sch.sw b{animation:none}.tm-pin::before,.tm-pin span,.tm-city{transition:none}}
+/* client logos: one calm moving row */
+.cl{padding:44px 0 48px;overflow:hidden}
+.cl h2{font-size:clamp(20px,1.7vw,24px);line-height:1.1;margin-bottom:24px}
+.cl-row{overflow:hidden}
+.cl-track{display:flex;gap:14px;width:max-content;animation:cll 80s linear infinite}
+.cl-row:hover .cl-track{animation-play-state:paused}
+.cl .lt{flex:none;width:158px;height:80px;display:grid;place-items:center;background:var(--beige);border-radius:16px;padding:12px 22px}
+.cl .lt img{max-width:100%;max-height:42px;width:auto;height:auto;object-fit:contain}
+@keyframes cll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.cl-track{animation:none}.cl-row{overflow-x:auto}}
+/* services: all three visible, rows line up across the cards */
+.sc-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(6,auto);column-gap:20px}
+.sc{grid-row:span 6;display:grid;grid-template-rows:subgrid;align-content:start;border-radius:24px;overflow:hidden;background:#fff;padding-bottom:28px}
+.sc>*{margin:0 28px}
+.sc .sc-ph{margin:0 0 26px;aspect-ratio:16/10;overflow:hidden}
+.sc-ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.sc:hover .sc-ph img{transform:scale(1.04)}
+.sc h3{font-size:clamp(25px,2.2vw,32px);line-height:1.08;color:var(--ink)}
+.sc-buy{font-weight:700;font-size:15.5px;line-height:1.45;color:var(--purple);padding:10px 0 12px}
+.sc-p{font-size:15.5px;line-height:1.6;color:var(--soft);text-wrap:pretty}
+.sc-b{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding:18px 0 22px}
+.sc .c-link{align-self:end;justify-self:start}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.td-f .cta-row .k-btn{margin-top:0}
+/* proof */
+.pr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,4.5vw,72px);align-items:stretch}
+.pr-l{list-style:none;margin:0;padding:0;display:grid;grid-auto-rows:1fr;border-top:2px solid var(--ink)}
+.pr-l li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:28px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(58,12,163,.22)}.pr-l li:last-child{border-bottom:2px solid var(--ink)}
+.pr-l .lg{height:76px;display:grid;place-items:center;padding:12px 18px;border-radius:16px;background:var(--beige)}
+.pr-l .lg img{max-width:100%;max-height:40px;object-fit:contain}
+.pr-l h3{font-size:clamp(21px,1.9vw,28px);line-height:1.12;color:var(--purple);text-wrap:balance}
+.pr-l p{margin-top:6px;font-size:16px;line-height:1.5;color:var(--soft);text-wrap:pretty}
+.pr-q{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding:clamp(28px,3vw,44px);border-radius:24px;background:var(--purple);color:#fff}
+.pr-q blockquote{margin:0;font-size:clamp(20px,1.75vw,26px);line-height:1.4;font-weight:600;letter-spacing:-.01em;text-wrap:pretty}
+.pr-q figcaption{display:flex;align-items:center;gap:16px;font-size:14.5px;line-height:1.45;color:var(--purple-100)}
+.pr-q figcaption img{width:60px;height:60px;border-radius:50%;object-fit:cover;flex:none}.pr-q figcaption b{display:block;font-size:16px;color:#fff}
+.pr-go{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
+/* talent + map */
+#waar .k-wrap{grid-template-rows:auto auto auto}
+.tm-map{align-self:center}
+.tl-x{grid-column:1/-1;grid-row:3;margin-top:36px}
+.tl-x .c-roles{margin:0}
+.c-tp-p{margin:0;font-size:16.5px;line-height:1.6;color:var(--ink);text-wrap:pretty}
+.c-cols.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px}.c-cols.two>p{color:var(--ink)}
+@media(min-width:1100px){.tl-x .c-roles{flex-wrap:nowrap;gap:8px}.tl-x .c-roles span{flex:1 1 auto;padding:10px 8px;font-size:clamp(12px,.98vw,14px);text-align:center;white-space:nowrap}}
+.c-roles span{border-radius:99px;padding:9px 16px;font-size:14px;font-weight:600}
+/* why: two facts side by side */
+.bt.bt-d{background:var(--beige)}
+.wy{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;margin-top:24px}
+.wy>div{display:flex;align-items:center;gap:clamp(20px,2.4vw,36px);padding:28px clamp(24px,2.6vw,38px);border-radius:26px}
+.wy .n{flex:none;font-size:clamp(50px,5vw,72px);line-height:1}
+.wy p{font-size:16.5px;line-height:1.5;text-wrap:pretty}
+.wy-a{background:var(--purple-700,#27097a);color:#fff}
+.wy-b{background:#fff;color:var(--ink)}.wy-b .n,.wy-b a{color:var(--purple)}.wy-b a{font-weight:700;text-decoration:none;white-space:nowrap}
+/* choose + calculate: one table-like set of three, rows line up */
+#kiezen .c-slider{background:var(--beige);margin-bottom:20px}
+.kz-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,auto);column-gap:20px}
+.kz{grid-row:span 4;display:grid;grid-template-rows:subgrid;padding:30px 28px;border-radius:24px;background:var(--beige)}
+.kz-h{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;justify-content:space-between;gap:10px}
+.kz-h h3{font-size:clamp(23px,2vw,30px);line-height:1.1}
+.kz .k-badge{background:#fff;white-space:nowrap}
+.kz-c{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:20px}
+.kz .amt{font-size:clamp(38px,3.9vw,56px);line-height:1;color:var(--purple)}
+.kz .lbl{font-size:14.5px;font-weight:600;color:var(--soft)}
+.kz-n{margin-top:8px;font-size:15.5px;color:var(--soft)}
+.kz-l{margin-top:22px;padding-top:20px;border-top:1px solid rgba(58,12,163,.2)}
+.kz-l b{font-size:15.5px}
+.kz-l ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.kz-l li{position:relative;padding-left:30px;font-size:15.5px;line-height:1.45;text-wrap:pretty}
+.kz-l li::before{content:"";position:absolute;left:0;top:.1em;width:19px;height:19px;border-radius:50%;background:var(--purple) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.5 10.5l3 3 6-7'/%3E%3C/svg%3E") center/13px no-repeat}
+.kz.p{background:var(--purple);color:#fff}.kz.p .amt{color:#fff}.kz.p .lbl,.kz.p .kz-n{color:var(--purple-100)}.kz.p .k-badge{background:rgba(255,255,255,.16);color:#fff}.kz.p .kz-l{border-color:rgba(255,255,255,.3)}
+.kz.p .kz-l li::before{background-color:rgba(255,255,255,.24)}
+#kiezen .c-tp{background:var(--beige)}#kiezen .c-stage-stats div:not(.hl){background:#fff}#kiezen .c-tray-btns button:not([aria-expanded=true]):hover{background:var(--beige)}
+.kz-cta{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;margin-top:36px;padding-top:32px;border-top:2px solid var(--ink)}
+.kz-cta p{font-size:clamp(19px,1.6vw,23px);font-weight:600;letter-spacing:-.01em;line-height:1.35;text-wrap:balance}
+/* articles, compact */
+.br-grid.sm .br-card{flex-direction:row;align-items:stretch;background:#fff}
+.br-grid.sm .br-ph{flex:none;width:36%;aspect-ratio:auto;position:relative}.br-grid.sm .br-ph img{position:absolute;inset:0}
+.br-grid.sm .br-tx{padding:20px 20px 20px;gap:8px;min-height:170px}.br-grid.sm h3{font-size:16.5px}
+/* closing */
+.k-cta.fin{background:var(--purple);color:#fff;padding:88px 0}.k-cta.fin .k-h2{color:#fff;font-size:clamp(32px,4.4vw,64px)}.k-cta.fin p{color:var(--purple-100)}
+@media(max-width:960px){.sc-g{grid-template-columns:1fr;grid-template-rows:none;row-gap:16px}.sc{grid-row:auto;display:flex;flex-direction:column}.sc .c-link{align-self:flex-start}.sc .sc-ph{aspect-ratio:16/7}
+.pr,.wy{grid-template-columns:minmax(0,1fr)}.kz-g{grid-template-columns:1fr;grid-template-rows:none;row-gap:14px}.kz{grid-row:auto;display:block}.kz.p{order:-1}}
+@media(max-width:760px){.tl-x{grid-row:auto;grid-column:1;margin-top:20px}.c-cols.two{grid-template-columns:1fr}}
+@media(max-width:600px){.cl{padding:32px 0 34px}.cl .lt{width:128px;height:66px;padding:10px 16px}.cl .lt img{max-height:34px}.sc>*{margin:0 22px}.pr-l li{grid-template-columns:92px minmax(0,1fr);gap:18px}.pr-l .lg{height:60px;padding:10px}.pr-l .lg img{max-height:32px}.wy{gap:12px}.wy>div{padding:22px;gap:18px;border-radius:22px}.wy .n{font-size:44px}.wy p{font-size:16px}.pr-q blockquote{text-wrap:wrap}.kz{padding:26px 22px}.kz-cta .k-btn,.cta-row .k-btn{width:100%;justify-content:center}.k-cta.fin{padding:64px 0}}
 </style>
-<link rel="stylesheet" href="/site/mobile.css?v=db573e31">
+<link rel="stylesheet" href="/site/mobile.css?v=6bb3ba12">
 </head>
 <body data-nav="companies">
 <!--k-header--><header class="k-header" id="kh"><a class="k-logo" href="/en"><img src="/logo.svg" alt="VOIDS"></a><nav class="k-nav"><a href="/en/talent" class="">Talent</a><span class="k-dd"><a href="/en/companies" class="on">Companies &#9662;</a><span class="k-dd-menu"><a href="/en/companies/community-jobboard">Advertise vacancies</a><a href="/en/companies/recruitment-selection">Recruitment &amp; selection</a><a href="/en/companies/partnerships">Partnerships</a></span></span><a href="/en/impact" class="">Impact</a><a href="/en/about" class="">About</a><a href="/en/blog" class="">Blog</a><a href="/en/jobboard" class="">Jobs</a></nav><span class="k-sp"></span><span class="k-lang"><a href="/companies">NL</a><b>EN</b></span><a class="k-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a><a class="k-hbtn" href="/en/about?route=contact-header#contact">Contact</a><a class="k-hbtn p" href="/en/pager">Join the talent pool</a><button class="k-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="k-mnav"><span class="k-bars" aria-hidden="true"><i></i><i></i></span></button><div class="k-mnav" id="k-mnav"><nav aria-label="Menu"><a class="k-mn" href="/en/talent">Talent</a><a class="k-mn on" href="/en/companies">Companies</a><div class="k-mn-sub"><a href="/en/companies/community-jobboard">Advertise vacancies</a><a href="/en/companies/recruitment-selection">Recruitment &amp; selection</a><a href="/en/companies/partnerships">Partnerships</a></div><a class="k-mn" href="/en/impact">Impact</a><a class="k-mn" href="/en/about">About</a><a class="k-mn" href="/en/blog">Blog</a><a class="k-mn" href="/en/jobboard">Jobs</a></nav><div class="k-mn-cta"><a class="k-btn" href="/en/pager">Join the talent pool</a><a class="k-btn ghost" href="/en/about?route=contact-header#contact">Contact</a><a class="k-mn-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a></div></div></header><!--/k-header-->
@@ -374,7 +308,7 @@
       <div class="c-chips">
         <span class="k-badge">Working students</span><span class="k-badge">Interns</span><span class="k-badge">Starters</span>
       </div>
-      <p class="k-lead">From recruitment and selection to a permanent place in our community of 5,000+ students: we cover every part of your junior talent approach.</p>
+      <p class="k-lead">From recruitment and selection to a permanent place in our community of 5,000+ students: we cover every part of your junior talent approach. For recruitment and selection, you only pay once we place someone.</p>
       <div class="k-cta-row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px">
         <a class="k-btn" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&utm_medium=website&utm_campaign=bedrijven-overzicht" target="_blank" rel="noopener">Book an intro call</a>
         <a class="k-btn ghost" href="#diensten" style="color:var(--purple)">See our services</a>
@@ -383,83 +317,49 @@
     <div class="ch-photo"><img src="/photography/sheet-c-c.jpg" alt="Colleagues looking along on the laptop" style="object-position:center 40%"></div>
   </div>
 </section>
-<section class="k-beige ch-strip">
-  <div class="k-wrap sv-grid">
-    <div class="sv-card" data-reveal>
-      <div class="sv-vis sv-dots" aria-hidden="true"></div>
-      <div class="n anton" data-count="5000" data-suffix="+">5,000+</div>
-      <p>students and starters in our community</p>
-    </div>
-    <div class="sv-card" data-reveal data-delay="100">
-      <div class="sv-vis"><svg viewbox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="46"></circle><circle class="fg" cx="60" cy="60" r="46" pathlength="100" style="--len:100"></circle></svg></div>
-      <div class="n anton" data-count="100" data-suffix="%">100%</div>
-      <p>transparent terms &amp; fair pay</p>
-    </div>
-    <div class="sv-card sv-give" data-reveal data-delay="200">
-      <div class="sv-vis sv-pie" aria-hidden="true"><svg viewbox="0 0 120 120"><path class="rest" d="M60 60 L85.86 24.40 A44 44 0 1 1 60.00 16.00 Z"></path><path class="cut" d="M60 60 L60.00 16.00 A44 44 0 0 1 85.86 24.40 Z" style="--dx:3.1px;--dy:-9.5px"></path></svg></div>
-      <div class="n anton" data-count="10" data-suffix="%">10%</div>
-      <p>of our profit goes back into equal opportunities for students, from mid-2027</p>
-    </div>
-  </div>
+<!-- 2 CLIENT LOGOS -->
+<section class="k-white cl" aria-label="Employers we recruit for">
+  <div class="k-wrap"><h2 class="anton">Already working with us.</h2></div>
+  <div class="cl-row"><div class="cl-track"><span class="lt"><img src="/logos/joulz.svg" alt="Joulz"></span><span class="lt"><img src="/logos/hubby.svg" alt="Hubby"></span><span class="lt"><img src="/logos/van-oort-van-oort.png" alt="Van Oort & Van Oort"></span><span class="lt"><img src="/logos/de-kiesmannen.svg" alt="De Kiesmannen"></span><span class="lt"><img src="/logos/relive.svg" alt="Relive"></span><span class="lt"><img src="/logos/writify.png" alt="Writify"></span><span class="lt"><img src="/logos/structural-collective.png" alt="Structural Collective"></span><span class="lt"><img src="/logos/onestone.png" alt="Onestone"></span><span class="lt"><img src="/logos/mg.svg" alt="M&G"></span><span class="lt"><img src="/logos/dropp.png" alt="Dropp"></span><span class="lt"><img src="/logos/mila-health.png" alt="Mila Health"></span><span class="lt"><img src="/logos/hotelplanner.png" alt="HotelPlanner"></span><span class="lt"><img src="/logos/meute.svg" alt="Meute"></span><span class="lt"><img src="/logos/wepartynow.svg" alt="WePartyNow"></span><span class="lt"><img src="/logos/stuwr.svg" alt="Stuwr"></span><span class="lt"><img src="/logos/cribconnects.jpg" alt="CribConnects"></span><span class="lt"><img src="/logos/de-huismeesters.png" alt="De Huismeesters"></span><span class="lt"><img src="/logos/go-delphi.png" alt="Go Delphi"></span><span class="lt"><img src="/logos/masterjecijfers.png" alt="#MasterJeCijfers"></span><span class="lt"><img src="/logos/monsterscore.png" alt="Monsterscore"></span><span class="lt"><img src="/logos/house-of-inclusion.svg" alt="House of Inclusion"></span><span class="lt"><img src="/logos/the-cirqle.png" alt="The Cirqle"></span><span class="lt"><img src="/logos/check-and-charge.svg" alt="Check and Charge"></span><span class="lt"><img src="/logos/enerzien.png" alt="Enerzien"></span><span class="lt"><img src="/logos/bit.svg" alt="Bit"></span><span class="lt"><img src="/logos/green-team.png" alt="Green Team"></span><span class="lt"><img src="/logos/doing-goods.svg" alt="Doing Goods"></span><span class="lt"><img src="/logos/the-longevity-store.svg" alt="The Longevity Store"></span><span class="lt" aria-hidden="true"><img src="/logos/joulz.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/hubby.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/van-oort-van-oort.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/de-kiesmannen.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/relive.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/writify.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/structural-collective.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/onestone.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/mg.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/dropp.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/mila-health.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/hotelplanner.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/meute.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/wepartynow.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/stuwr.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/cribconnects.jpg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/de-huismeesters.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/go-delphi.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/masterjecijfers.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/monsterscore.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/house-of-inclusion.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/the-cirqle.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/check-and-charge.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/enerzien.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/bit.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/green-team.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/doing-goods.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/the-longevity-store.svg" alt=""></span></div></div>
 </section>
 
-<!-- 2 SERVICES -->
-<section class="k-sec k-white" id="diensten" style="scroll-margin-top:70px">
+<!-- 3 SERVICES -->
+<section class="k-sec k-beige" id="diensten" style="scroll-margin-top:70px">
   <div class="k-wrap">
     <div class="k-head" data-reveal>
       <span class="k-eyebrow">What we do</span>
       <h2 class="k-h2">THREE WAYS TO WORK WITH US.</h2>
     </div>
-    <div>
-      <div class="k-tabs" role="tablist">
-        <button data-tab="s1" class="on" role="tab">Find</button>
-        <button data-tab="s2" role="tab">Advertise vacancies</button>
-        <button data-tab="s3" role="tab">Become a partner</button>
-      </div>
-      <div class="k-panel on" data-panel="s1">
-        <div class="c-svc">
-          <div class="k-photo r43"><img src="/photography/hg-03.jpg" alt="Colleagues looking at a laptop together" style="object-position:50% 40%" loading="lazy"></div>
-          <div class="c-svc-card">
-            <span class="k-eyebrow">Recruitment &amp; selection</span>
-            <h3 class="anton">Finding talent.</h3>
-            <p class="c-buy">You buy a candidate.</p>
-            <p class="k-p">We find candidates who fit the role, the culture and the growth stage of your organisation. From working student to starter, every match personally reviewed by a recruiter.</p>
-            <div class="c-chiprow"><span class="k-badge">Working students</span><span class="k-badge">Interns</span><span class="k-badge">Starters</span></div>
-            <a class="c-link" href="/en/companies/recruitment-selection">See the process →</a>
-          </div>
-        </div>
-      </div>
-      <div class="k-panel" data-panel="s2">
-        <div class="c-svc">
-          <div class="k-photo r43"><img src="/photography/hg-10.jpg" alt="Three colleagues working together on a laptop" style="object-position:50% 42%" loading="lazy"></div>
-          <div class="c-svc-card">
-            <span class="k-eyebrow">Community &amp; job board</span>
-            <h3 class="anton">Advertising vacancies.</h3>
-            <p class="c-buy">You buy reach for one vacancy.</p>
-            <p class="k-p">Put your vacancy directly in front of 5,000+ students and starters: weekly in the WhatsApp community and continuously on our job board.</p>
-            <div class="c-chiprow"><span class="k-badge">WhatsApp community</span><span class="k-badge">Job board</span></div>
-            <a class="c-link" href="/en/companies/community-jobboard">See the options →</a>
-          </div>
-        </div>
-      </div>
-      <div class="k-panel" data-panel="s3">
-        <div class="c-svc">
-          <div class="k-photo r43"><img src="/photography/hg-14.jpg" alt="Two colleagues talking at a laptop" style="object-position:50% 38%" loading="lazy"></div>
-          <div class="c-svc-card">
-            <span class="k-eyebrow">Partnerships</span>
-            <h3 class="anton">Become a partner.</h3>
-            <p class="c-buy">You buy a place as an employer where junior talent wants to work.</p>
-            <p class="k-p">Become a partner and get a permanent place in the VOIDS community: visible to talent you can't reach yourself, with advice on junior talent included.</p>
-            <div class="c-chiprow"><span class="k-badge">Employer branding</span><span class="k-badge">Impact</span><span class="k-badge">Advice for partners</span></div>
-            <a class="c-link" href="/en/companies/partnerships">More about partnerships →</a>
-          </div>
-        </div>
-      </div>
+    <div class="sc-g">
+      <article class="sc" data-reveal>
+        <div class="sc-ph"><img src="/photography/hg-03.jpg" alt="Colleagues looking at a laptop together" style="object-position:50% 40%" loading="lazy"></div>
+        <h3 class="anton">Finding talent.</h3>
+        <p class="sc-buy">You buy a candidate.</p>
+        <p class="sc-p">We find candidates who fit the role, the culture and the growth stage of your organisation. From working student to starter, every match personally reviewed by a recruiter.</p>
+        <div class="sc-b"><span class="k-badge">Working students</span><span class="k-badge">Interns</span><span class="k-badge">Starters</span></div>
+        <a class="c-link" href="/en/companies/recruitment-selection">See the process →</a>
+      </article>
+      <article class="sc" data-reveal>
+        <div class="sc-ph"><img src="/photography/hg-10.jpg" alt="Three colleagues working together on a laptop" style="object-position:50% 42%" loading="lazy"></div>
+        <h3 class="anton">Advertising vacancies.</h3>
+        <p class="sc-buy">You buy reach for one vacancy.</p>
+        <p class="sc-p">Put your vacancy directly in front of 5,000+ students and starters: weekly in the WhatsApp community and continuously on our job board.</p>
+        <div class="sc-b"><span class="k-badge">WhatsApp community</span><span class="k-badge">Job board</span></div>
+        <a class="c-link" href="/en/companies/community-jobboard">See the options →</a>
+      </article>
+      <article class="sc" data-reveal>
+        <div class="sc-ph"><img src="/photography/hg-14.jpg" alt="Two colleagues talking at a laptop" style="object-position:50% 38%" loading="lazy"></div>
+        <h3 class="anton">Become a partner.</h3>
+        <p class="sc-buy">You buy a place as an employer where junior talent wants to work.</p>
+        <p class="sc-p">Become a partner and get a permanent place in the VOIDS community: visible to talent you can't reach yourself, with advice on junior talent included.</p>
+        <div class="sc-b"><span class="k-badge">Employer branding</span><span class="k-badge">Impact</span><span class="k-badge">Advice for partners</span></div>
+        <a class="c-link" href="/en/companies/partnerships">More about partnerships →</a>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- 2b PROCESS IN ONE VIEW (details live on /companies/recruitment-selection) -->
+<!-- 4 PROCESS IN ONE VIEW (details live on /companies/recruitment-selection) -->
 <section class="k-sec k-lav" id="proces" style="scroll-margin-top:70px">
   <div class="k-wrap">
     <div class="k-head" data-reveal>
@@ -480,48 +380,77 @@
     </div>
     <div class="td-f">
       <p>If there's no good match among them, <mark>we keep searching for you.</mark> You pay <mark>one time, only when we place someone.</mark> Your new colleague is <mark>employed directly by you,</mark> so there's no agency margin on top of every hour worked. That way you know where you stand upfront, and your colleague is truly part of the team from day one.</p>
-      <a class="k-btn" href="/en/companies/recruitment-selection">See the full process</a>
+      <div class="cta-row"><a class="k-btn" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&utm_medium=website&utm_campaign=bedrijven-overzicht" target="_blank" rel="noopener">Book an intro call</a><a class="k-btn ghost" href="/en/companies/recruitment-selection" style="color:var(--purple)">See the full process</a></div>
     </div>
   </div>
 </section>
 
-<!-- 3 TALENT PROFILES -->
-<section class="k-sec k-beige">
+<!-- 5 PROOF: details live on /companies/recruitment-selection#cases -->
+<section class="k-sec k-white" id="cases">
   <div class="k-wrap">
-    <div class="c-tl" data-reveal>
-      <span class="k-eyebrow c-tl-e">Our talent</span>
-      <div class="c-tl-l">
-        <h2 class="k-h2">HIGH ACHIEVERS, SELECTED ON QUALITY AND CULTURE.</h2>
-      </div>
-      <div class="c-tl-r">
-        <p class="k-lead">We deliberately aim for the top: ambitious university and university-of-applied-sciences students and young professionals who want to excel. But not everyone gets the same opportunities to gain experience. You also have to be able to afford an unpaid internship or a board year. That's why we look beyond the CV: a side job someone keeps up alongside their studies, a small business of their own, competitive sport or perseverance tells us just as much. We actively recruit them, through study associations, partners and our network as well as our own community and talent pool, and match on potential, skills and culture fit. A selection of the fields:</p>
+    <div class="k-head" data-reveal>
+      <h2 class="k-h2">MATCHES THAT WORK</h2>
+      <p class="k-lead">A small selection from the many companies we've worked with, from scale-up to corporate.</p>
+    </div>
+    <div class="pr">
+      <ul class="pr-l" data-reveal>
+        <li><span class="lg"><img src="/logos/hotelplanner.png" alt="HotelPlanner" loading="lazy"></span><div><h3 class="anton">6 placements, Business Development</h3><p>Several interns were hired full-time after their internship.</p></div></li>
+        <li><span class="lg"><img src="/logos/joulz.svg" alt="Joulz" loading="lazy"></span><div><h3 class="anton">3 working students, Finance</h3><p>Three committed working students who stay. The quality and continuity that was missing before.</p></div></li>
+        <li><span class="lg"><img src="/logos/the-longevity-store.svg" alt="The Longevity Store" loading="lazy"></span><div><h3 class="anton">2 placements, Founder's Associate</h3><p>One of the two received a permanent offer within 3 months.</p></div></li>
+      </ul>
+      <figure class="pr-q" data-reveal data-delay="100">
+        <blockquote>“VOIDS found four candidates for us at short notice, and after our own interviews we found an excellent match.”</blockquote>
+        <figcaption><img src="/testimonials/noortje-jonk.jpg" alt="Noortje Jonk" loading="lazy"><span><b>Noortje Jonk</b>Commercial Manager at Enerzien</span></figcaption>
+      </figure>
+    </div>
+    <div class="pr-go"><a class="c-link" href="/en/companies/recruitment-selection#cases">View all cases →</a><a class="c-link" href="https://share.google/Ki4rN5ZbP3TjyTBCI" target="_blank" rel="noopener">Read the other reviews →</a></div>
+  </div>
+</section>
+
+<!-- 6 TALENT + WHERE THEY ARE -->
+<section class="k-sec k-beige" id="waar">
+  <div class="k-wrap">
+    <div class="k-head" data-reveal>
+      <span class="k-eyebrow">Our talent</span>
+      <h2 class="k-h2">STANDOUT TALENT, ACROSS THE NETHERLANDS.</h2>
+      <p class="k-lead">Ambitious university students and young professionals who want to excel, from Groningen to Maastricht. Because not everyone gets the same chances to gain experience, we look beyond the CV.</p>
+    </div>
+    <!--talentmap-->
+    <div class="tm-stage">
+      <div class="tm-map" data-w="555" data-h="644" data-dots="440 34 451 34 462 34 474 34 486 34 353 44 365 44 376 44 388 44 399 44 411 44 422 44 434 44 445 44 457 44 468 44 480 44 491 44 336 54 348 54 359 54 370 54 382 54 394 54 405 54 416 54 428 54 440 54 451 54 462 54 474 54 486 54 497 54 319 64 330 64 342 64 353 64 365 64 376 64 388 64 399 64 411 64 422 64 434 64 445 64 457 64 468 64 480 64 491 64 503 64 514 64 313 74 324 74 336 74 348 74 359 74 370 74 382 74 394 74 405 74 416 74 428 74 440 74 451 74 462 74 474 74 486 74 497 74 508 74 520 74 532 74 307 84 319 84 330 84 342 84 353 84 365 84 376 84 388 84 399 84 411 84 422 84 434 84 445 84 457 84 468 84 480 84 491 84 503 84 514 84 526 84 537 84 221 94 302 94 313 94 324 94 336 94 348 94 359 94 370 94 382 94 394 94 405 94 416 94 428 94 440 94 451 94 462 94 474 94 486 94 497 94 508 94 520 94 532 94 204 104 215 104 296 104 307 104 319 104 330 104 342 104 353 104 365 104 376 104 388 104 399 104 411 104 422 104 434 104 445 104 457 104 468 104 480 104 491 104 503 104 514 104 526 104 537 104 198 114 210 114 302 114 313 114 324 114 336 114 348 114 359 114 370 114 382 114 394 114 405 114 416 114 428 114 440 114 451 114 462 114 474 114 486 114 497 114 508 114 520 114 532 114 204 124 296 124 307 124 319 124 330 124 342 124 353 124 365 124 376 124 388 124 399 124 411 124 422 124 434 124 445 124 457 124 468 124 480 124 491 124 503 124 514 124 526 124 537 124 302 134 313 134 324 134 336 134 348 134 359 134 370 134 382 134 394 134 405 134 416 134 428 134 440 134 451 134 462 134 474 134 486 134 497 134 508 134 520 134 532 134 204 143 227 143 238 143 296 143 307 143 319 143 330 143 342 143 353 143 365 143 376 143 388 143 399 143 411 143 422 143 434 143 445 143 457 143 468 143 480 143 491 143 503 143 514 143 526 143 210 153 221 153 232 153 244 153 290 153 302 153 313 153 324 153 336 153 348 153 359 153 370 153 382 153 394 153 405 153 416 153 428 153 440 153 451 153 462 153 474 153 486 153 497 153 508 153 520 153 204 163 215 163 227 163 238 163 319 163 330 163 342 163 353 163 365 163 376 163 388 163 399 163 411 163 422 163 434 163 445 163 457 163 468 163 480 163 491 163 503 163 514 163 198 173 210 173 221 173 232 173 244 173 336 173 348 173 359 173 370 173 382 173 394 173 405 173 416 173 428 173 440 173 451 173 462 173 474 173 486 173 497 173 508 173 520 173 192 183 204 183 215 183 227 183 238 183 250 183 261 183 273 183 330 183 342 183 353 183 365 183 376 183 388 183 399 183 411 183 422 183 434 183 445 183 457 183 468 183 480 183 491 183 503 183 514 183 198 193 210 193 221 193 232 193 244 193 256 193 267 193 278 193 324 193 336 193 348 193 359 193 370 193 382 193 394 193 405 193 416 193 428 193 440 193 451 193 462 193 474 193 486 193 497 193 508 193 520 193 192 203 204 203 215 203 227 203 238 203 250 203 261 203 330 203 342 203 353 203 365 203 376 203 388 203 399 203 411 203 422 203 434 203 445 203 457 203 468 203 480 203 491 203 503 203 514 203 198 213 210 213 221 213 232 213 244 213 348 213 359 213 370 213 382 213 394 213 405 213 416 213 428 213 440 213 451 213 462 213 474 213 192 223 204 223 215 223 227 223 238 223 307 223 319 223 330 223 342 223 353 223 365 223 376 223 388 223 399 223 411 223 422 223 434 223 445 223 457 223 468 223 186 233 198 233 210 233 221 233 232 233 302 233 313 233 324 233 336 233 348 233 359 233 370 233 382 233 394 233 405 233 416 233 428 233 440 233 451 233 462 233 192 243 204 243 215 243 227 243 238 243 296 243 307 243 319 243 330 243 342 243 353 243 365 243 376 243 388 243 399 243 411 243 422 243 434 243 445 243 457 243 468 243 186 253 198 253 210 253 221 253 232 253 244 253 278 253 290 253 302 253 313 253 324 253 336 253 348 253 359 253 370 253 382 253 394 253 405 253 416 253 428 253 440 253 451 253 462 253 474 253 486 253 497 253 508 253 181 263 192 263 204 263 215 263 227 263 238 263 261 263 273 263 284 263 296 263 307 263 319 263 330 263 342 263 353 263 365 263 376 263 388 263 399 263 411 263 422 263 434 263 445 263 457 263 468 263 480 263 491 263 503 263 514 263 175 273 186 273 198 273 210 273 221 273 232 273 244 273 256 273 267 273 278 273 290 273 302 273 313 273 324 273 336 273 348 273 359 273 370 273 382 273 394 273 405 273 416 273 428 273 440 273 451 273 462 273 474 273 486 273 497 273 508 273 169 283 181 283 192 283 204 283 215 283 227 283 238 283 250 283 261 283 273 283 284 283 296 283 307 283 319 283 330 283 342 283 353 283 365 283 376 283 388 283 399 283 411 283 422 283 434 283 445 283 457 283 468 283 480 283 491 283 503 283 514 283 164 293 175 293 186 293 198 293 210 293 221 293 232 293 244 293 256 293 267 293 278 293 290 293 302 293 313 293 324 293 336 293 348 293 359 293 370 293 382 293 394 293 405 293 416 293 428 293 440 293 451 293 462 293 474 293 486 293 497 293 508 293 158 303 169 303 181 303 192 303 204 303 215 303 227 303 238 303 250 303 261 303 273 303 284 303 296 303 307 303 319 303 330 303 342 303 353 303 365 303 376 303 388 303 399 303 411 303 422 303 434 303 445 303 457 303 468 303 480 303 491 303 503 303 152 313 164 313 175 313 186 313 198 313 210 313 221 313 232 313 244 313 256 313 267 313 278 313 290 313 302 313 313 313 324 313 336 313 348 313 359 313 370 313 382 313 394 313 405 313 416 313 428 313 440 313 451 313 462 313 474 313 486 313 146 323 158 323 169 323 181 323 192 323 204 323 215 323 227 323 238 323 250 323 261 323 273 323 284 323 296 323 307 323 319 323 330 323 342 323 353 323 365 323 376 323 388 323 399 323 411 323 422 323 434 323 445 323 457 323 468 323 480 323 491 323 140 333 152 333 164 333 175 333 186 333 198 333 210 333 221 333 232 333 244 333 256 333 267 333 278 333 290 333 302 333 313 333 324 333 336 333 348 333 359 333 370 333 382 333 394 333 405 333 416 333 428 333 440 333 451 333 462 333 474 333 135 343 146 343 158 343 169 343 181 343 192 343 204 343 215 343 227 343 238 343 250 343 261 343 273 343 284 343 296 343 307 343 319 343 330 343 342 343 353 343 365 343 376 343 388 343 399 343 411 343 422 343 434 343 445 343 457 343 468 343 480 343 129 353 140 353 152 353 164 353 175 353 186 353 198 353 210 353 221 353 232 353 244 353 256 353 267 353 278 353 290 353 302 353 313 353 324 353 336 353 348 353 359 353 370 353 382 353 394 353 405 353 416 353 428 353 440 353 451 353 462 353 474 353 486 353 112 363 123 363 135 363 146 363 158 363 169 363 181 363 192 363 204 363 215 363 227 363 238 363 250 363 261 363 273 363 284 363 296 363 307 363 319 363 330 363 342 363 353 363 365 363 376 363 388 363 399 363 411 363 422 363 434 363 445 363 457 363 468 363 118 373 129 373 140 373 152 373 164 373 175 373 186 373 198 373 210 373 221 373 232 373 244 373 256 373 267 373 278 373 290 373 302 373 313 373 324 373 336 373 348 373 359 373 370 373 382 373 394 373 405 373 416 373 428 373 440 373 451 373 462 373 123 382 135 382 146 382 158 382 169 382 181 382 192 382 204 382 215 382 227 382 238 382 250 382 261 382 273 382 284 382 296 382 307 382 319 382 330 382 342 382 353 382 365 382 376 382 422 382 434 382 83 392 94 392 106 392 152 392 164 392 175 392 186 392 198 392 210 392 221 392 232 392 244 392 256 392 267 392 278 392 290 392 302 392 313 392 324 392 336 392 348 392 359 392 112 402 123 402 169 402 181 402 192 402 204 402 215 402 227 402 238 402 250 402 261 402 273 402 284 402 296 402 307 402 319 402 330 402 342 402 353 402 365 402 72 412 83 412 94 412 106 412 129 412 186 412 198 412 210 412 221 412 232 412 244 412 256 412 267 412 278 412 290 412 302 412 313 412 324 412 336 412 348 412 359 412 370 412 77 422 89 422 100 422 112 422 146 422 158 422 169 422 181 422 192 422 204 422 215 422 227 422 238 422 250 422 261 422 273 422 284 422 296 422 307 422 319 422 330 422 342 422 353 422 365 422 376 422 94 432 129 432 140 432 152 432 164 432 175 432 186 432 198 432 210 432 221 432 232 432 244 432 256 432 267 432 278 432 290 432 302 432 313 432 324 432 336 432 348 432 359 432 370 432 382 432 43 442 54 442 66 442 123 442 135 442 146 442 158 442 169 442 181 442 192 442 204 442 215 442 227 442 238 442 250 442 261 442 273 442 284 442 296 442 307 442 319 442 330 442 342 442 353 442 365 442 376 442 388 442 26 452 37 452 48 452 60 452 72 452 83 452 94 452 129 452 140 452 152 452 164 452 175 452 186 452 198 452 210 452 221 452 232 452 244 452 256 452 267 452 278 452 290 452 302 452 313 452 324 452 336 452 348 452 359 452 370 452 382 452 394 452 43 462 54 462 66 462 77 462 89 462 100 462 112 462 123 462 135 462 146 462 158 462 169 462 181 462 192 462 204 462 215 462 227 462 238 462 250 462 261 462 273 462 284 462 296 462 307 462 319 462 330 462 342 462 353 462 365 462 376 462 388 462 399 462 48 472 60 472 72 472 83 472 94 472 106 472 118 472 129 472 140 472 152 472 175 472 186 472 210 472 221 472 232 472 256 472 267 472 278 472 290 472 302 472 313 472 324 472 336 472 348 472 359 472 370 472 382 472 394 472 89 482 100 482 112 482 135 482 146 482 227 482 261 482 273 482 284 482 296 482 307 482 319 482 330 482 342 482 353 482 365 482 376 482 388 482 399 482 26 492 37 492 48 492 60 492 94 492 106 492 152 492 256 492 267 492 278 492 290 492 302 492 313 492 324 492 336 492 348 492 359 492 370 492 382 492 394 492 20 502 31 502 43 502 54 502 66 502 77 502 89 502 100 502 112 502 123 502 261 502 273 502 284 502 296 502 307 502 319 502 330 502 342 502 353 502 365 502 376 502 388 502 26 512 37 512 48 512 60 512 72 512 83 512 94 512 106 512 118 512 129 512 313 512 324 512 336 512 348 512 359 512 370 512 382 512 66 522 77 522 89 522 100 522 319 522 330 522 342 522 353 522 365 522 376 522 336 532 348 532 359 532 370 532 382 532 353 542 365 542 376 542 359 552 353 562 348 572 359 572 370 572 342 582 353 582 365 582 376 582 336 592 348 592 359 592 370 592 382 592 330 602 342 602 353 602 365 602 376 602 336 612 348 612 359 612 370 612 342 621 353 621 365 621 376 621 228 70 239 65 250 61 265 43 276 40 287 36 298 33 309 30 326 27 339 27 352 27 365 26 392 21 404 19 415 17"><canvas role="img" aria-label="Map of the Netherlands: talent in the Randstad and in student cities across the country"></canvas><div class="tm-pins" aria-hidden="true"><i class="tm-pin l" data-c="0" style="left:81.45%;top:12.19%"><span>Groningen</span></i><i class="tm-pin l" data-c="1" style="left:62.51%;top:12.88%"><span>Leeuwarden</span></i><i class="tm-pin l" data-c="2" style="left:69.64%;top:36.71%"><span>Zwolle</span></i><i class="tm-pin" data-c="3" style="left:33.99%;top:41.20%"><span>Haarlem</span></i><i class="tm-pin" data-c="4" style="left:40.39%;top:41.54%"><span>Amsterdam</span></i><i class="tm-pin l" data-c="5" style="left:71.37%;top:45.69%"><span>Deventer</span></i><i class="tm-pin l" data-c="6" style="left:88.82%;top:46.72%"><span>Enschede</span></i><i class="tm-pin" data-c="7" style="left:30.31%;top:48.80%"><span>Leiden</span></i><i class="tm-pin" data-c="8" style="left:45.80%;top:51.21%"><span>Utrecht</span></i><i class="tm-pin" data-c="9" style="left:25.88%;top:51.73%"><span>The Hague</span></i><i class="tm-pin" data-c="10" style="left:27.11%;top:53.98%"><span>Delft</span></i><i class="tm-pin l" data-c="11" style="left:65.22%;top:55.01%"><span>Arnhem</span></i><i class="tm-pin" data-c="12" style="left:59.07%;top:55.36%"><span>Wageningen</span></i><i class="tm-pin" data-c="13" style="left:30.06%;top:57.08%"><span>Rotterdam</span></i><i class="tm-pin l" data-c="14" style="left:63.99%;top:59.85%"><span>Nijmegen</span></i><i class="tm-pin" data-c="15" style="left:50.22%;top:65.03%"><span>Den Bosch</span></i><i class="tm-pin" data-c="16" style="left:37.44%;top:68.48%"><span>Breda</span></i><i class="tm-pin" data-c="17" style="left:44.81%;top:69.52%"><span>Tilburg</span></i><i class="tm-pin" data-c="18" style="left:8.67%;top:71.59%"><span>Middelburg</span></i><i class="tm-pin" data-c="19" style="left:54.65%;top:73.66%"><span>Eindhoven</span></i><i class="tm-pin" data-c="20" style="left:60.06%;top:94.03%"><span>Maastricht</span></i></div><button type="button" class="tm-play" aria-label="Pause" hidden><svg viewbox="0 0 24 24" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"></path><path class="pl" d="M8 5l11 7-11 7z"></path></svg></button></div>
+      <div class="tm-side">
+        <div class="tm-wall anton"><button type="button" class="tm-city" data-c="0" data-nl="Rijksuniversiteit Groningen|Hanze" data-en="University of Groningen|Hanze">Groningen</button><button type="button" class="tm-city" data-c="1" data-nl="NHL Stenden|Van Hall Larenstein" data-en="NHL Stenden|Van Hall Larenstein">Leeuwarden</button><button type="button" class="tm-city" data-c="2" data-nl="Hogeschool Windesheim" data-en="Windesheim University of Applied Sciences">Zwolle</button><button type="button" class="tm-city" data-c="3" data-nl="Hogeschool Inholland" data-en="Inholland University of Applied Sciences">Haarlem</button><button type="button" class="tm-city" data-c="4" data-nl="Universiteit van Amsterdam|Vrije Universiteit|Hogeschool van Amsterdam" data-en="University of Amsterdam|Vrije Universiteit|Amsterdam University of Applied Sciences">Amsterdam</button><button type="button" class="tm-city" data-c="5" data-nl="Hogeschool Saxion" data-en="Saxion University of Applied Sciences">Deventer</button><button type="button" class="tm-city" data-c="6" data-nl="Universiteit Twente|Hogeschool Saxion" data-en="University of Twente|Saxion University of Applied Sciences">Enschede</button><button type="button" class="tm-city" data-c="7" data-nl="Universiteit Leiden|Hogeschool Leiden" data-en="Leiden University|Leiden University of Applied Sciences">Leiden</button><button type="button" class="tm-city" data-c="8" data-nl="Universiteit Utrecht|Hogeschool Utrecht" data-en="Utrecht University|HU University of Applied Sciences">Utrecht</button><button type="button" class="tm-city" data-c="9" data-nl="De Haagse Hogeschool|Universiteit Leiden, campus Den Haag" data-en="The Hague University of Applied Sciences|Leiden University, campus The Hague">The Hague</button><button type="button" class="tm-city" data-c="10" data-nl="TU Delft" data-en="TU Delft">Delft</button><button type="button" class="tm-city" data-c="11" data-nl="Hogeschool van Arnhem en Nijmegen" data-en="HAN University of Applied Sciences">Arnhem</button><button type="button" class="tm-city" data-c="12" data-nl="Wageningen University" data-en="Wageningen University">Wageningen</button><button type="button" class="tm-city" data-c="13" data-nl="Erasmus Universiteit|Hogeschool Rotterdam" data-en="Erasmus University|Rotterdam University of Applied Sciences">Rotterdam</button><button type="button" class="tm-city" data-c="14" data-nl="Radboud Universiteit|Hogeschool van Arnhem en Nijmegen" data-en="Radboud University|HAN University of Applied Sciences">Nijmegen</button><button type="button" class="tm-city" data-c="15" data-nl="Avans Hogeschool|HAS green academy" data-en="Avans University of Applied Sciences|HAS green academy">Den Bosch</button><button type="button" class="tm-city" data-c="16" data-nl="Breda University of Applied Sciences|Avans Hogeschool" data-en="Breda University of Applied Sciences|Avans University of Applied Sciences">Breda</button><button type="button" class="tm-city" data-c="17" data-nl="Tilburg University|Fontys" data-en="Tilburg University|Fontys">Tilburg</button><button type="button" class="tm-city" data-c="18" data-nl="University College Roosevelt" data-en="University College Roosevelt">Middelburg</button><button type="button" class="tm-city" data-c="19" data-nl="TU Eindhoven|Fontys" data-en="Eindhoven University of Technology|Fontys">Eindhoven</button><button type="button" class="tm-city" data-c="20" data-nl="Maastricht University|Zuyd Hogeschool" data-en="Maastricht University|Zuyd University of Applied Sciences">Maastricht</button></div>
+        <p class="tm-sch">University of Groningen and Hanze</p>
       </div>
     </div>
-    <div class="c-tl-roles" data-reveal>
-      <div class="c-roles">
+    <!--/talentmap-->
+    <div class="tl-x">
+      <div class="c-roles" data-reveal>
         <span>Business development</span><span>Sales</span><span>Marketing</span><span>Communications</span><span>Data</span><span>AI &amp; Automation</span><span>Finance</span><span>Legal</span><span>Founder's Associate</span><span>Operations</span><span>and more</span>
       </div>
-      <a class="k-go" href="/en/companies/recruitment-selection#profielen" style="color:var(--purple)"><span>See example profiles →</span></a>
+      <div class="c-tray" data-reveal>
+      <div class="c-tray-bar">
+        <div class="c-tray-btns" role="group" aria-label="More about our talent">
+          <button type="button" aria-expanded="false" aria-controls="tl1">How we select<i aria-hidden="true">+</i></button>
+          <button type="button" aria-expanded="false" aria-controls="tl2">How we recruit<i aria-hidden="true">+</i></button>
+        </div>
+        <a class="c-tray-link" href="/en/companies/recruitment-selection#profielen">See example profiles →</a>
+      </div>
+      <div class="c-tp" id="tl1" hidden><p class="c-tp-p">You have to be able to afford an unpaid internship or a year on a student board. That's why a side job someone keeps up alongside their studies, a business of their own, competitive sport or perseverance tells us just as much. We match on potential, skills and culture fit.</p></div>
+      <div class="c-tp" id="tl2" hidden><p class="c-tp-p">We recruit actively, through study associations, partners and our network, as well as in our own community and talent pool. We work nationwide, with the Randstad as our main hub.</p></div>
     </div>
-
+    </div>
   </div>
 </section>
 
-<!-- 4 BAND PHOTO -->
-<section class="k-strip" aria-hidden="false" style="background:var(--beige)"><div class="k-strip-in"><figure><img src="/photography/hg-03.jpg" alt="Two colleagues working together on a laptop" style="object-position:50% 40%" loading="lazy"></figure><figure><img src="/photography/hg-21.jpg" alt="Colleague working calmly at her laptop" style="object-position:55% 40%" loading="lazy"></figure><figure><img src="/photography/mariselle-5-c.jpg" alt="Three colleagues working together at a table" style="object-position:50% 40%" loading="lazy"></figure><figure><img src="/photography/hg-13.jpg" alt="Two colleagues laughing while talking at a laptop" style="object-position:40% 38%" loading="lazy"></figure><figure><img src="/photography/mariselle-11.jpg" alt="Colleague writing at a table" style="object-position:50% 40%" loading="lazy"></figure></div></section>
-
-<!-- 5 WHY A WORKING STUDENT -->
-<section class="k-sec k-lav">
+<!-- 7 WHY A WORKING STUDENT -->
+<section class="k-sec k-sky" id="werkstudent">
   <div class="k-wrap">
-    <div class="wh-head" data-reveal>
-      <span class="k-eyebrow wh-e">Our preference</span>
-      <h2 class="k-h2 wh-h">WHY A WORKING STUDENT?</h2>
-      <div class="wh-r">
-        <p class="wh-lead">Our focus is on working-student roles: the reason VOIDS was founded.</p>
-        <p class="wh-sub">It is the answer to bottlenecks you often run into with standard roles such as internships and starters. Below you can see why it is the best solution for most requests, and when an intern or starter fits better.</p>
-      </div>
+    <div class="k-head" data-reveal>
+      <span class="k-eyebrow">Our preference</span>
+      <h2 class="k-h2">WHY A WORKING STUDENT?</h2>
+      <p class="k-lead">Our focus is on working-student roles: the reason VOIDS was founded. You get to know talent while they are still studying, instead of competing for them after graduation.</p>
     </div>
-    <p class="k-eyebrow bt-label" data-reveal>Five benefits of a working student</p>
     <div class="c-bento">
       <div class="bt bt-a" data-reveal>
         <div class="bt-top"><span class="bt-ic"><svg viewbox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16l-4-4"></path><path d="M24 18H8l4 4"></path></svg></span><div class="bt-bars" aria-hidden="true"><i style="--h:46%"></i><i style="--h:78%"></i><i style="--h:34%"></i><i style="--h:92%"></i><i style="--h:58%"></i></div></div>
@@ -544,130 +473,73 @@
         <span class="bt-ic"><svg viewbox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4c3.5 3.5 6 4.5 9 4.5v6c0 6-4 9.5-9 11-5-1.5-9-5-9-11v-6c3 0 5.5-1 9-4.5Z"></path><path d="M10.5 14l2.3 2.3 4.7-4.7"></path></svg></span>
         <div class="bt-tx"><h3>Low-risk trial</h3><p>Get to know each other first, then grow together.</p></div>
       </div>
-      <div class="bt bt-f" data-reveal data-delay="210">
-        <div class="n" data-count="81" data-suffix="%">81%</div>
-        <div class="bt-fx"><span class="k-eyebrow">Did you know?</span><p>of working students stay in their role for at least a year; half of them aim for 1–3 years, often hoping to move into a permanent position.</p></div>
+    </div>
+    <div class="wy" data-reveal>
+      <div class="wy-a"><div class="n anton" data-count="81" data-suffix="%">81%</div><p>of working students stay in their role for at least a year; half of them aim for 1–3 years, often hoping to move into a permanent position.</p></div>
+      <div class="wy-b"><div class="n anton" data-count="10" data-suffix="%">10%</div><p>of our profit goes back into equal opportunities for students, from mid-2027. <a href="/en/impact">Read about our impact →</a></p></div>
+    </div>
+    <div class="c-tray" data-reveal>
+      <div class="c-tray-bar">
+        <div class="c-tray-btns" role="group" aria-label="More about working students">
+          <button type="button" aria-expanded="false" aria-controls="wy1">Getting to know talent earlier<i aria-hidden="true">+</i></button>
+          <button type="button" aria-expanded="false" aria-controls="wy2">Why this is our mission<i aria-hidden="true">+</i></button>
+        </div>
+        <a class="c-tray-link" href="/en/blog/wat-is-een-werkstudent">What is a working student? <span aria-hidden="true">&rarr;</span></a>
       </div>
+      <div class="c-tp" id="wy1" hidden><div class="c-cols two"><p>Instead of competing for talent only after graduation, you get to know that talent earlier, guide it and let it grow. A more lasting relationship, where you invest in development instead of simply buying capacity.</p><p>That’s why we look beyond filling a vacancy. We advise on how to make a role challenging, worth learning from and future-proof. A good working student isn’t cheap labour, but a future professional.</p></div></div>
+      <div class="c-tp" id="wy2" hidden><p class="c-tp-p">Our preference for working students goes beyond efficiency: it's part of our mission to make access to work experience fairer.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 6 WHEN INTERN OR STARTER -->
-<section class="k-sec k-white">
+<!-- 8 CHOOSE + CALCULATE -->
+<section class="k-sec k-white" id="kiezen" style="scroll-margin-top:70px">
   <div class="k-wrap">
     <div class="k-head" data-reveal>
-      <span class="k-eyebrow">Still deciding?</span>
-      <h2 class="k-h2">WHEN AN INTERN OR STARTER FITS BETTER.</h2>
+      <span class="k-eyebrow">Choose and calculate</span>
+      <h2 class="k-h2">WORKING STUDENT, INTERN OR STARTER?</h2>
+      <p class="k-lead">Move the slider to see what fits your needs and roughly what it costs: employer costs per month, not net salary.</p>
     </div>
-    <div class="c-cmps">
-      <div class="c-cmp" data-reveal>
-        <div class="hd">
-          <h3 class="k-h2">INTERN VS. WORKING STUDENT</h3>
-          <p class="k-p">Still, not every role is a working-student role. The core difference: an intern is mainly there to learn a trade, a working student runs structurally as a full team member. Quick checklist, what fits your situation?</p>
-        </div>
-        <div class="k-tabs" role="tablist">
-          <button data-tab="a1" class="on" role="tab">Choose an intern if…</button>
-          <button data-tab="a2" role="tab">Choose a working student if…</button>
-        </div>
-        <div class="k-panel on" data-panel="a1">
-          <div class="c-pan">
-            <div class="c-pan-hd"><span class="anton">Choose an intern if…</span><span class="k-badge">~3-6 months</span></div>
-            <ul><li>there’s a clear learning goal or project</li><li>you have time for guidance</li><li>the project runs 3–6 months</li></ul>
-          </div>
-        </div>
-        <div class="k-panel" data-panel="a2">
-          <div class="c-pan b">
-            <div class="c-pan-hd"><span class="anton">Choose a working student if…</span><span class="k-badge">1+ year, grows with you</span></div>
-            <ul><li>you need consistent extra capacity</li><li>someone needs to run with it independently</li><li>you want a longer collaboration</li></ul>
-          </div>
-        </div>
-      </div>
-      <div class="c-cmp" data-reveal data-delay="100">
-        <div class="hd">
-          <h3 class="k-h2">WORKING STUDENT VS. STARTER</h3>
-          <p class="k-p">And how does a working student compare to a starter? The core difference: a starter has graduated and has no studies left to combine with the role, a working student is still combining the role with a degree. Quick checklist, what fits your situation?</p>
-        </div>
-        <div class="k-tabs" role="tablist">
-          <button data-tab="b1" class="on" role="tab">Choose a starter if…</button>
-          <button data-tab="b2" role="tab">Choose a working student if…</button>
-        </div>
-        <div class="k-panel on" data-panel="b1">
-          <div class="c-pan">
-            <div class="c-pan-hd"><span class="anton">Choose a starter if…</span><span class="k-badge">After graduating</span></div>
-            <ul><li>you need someone who can focus fully on the role</li><li>the role often needs (near-)full-time availability</li><li>there's no study schedule to work around</li></ul>
-          </div>
-        </div>
-        <div class="k-panel" data-panel="b2">
-          <div class="c-pan b">
-            <div class="c-pan-hd"><span class="anton">Choose a working student if…</span><span class="k-badge">1+ year, grows with you</span></div>
-            <ul><li>you want to scale up and down around a study schedule</li><li>cost matters compared to a full-time starter</li><li>you want to get to know someone before a permanent offer</li></ul>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="c-right"><a class="c-link" href="#stagevergoeding">Hiring an intern after all? See the internship allowance →</a></div>
-  </div>
-</section>
-
-<!-- 7 LONG TERM -->
-<section class="k-sec k-beige">
-  <div class="k-wrap">
-    <div class="k-split">
-      <div class="k-photo r1" data-reveal><img src="/photography/impact-employers-crop.jpg" alt="Community of students and starters" loading="lazy"></div>
-      <div data-reveal data-delay="100">
-        <span class="k-eyebrow">The long term</span>
-        <h2 class="k-h2" style="margin:12px 0 24px">YOU GET TO KNOW TALENT EARLIER.</h2>
-        <p class="k-p" style="font-size:17px;margin-bottom:18px">Instead of competing for talent only after graduation, you get to know that talent earlier, guide it and let it grow. A more lasting relationship, where you invest in development instead of simply buying capacity.</p>
-        <p class="k-p" style="font-size:17px">That’s why we look beyond filling a vacancy. We advise on how to make a role challenging, worth learning from and future-proof. A good working student isn’t cheap labour, but a future professional.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 8 CALCULATOR -->
-<section class="k-sec k-sky">
-  <div class="k-wrap">
-    <div class="c-calc-head" data-reveal>
-      <div>
-        <span class="k-eyebrow">Example calculation</span>
-        <h2 class="k-h2" style="margin-top:12px">WORKING STUDENT, INTERN OR STARTER?</h2>
-      </div>
-      <p class="k-lead">Indicative cost to the employer per month, including employer contributions, not take-home pay. Slide the bar to compare.</p>
-    </div>
-
     <div class="c-slider" data-reveal>
       <label for="hrs">Hours / week</label>
       <input id="hrs" type="range" min="8" max="40" step="4" value="20" aria-label="Hours / week">
       <output id="hrsOut" for="hrs">20h</output>
     </div>
-    <div class="k-grid c3">
-      <div class="k-tile white c-cost" data-reveal>
-        <span class="nm">Intern</span>
-        <span class="amt" data-cost="stagiair">€ 400</span>
-        <span class="lbl">cost / month</span>
-        <span class="note">Allowance, learning on the job</span>
+    <div class="kz-g">
+      <div class="kz" data-reveal>
+        <div class="kz-h"><h3 class="anton">Intern</h3><span class="k-badge">~3-6 months</span></div>
+        <div class="kz-c"><span class="amt anton" data-cost="stagiair">€ 400</span><span class="lbl">cost / month</span></div>
+        <p class="kz-n">Allowance, learning on the job</p>
+        <div class="kz-l"><b>Choose an intern if…</b><ul><li>there’s a clear learning goal or project</li><li>you have time for guidance</li><li>the project runs 3–6 months</li></ul></div>
       </div>
-      <div class="k-tile white c-cost" data-reveal data-delay="80">
-        <span class="nm">Working student</span>
-        <span class="amt" data-cost="werkstudent">€ 1,732</span>
-        <span class="lbl">cost / month</span>
-        <span class="note">Hands-on, flexible</span>
+      <div class="kz p" data-reveal>
+        <div class="kz-h"><h3 class="anton">Working student</h3><span class="k-badge">1+ year, grows with you</span></div>
+        <div class="kz-c"><span class="amt anton" data-cost="werkstudent">€ 1,732</span><span class="lbl">cost / month</span></div>
+        <p class="kz-n">Hands-on, flexible</p>
+        <div class="kz-l"><b>Choose a working student if…</b><ul><li>you need consistent extra capacity</li><li>someone needs to run with it independently</li><li>you want to scale up and down around a study schedule</li></ul></div>
       </div>
-      <div class="k-tile white c-cost" data-reveal data-delay="160">
-        <span class="nm">Starter (pro-rata)</span>
-        <span class="amt" data-cost="starter">€ 2,078</span>
-        <span class="lbl">cost / month</span>
-        <span class="note">Fully independent</span>
+      <div class="kz" data-reveal>
+        <div class="kz-h"><h3 class="anton">Starter (pro-rata)</h3><span class="k-badge">After graduating</span></div>
+        <div class="kz-c"><span class="amt anton" data-cost="starter">€ 2,078</span><span class="lbl">cost / month</span></div>
+        <p class="kz-n">Fully independent</p>
+        <div class="kz-l"><b>Choose a starter if…</b><ul><li>you need someone who can focus fully on the role</li><li>the role often needs (near-)full-time availability</li><li>there's no study schedule to work around</li></ul></div>
       </div>
     </div>
     <div class="c-tray" data-reveal>
       <div class="c-tray-bar">
         <div class="c-tray-btns" role="group" aria-label="More about this calculation">
+          <button type="button" aria-expanded="false" aria-controls="kz1">What's the difference?<i aria-hidden="true">+</i></button>
           <button type="button" aria-expanded="false" aria-controls="tr1">How do we calculate this?<i aria-hidden="true">+</i></button>
           <button type="button" aria-expanded="false" aria-controls="stagevergoeding">Intern pay<i aria-hidden="true">+</i></button>
           <button type="button" aria-expanded="false" aria-controls="tr3">Sources &amp; details<i aria-hidden="true">+</i></button>
         </div>
-        <a class="c-tray-link" href="/en/blog">Full cost comparison <span aria-hidden="true">&rarr;</span></a>
+        <a class="c-tray-link" href="/en/blog/kosten-werkstudent-vs-starter">Full cost comparison <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="c-tp" id="kz1" hidden>
+        <div class="c-cols two">
+          <div><b>Intern vs. working student</b><p>An intern is mainly learning a profession, a working student is a full member of the team on a structural basis. A working student is also the better fit if you want to work together for longer.</p></div>
+          <div><b>Working student vs. starter</b><p>A starter has graduated and no longer studies alongside work, a working student still combines the role with a degree. A working student is also a good fit if costs matter, or if you want to get to know someone before making a permanent offer.</p></div>
+        </div>
       </div>
       <div class="c-tp" id="tr1" hidden>
         <div class="c-cols">
@@ -692,60 +564,35 @@
         <p class="c-tp-note" style="margin:0">As of 1 July 2026, based on the statutory minimum wage (21+, source: rijksoverheid.nl). Different amounts apply for younger working students and CAO roles. Our +10–20% advice depends on the complexity of the role: the more responsibility, the higher in that range.</p>
       </div>
     </div>
-
-    <div class="c-impact" data-reveal>
-      <div class="ic"><svg width="28" height="28" viewbox="0 0 28 28" fill="none" aria-hidden="true"><path d="M14 24S4 17.5 4 10.8C4 7 7 4.5 10.2 4.5c1.9 0 3.6 1 4.8 2.6 1.2-1.6 2.9-2.6 4.8-2.6C23 4.5 24 7 24 10.8 24 17.5 14 24 14 24Z" stroke="#3a0ca3" stroke-width="1.8" stroke-linejoin="round"></path></svg></div>
-      <p>Our preference for working students goes beyond efficiency: it's part of our mission to make access to work experience fairer.</p>
-      <a class="k-btn" href="/en/impact">Read about our impact →</a>
-    </div>
+    <div class="kz-cta" data-reveal><p>Still unsure? We're happy to help you work out which role fits.</p><a class="k-btn" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&utm_medium=website&utm_campaign=bedrijven-overzicht" target="_blank" rel="noopener">Book an intro call</a></div>
   </div>
 </section>
 
-<!-- 8b WHERE OUR TALENT IS: last practical check before the close -->
-<section class="k-sec k-beige" id="waar">
-  <div class="k-wrap">
-    <div class="k-head" data-reveal>
-      <span class="k-eyebrow">Where our talent is</span>
-      <h2 class="k-h2">JUNIOR TALENT ACROSS THE NETHERLANDS.</h2>
-      <p class="k-lead">We work nationwide, from Groningen to Maastricht, with the Randstad as our main hub. Pick a city to see where students there study.</p>
-    </div>
-    <!--talentmap-->
-    <div class="tm-stage">
-      <div class="tm-map" data-w="555" data-h="644" data-dots="440 34 451 34 462 34 474 34 486 34 353 44 365 44 376 44 388 44 399 44 411 44 422 44 434 44 445 44 457 44 468 44 480 44 491 44 336 54 348 54 359 54 370 54 382 54 394 54 405 54 416 54 428 54 440 54 451 54 462 54 474 54 486 54 497 54 319 64 330 64 342 64 353 64 365 64 376 64 388 64 399 64 411 64 422 64 434 64 445 64 457 64 468 64 480 64 491 64 503 64 514 64 313 74 324 74 336 74 348 74 359 74 370 74 382 74 394 74 405 74 416 74 428 74 440 74 451 74 462 74 474 74 486 74 497 74 508 74 520 74 532 74 307 84 319 84 330 84 342 84 353 84 365 84 376 84 388 84 399 84 411 84 422 84 434 84 445 84 457 84 468 84 480 84 491 84 503 84 514 84 526 84 537 84 221 94 302 94 313 94 324 94 336 94 348 94 359 94 370 94 382 94 394 94 405 94 416 94 428 94 440 94 451 94 462 94 474 94 486 94 497 94 508 94 520 94 532 94 204 104 215 104 296 104 307 104 319 104 330 104 342 104 353 104 365 104 376 104 388 104 399 104 411 104 422 104 434 104 445 104 457 104 468 104 480 104 491 104 503 104 514 104 526 104 537 104 198 114 210 114 302 114 313 114 324 114 336 114 348 114 359 114 370 114 382 114 394 114 405 114 416 114 428 114 440 114 451 114 462 114 474 114 486 114 497 114 508 114 520 114 532 114 204 124 296 124 307 124 319 124 330 124 342 124 353 124 365 124 376 124 388 124 399 124 411 124 422 124 434 124 445 124 457 124 468 124 480 124 491 124 503 124 514 124 526 124 537 124 302 134 313 134 324 134 336 134 348 134 359 134 370 134 382 134 394 134 405 134 416 134 428 134 440 134 451 134 462 134 474 134 486 134 497 134 508 134 520 134 532 134 204 143 227 143 238 143 296 143 307 143 319 143 330 143 342 143 353 143 365 143 376 143 388 143 399 143 411 143 422 143 434 143 445 143 457 143 468 143 480 143 491 143 503 143 514 143 526 143 210 153 221 153 232 153 244 153 290 153 302 153 313 153 324 153 336 153 348 153 359 153 370 153 382 153 394 153 405 153 416 153 428 153 440 153 451 153 462 153 474 153 486 153 497 153 508 153 520 153 204 163 215 163 227 163 238 163 319 163 330 163 342 163 353 163 365 163 376 163 388 163 399 163 411 163 422 163 434 163 445 163 457 163 468 163 480 163 491 163 503 163 514 163 198 173 210 173 221 173 232 173 244 173 336 173 348 173 359 173 370 173 382 173 394 173 405 173 416 173 428 173 440 173 451 173 462 173 474 173 486 173 497 173 508 173 520 173 192 183 204 183 215 183 227 183 238 183 250 183 261 183 273 183 330 183 342 183 353 183 365 183 376 183 388 183 399 183 411 183 422 183 434 183 445 183 457 183 468 183 480 183 491 183 503 183 514 183 198 193 210 193 221 193 232 193 244 193 256 193 267 193 278 193 324 193 336 193 348 193 359 193 370 193 382 193 394 193 405 193 416 193 428 193 440 193 451 193 462 193 474 193 486 193 497 193 508 193 520 193 192 203 204 203 215 203 227 203 238 203 250 203 261 203 330 203 342 203 353 203 365 203 376 203 388 203 399 203 411 203 422 203 434 203 445 203 457 203 468 203 480 203 491 203 503 203 514 203 198 213 210 213 221 213 232 213 244 213 348 213 359 213 370 213 382 213 394 213 405 213 416 213 428 213 440 213 451 213 462 213 474 213 192 223 204 223 215 223 227 223 238 223 307 223 319 223 330 223 342 223 353 223 365 223 376 223 388 223 399 223 411 223 422 223 434 223 445 223 457 223 468 223 186 233 198 233 210 233 221 233 232 233 302 233 313 233 324 233 336 233 348 233 359 233 370 233 382 233 394 233 405 233 416 233 428 233 440 233 451 233 462 233 192 243 204 243 215 243 227 243 238 243 296 243 307 243 319 243 330 243 342 243 353 243 365 243 376 243 388 243 399 243 411 243 422 243 434 243 445 243 457 243 468 243 186 253 198 253 210 253 221 253 232 253 244 253 278 253 290 253 302 253 313 253 324 253 336 253 348 253 359 253 370 253 382 253 394 253 405 253 416 253 428 253 440 253 451 253 462 253 474 253 486 253 497 253 508 253 181 263 192 263 204 263 215 263 227 263 238 263 261 263 273 263 284 263 296 263 307 263 319 263 330 263 342 263 353 263 365 263 376 263 388 263 399 263 411 263 422 263 434 263 445 263 457 263 468 263 480 263 491 263 503 263 514 263 175 273 186 273 198 273 210 273 221 273 232 273 244 273 256 273 267 273 278 273 290 273 302 273 313 273 324 273 336 273 348 273 359 273 370 273 382 273 394 273 405 273 416 273 428 273 440 273 451 273 462 273 474 273 486 273 497 273 508 273 169 283 181 283 192 283 204 283 215 283 227 283 238 283 250 283 261 283 273 283 284 283 296 283 307 283 319 283 330 283 342 283 353 283 365 283 376 283 388 283 399 283 411 283 422 283 434 283 445 283 457 283 468 283 480 283 491 283 503 283 514 283 164 293 175 293 186 293 198 293 210 293 221 293 232 293 244 293 256 293 267 293 278 293 290 293 302 293 313 293 324 293 336 293 348 293 359 293 370 293 382 293 394 293 405 293 416 293 428 293 440 293 451 293 462 293 474 293 486 293 497 293 508 293 158 303 169 303 181 303 192 303 204 303 215 303 227 303 238 303 250 303 261 303 273 303 284 303 296 303 307 303 319 303 330 303 342 303 353 303 365 303 376 303 388 303 399 303 411 303 422 303 434 303 445 303 457 303 468 303 480 303 491 303 503 303 152 313 164 313 175 313 186 313 198 313 210 313 221 313 232 313 244 313 256 313 267 313 278 313 290 313 302 313 313 313 324 313 336 313 348 313 359 313 370 313 382 313 394 313 405 313 416 313 428 313 440 313 451 313 462 313 474 313 486 313 146 323 158 323 169 323 181 323 192 323 204 323 215 323 227 323 238 323 250 323 261 323 273 323 284 323 296 323 307 323 319 323 330 323 342 323 353 323 365 323 376 323 388 323 399 323 411 323 422 323 434 323 445 323 457 323 468 323 480 323 491 323 140 333 152 333 164 333 175 333 186 333 198 333 210 333 221 333 232 333 244 333 256 333 267 333 278 333 290 333 302 333 313 333 324 333 336 333 348 333 359 333 370 333 382 333 394 333 405 333 416 333 428 333 440 333 451 333 462 333 474 333 135 343 146 343 158 343 169 343 181 343 192 343 204 343 215 343 227 343 238 343 250 343 261 343 273 343 284 343 296 343 307 343 319 343 330 343 342 343 353 343 365 343 376 343 388 343 399 343 411 343 422 343 434 343 445 343 457 343 468 343 480 343 129 353 140 353 152 353 164 353 175 353 186 353 198 353 210 353 221 353 232 353 244 353 256 353 267 353 278 353 290 353 302 353 313 353 324 353 336 353 348 353 359 353 370 353 382 353 394 353 405 353 416 353 428 353 440 353 451 353 462 353 474 353 486 353 112 363 123 363 135 363 146 363 158 363 169 363 181 363 192 363 204 363 215 363 227 363 238 363 250 363 261 363 273 363 284 363 296 363 307 363 319 363 330 363 342 363 353 363 365 363 376 363 388 363 399 363 411 363 422 363 434 363 445 363 457 363 468 363 118 373 129 373 140 373 152 373 164 373 175 373 186 373 198 373 210 373 221 373 232 373 244 373 256 373 267 373 278 373 290 373 302 373 313 373 324 373 336 373 348 373 359 373 370 373 382 373 394 373 405 373 416 373 428 373 440 373 451 373 462 373 123 382 135 382 146 382 158 382 169 382 181 382 192 382 204 382 215 382 227 382 238 382 250 382 261 382 273 382 284 382 296 382 307 382 319 382 330 382 342 382 353 382 365 382 376 382 422 382 434 382 83 392 94 392 106 392 152 392 164 392 175 392 186 392 198 392 210 392 221 392 232 392 244 392 256 392 267 392 278 392 290 392 302 392 313 392 324 392 336 392 348 392 359 392 112 402 123 402 169 402 181 402 192 402 204 402 215 402 227 402 238 402 250 402 261 402 273 402 284 402 296 402 307 402 319 402 330 402 342 402 353 402 365 402 72 412 83 412 94 412 106 412 129 412 186 412 198 412 210 412 221 412 232 412 244 412 256 412 267 412 278 412 290 412 302 412 313 412 324 412 336 412 348 412 359 412 370 412 77 422 89 422 100 422 112 422 146 422 158 422 169 422 181 422 192 422 204 422 215 422 227 422 238 422 250 422 261 422 273 422 284 422 296 422 307 422 319 422 330 422 342 422 353 422 365 422 376 422 94 432 129 432 140 432 152 432 164 432 175 432 186 432 198 432 210 432 221 432 232 432 244 432 256 432 267 432 278 432 290 432 302 432 313 432 324 432 336 432 348 432 359 432 370 432 382 432 43 442 54 442 66 442 123 442 135 442 146 442 158 442 169 442 181 442 192 442 204 442 215 442 227 442 238 442 250 442 261 442 273 442 284 442 296 442 307 442 319 442 330 442 342 442 353 442 365 442 376 442 388 442 26 452 37 452 48 452 60 452 72 452 83 452 94 452 129 452 140 452 152 452 164 452 175 452 186 452 198 452 210 452 221 452 232 452 244 452 256 452 267 452 278 452 290 452 302 452 313 452 324 452 336 452 348 452 359 452 370 452 382 452 394 452 43 462 54 462 66 462 77 462 89 462 100 462 112 462 123 462 135 462 146 462 158 462 169 462 181 462 192 462 204 462 215 462 227 462 238 462 250 462 261 462 273 462 284 462 296 462 307 462 319 462 330 462 342 462 353 462 365 462 376 462 388 462 399 462 48 472 60 472 72 472 83 472 94 472 106 472 118 472 129 472 140 472 152 472 175 472 186 472 210 472 221 472 232 472 256 472 267 472 278 472 290 472 302 472 313 472 324 472 336 472 348 472 359 472 370 472 382 472 394 472 89 482 100 482 112 482 135 482 146 482 227 482 261 482 273 482 284 482 296 482 307 482 319 482 330 482 342 482 353 482 365 482 376 482 388 482 399 482 26 492 37 492 48 492 60 492 94 492 106 492 152 492 256 492 267 492 278 492 290 492 302 492 313 492 324 492 336 492 348 492 359 492 370 492 382 492 394 492 20 502 31 502 43 502 54 502 66 502 77 502 89 502 100 502 112 502 123 502 261 502 273 502 284 502 296 502 307 502 319 502 330 502 342 502 353 502 365 502 376 502 388 502 26 512 37 512 48 512 60 512 72 512 83 512 94 512 106 512 118 512 129 512 313 512 324 512 336 512 348 512 359 512 370 512 382 512 66 522 77 522 89 522 100 522 319 522 330 522 342 522 353 522 365 522 376 522 336 532 348 532 359 532 370 532 382 532 353 542 365 542 376 542 359 552 353 562 348 572 359 572 370 572 342 582 353 582 365 582 376 582 336 592 348 592 359 592 370 592 382 592 330 602 342 602 353 602 365 602 376 602 336 612 348 612 359 612 370 612 342 621 353 621 365 621 376 621 228 70 239 65 250 61 265 43 276 40 287 36 298 33 309 30 326 27 339 27 352 27 365 26 392 21 404 19 415 17"><canvas role="img" aria-label="Map of the Netherlands: talent in the Randstad and in student cities across the country"></canvas><div class="tm-pins" aria-hidden="true"><i class="tm-pin l" data-c="0" style="left:81.45%;top:12.19%"><span>Groningen</span></i><i class="tm-pin l" data-c="1" style="left:62.51%;top:12.88%"><span>Leeuwarden</span></i><i class="tm-pin l" data-c="2" style="left:69.64%;top:36.71%"><span>Zwolle</span></i><i class="tm-pin" data-c="3" style="left:33.99%;top:41.20%"><span>Haarlem</span></i><i class="tm-pin" data-c="4" style="left:40.39%;top:41.54%"><span>Amsterdam</span></i><i class="tm-pin l" data-c="5" style="left:71.37%;top:45.69%"><span>Deventer</span></i><i class="tm-pin l" data-c="6" style="left:88.82%;top:46.72%"><span>Enschede</span></i><i class="tm-pin" data-c="7" style="left:30.31%;top:48.80%"><span>Leiden</span></i><i class="tm-pin" data-c="8" style="left:45.80%;top:51.21%"><span>Utrecht</span></i><i class="tm-pin" data-c="9" style="left:25.88%;top:51.73%"><span>The Hague</span></i><i class="tm-pin" data-c="10" style="left:27.11%;top:53.98%"><span>Delft</span></i><i class="tm-pin l" data-c="11" style="left:65.22%;top:55.01%"><span>Arnhem</span></i><i class="tm-pin" data-c="12" style="left:59.07%;top:55.36%"><span>Wageningen</span></i><i class="tm-pin" data-c="13" style="left:30.06%;top:57.08%"><span>Rotterdam</span></i><i class="tm-pin l" data-c="14" style="left:63.99%;top:59.85%"><span>Nijmegen</span></i><i class="tm-pin" data-c="15" style="left:50.22%;top:65.03%"><span>Den Bosch</span></i><i class="tm-pin" data-c="16" style="left:37.44%;top:68.48%"><span>Breda</span></i><i class="tm-pin" data-c="17" style="left:44.81%;top:69.52%"><span>Tilburg</span></i><i class="tm-pin" data-c="18" style="left:8.67%;top:71.59%"><span>Middelburg</span></i><i class="tm-pin" data-c="19" style="left:54.65%;top:73.66%"><span>Eindhoven</span></i><i class="tm-pin" data-c="20" style="left:60.06%;top:94.03%"><span>Maastricht</span></i></div></div>
-      <div class="tm-side">
-        <div class="tm-wall anton"><button type="button" class="tm-city" data-c="0" data-nl="Rijksuniversiteit Groningen en Hanze" data-en="University of Groningen and Hanze">Groningen</button><button type="button" class="tm-city" data-c="1" data-nl="NHL Stenden en Van Hall Larenstein" data-en="NHL Stenden and Van Hall Larenstein">Leeuwarden</button><button type="button" class="tm-city" data-c="2" data-nl="Hogeschool Windesheim" data-en="Windesheim University of Applied Sciences">Zwolle</button><button type="button" class="tm-city" data-c="3" data-nl="Hogeschool Inholland" data-en="Inholland University of Applied Sciences">Haarlem</button><button type="button" class="tm-city" data-c="4" data-nl="Universiteit van Amsterdam, Vrije Universiteit en Hogeschool van Amsterdam" data-en="University of Amsterdam, Vrije Universiteit and Amsterdam University of Applied Sciences">Amsterdam</button><button type="button" class="tm-city" data-c="5" data-nl="Hogeschool Saxion" data-en="Saxion University of Applied Sciences">Deventer</button><button type="button" class="tm-city" data-c="6" data-nl="Universiteit Twente en Hogeschool Saxion" data-en="University of Twente and Saxion University of Applied Sciences">Enschede</button><button type="button" class="tm-city" data-c="7" data-nl="Universiteit Leiden en Hogeschool Leiden" data-en="Leiden University and Leiden University of Applied Sciences">Leiden</button><button type="button" class="tm-city" data-c="8" data-nl="Universiteit Utrecht en Hogeschool Utrecht" data-en="Utrecht University and HU University of Applied Sciences">Utrecht</button><button type="button" class="tm-city" data-c="9" data-nl="De Haagse Hogeschool en Universiteit Leiden, campus Den Haag" data-en="The Hague University of Applied Sciences and Leiden University, campus The Hague">The Hague</button><button type="button" class="tm-city" data-c="10" data-nl="TU Delft" data-en="TU Delft">Delft</button><button type="button" class="tm-city" data-c="11" data-nl="Hogeschool van Arnhem en Nijmegen" data-en="HAN University of Applied Sciences">Arnhem</button><button type="button" class="tm-city" data-c="12" data-nl="Wageningen University" data-en="Wageningen University">Wageningen</button><button type="button" class="tm-city" data-c="13" data-nl="Erasmus Universiteit en Hogeschool Rotterdam" data-en="Erasmus University and Rotterdam University of Applied Sciences">Rotterdam</button><button type="button" class="tm-city" data-c="14" data-nl="Radboud Universiteit en Hogeschool van Arnhem en Nijmegen" data-en="Radboud University and HAN University of Applied Sciences">Nijmegen</button><button type="button" class="tm-city" data-c="15" data-nl="Avans Hogeschool en HAS green academy" data-en="Avans University of Applied Sciences and HAS green academy">Den Bosch</button><button type="button" class="tm-city" data-c="16" data-nl="Breda University of Applied Sciences en Avans Hogeschool" data-en="Breda University of Applied Sciences and Avans University of Applied Sciences">Breda</button><button type="button" class="tm-city" data-c="17" data-nl="Tilburg University en Fontys" data-en="Tilburg University and Fontys">Tilburg</button><button type="button" class="tm-city" data-c="18" data-nl="University College Roosevelt" data-en="University College Roosevelt">Middelburg</button><button type="button" class="tm-city" data-c="19" data-nl="TU Eindhoven en Fontys" data-en="Eindhoven University of Technology and Fontys">Eindhoven</button><button type="button" class="tm-city" data-c="20" data-nl="Maastricht University en Zuyd Hogeschool" data-en="Maastricht University and Zuyd University of Applied Sciences">Maastricht</button></div>
-        <p class="tm-sch">University of Groningen and Hanze</p>
-      </div>
-      <button type="button" class="tm-play" aria-label="Pause" hidden><svg viewbox="0 0 24 24" aria-hidden="true"><path class="pa" d="M8 5v14M16 5v14"></path><path class="pl" d="M8 5l11 7-11 7z"></path></svg></button>
-    </div>
-    <!--/talentmap-->
-  </div>
-</section>
-
-<!-- 9 FINAL CTA -->
-<section class="k-sec k-white k-blogrow">
+<!-- 9 ARTICLES -->
+<section class="k-sec tight k-beige k-blogrow">
   <div class="k-wrap">
     <div class="k-head" data-reveal><h2 class="k-h2" style="margin-top:0">GET TO KNOW WORKING STUDENTS.</h2><p class="k-lead">Want to know more about working students, the right role and the cost? Read it step by step.</p></div>
-    <div class="br-grid">
-      <a class="br-card" href="/en/blog/wat-is-een-werkstudent" data-reveal data-delay="0"><div class="br-ph"><img src="/photography/hg-03.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div><div class="br-tx"><span class="br-m">6 min</span><h3>What is a working student, and what can you expect?</h3><span class="br-go">Read the article →</span></div></a>
+    <div class="br-grid sm">
+      <a class="br-card" href="/en/blog/wat-is-een-werkstudent" data-reveal data-delay="0"><div class="br-ph"><img src="/photography/hg-21.jpg" alt="" style="object-position:62% 40%" loading="lazy"></div><div class="br-tx"><span class="br-m">6 min</span><h3>What is a working student, and what can you expect?</h3><span class="br-go">Read the article →</span></div></a>
       <a class="br-card" href="/en/blog/werkstudent-stagiair-of-starter" data-reveal data-delay="100"><div class="br-ph"><img src="/photography/mariselle-1.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div><div class="br-tx"><span class="br-m">7 min</span><h3>Working student, intern or starter: what fits your company?</h3><span class="br-go">Read the article →</span></div></a>
-      <a class="br-card" href="/en/blog/kosten-werkstudent-vs-starter" data-reveal data-delay="200"><div class="br-ph"><img src="/photography/hg-13.jpg" alt="" style="object-position:40% 35%" loading="lazy"></div><div class="br-tx"><span class="br-m">6 min</span><h3>What does a working student cost compared to a full-time starter?</h3><span class="br-go">Read the article →</span></div></a>
+      <a class="br-card" href="/en/blog/kosten-werkstudent-vs-starter" data-reveal data-delay="200"><div class="br-ph"><img src="/photography/hg-13.jpg" alt="" style="object-position:24% 35%" loading="lazy"></div><div class="br-tx"><span class="br-m">6 min</span><h3>What does a working student cost compared to a full-time starter?</h3><span class="br-go">Read the article →</span></div></a>
     </div>
   </div>
 </section>
 
-<section class="k-cta">
+<!-- 10 FINAL CTA -->
+<section class="k-cta fin">
   <div class="k-wrap">
-    <h2 class="k-h2">READY TO SCALE?</h2>
+    <div><h2 class="k-h2">READY TO SCALE?</h2><p>In a short call we discuss who you're looking for and which approach fits.</p></div>
     <div class="c-actions">
-      <a class="k-btn ghost" href="/en/about?route=overzicht-meer-info#contact" style="color:#000">Request more info</a>
-      <a class="k-btn" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&utm_medium=website&utm_campaign=bedrijven-overzicht" target="_blank" rel="noopener">Book an intro call</a>
+      <a class="k-btn ghost" href="/en/about?route=overzicht-meer-info#contact">Request more info</a>
+      <a class="k-btn light" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&utm_medium=website&utm_campaign=bedrijven-overzicht" target="_blank" rel="noopener">Book an intro call</a>
     </div>
   </div>
 </section>
 
-
-<script src="/site/kit.js?v=db573e31"></script>
+<!--k-footer--><footer class="k-footer"><div class="k-wrap"><div><a class="k-logo" href="/en" style="padding:0"><img src="/logo.svg" alt="VOIDS" style="height:24px;filter:brightness(0) invert(1)"></a><p>We connect highly-educated talent with ambitious organisations.</p></div><div><h4>Menu</h4><a href="/en/talent">Talent</a><a href="/en/companies">Companies</a><a href="/en/impact">Impact</a><a href="/en/about">About</a><a href="/en/blog">Blog</a><a href="/en/jobboard">Jobs</a></div><div><h4>More</h4><a href="/en/faq">FAQ</a><a href="/en/terms">Terms</a><a href="/en/privacy">Privacy</a></div><div><h4>Stay in the loop</h4><a href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener" style="padding:0">Job alerts &amp; community updates.</a><a href="https://linktr.ee/voidsagency" target="_blank" rel="noopener" style="padding:0;margin-top:8px">This week&#x27;s vacancies &rarr;</a><div class="k-soc"><a href="https://www.linkedin.com/company/voidsagency" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/voids_agency/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@voidstalentagency" target="_blank" rel="noopener">TikTok</a></div></div><div class="k-base"><span>© 2026 VOIDS.agency, Amsterdam</span><span>contact@voids.agency</span></div></div></footer><!--/k-footer-->
+<script src="/site/kit.js?v=6bb3ba12"></script>
 <script>
 (function(){
   var r=document.getElementById('hrs'),o=document.getElementById('hrsOut');
@@ -761,13 +608,6 @@
 })();
 </script>
 <script>
-(function(){var cards=[].slice.call(document.querySelectorAll('.sv-card'));if(!cards.length)return;var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var wrap=document.querySelector('.sv-dots');if(wrap){for(var i=0;i<60;i++){wrap.appendChild(document.createElement('i'))}}
-function run(c){c.classList.add('in');var d=c.querySelectorAll('.sv-dots i');d.forEach(function(e,i){setTimeout(function(){e.classList.add('on')},rm?0:i*22)})}
-if(rm){cards.forEach(run);return}
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){run(x.target);io.unobserve(x.target)}})},{threshold:.4});cards.forEach(function(c){io.observe(c)});
-})();
-
 /* process: on first view it runs once through the steps we do, ticking them off; after that you open a step yourself */
 (function(){var t=document.querySelector('.td');if(!t)return;var li=[].slice.call(t.querySelectorAll('.td-l>li')),im=t.querySelectorAll('.td-ph img'),b=t.querySelector('.td-ph b'),timer=0;
 function open(i){li.forEach(function(x,k){x.classList.toggle('on',k===i);x.querySelector('button').setAttribute('aria-expanded',k===i?'true':'false');im[k].classList.toggle('on',k===i)});var j=li[i].classList.contains('j');b.classList.toggle('j',j);b.children[0].hidden=!j;b.children[1].hidden=j}
@@ -799,7 +639,7 @@ cx.globalAlpha=Math.min(1,.9+.1*d.h+.1*d.v);cx.fillStyle=d.h+d.v>.45?'#3a0ca3':'
 function loop(t){draw(t);raf=seen?requestAnimationFrame(loop):0}
 function pick(i){if(i===cur)return;if(cur>=0){pins[cur].classList.remove('on');chips[cur].classList.remove('on');chips[cur].removeAttribute('aria-pressed')}
 cur=i;t0=performance.now();pins[i].classList.add('on');chips[i].classList.add('on');chips[i].setAttribute('aria-pressed','true');
-sc.textContent=chips[i].getAttribute(EN?'data-en':'data-nl');sc.classList.remove('sw');void sc.offsetWidth;sc.classList.add('sw');if(rm)draw(t0)}
+sc.textContent='';chips[i].getAttribute(EN?'data-en':'data-nl').split('|').forEach(function(n){sc.appendChild(document.createElement('b')).textContent=n});sc.classList.remove('sw');void sc.offsetWidth;sc.classList.add('sw');if(rm)draw(t0)}
 function tick(){clearTimeout(timer);if(playing&&seen)timer=setTimeout(function(){if(!held){pick((cur+1)%C.length)}tick()},2600)}
 function play(v){playing=v;pb.classList.toggle('off',!v);pb.setAttribute('aria-label',v?(EN?'Pause':'Pauzeer'):(EN?'Play':'Speel af'));tick()}
 function near(e){var r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H,b=-1,bd=1e9;C.forEach(function(c,i){var q=Math.hypot(c.x-x,c.y-y);if(q<bd){bd=q;b=i}});return{x:x,y:y,i:b,d:bd}}
@@ -807,19 +647,16 @@ chips.forEach(function(b,i){b.addEventListener('click',function(){pick(i);play(f
 m.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var q=near(e);held=true;if(!rm)mouse=q;if(q.d<34)pick(q.i)});
 m.addEventListener('pointerleave',function(){mouse=null;held=false});
 m.addEventListener('click',function(e){pick(near(e).i);play(false)});
-if(!rm){pb.hidden=false;pb.addEventListener('click',function(){play(!playing)})}
+if(!rm){pb.hidden=false;pb.addEventListener('click',function(e){e.stopPropagation();play(!playing)})}
 pick(0);size();addEventListener('resize',size);
 if(!('IntersectionObserver' in window)){seen=true;born=1;loop(0);tick();return}
 new IntersectionObserver(function(es){seen=es[es.length-1].isIntersecting;if(seen){if(!born)born=performance.now();if(!rm&&!raf)raf=requestAnimationFrame(loop);tick()}else clearTimeout(timer)},{threshold:.2}).observe(m)})();
 
-/* tray toggles */
-(function(){var bar=document.querySelector('.c-tray');if(!bar)return;var btns=[].slice.call(bar.querySelectorAll('.c-tray-btns button'));
-function show(id){btns.forEach(function(b){var on=b.getAttribute('aria-controls')===id;b.setAttribute('aria-expanded',on?'true':'false');document.getElementById(b.getAttribute('aria-controls')).hidden=!on})}
-function toggle(b){var id=b.getAttribute('aria-controls');if(b.getAttribute('aria-expanded')==='true'){b.setAttribute('aria-expanded','false');document.getElementById(id).hidden=true}else show(id)}
-btns.forEach(function(b){b.addEventListener('click',function(){toggle(b)})});
-function hash(){if(location.hash==='#stagevergoeding'){show('stagevergoeding');setTimeout(function(){bar.scrollIntoView({behavior:'smooth',block:'center'})},50)}}
-hash();addEventListener('hashchange',hash);
-[].slice.call(document.querySelectorAll('a[href="#stagevergoeding"]')).forEach(function(a){a.addEventListener('click',function(){setTimeout(hash,10)})})})();
+/* tray toggles: one panel open per tray; #stagevergoeding opens its own */
+(function(){[].forEach.call(document.querySelectorAll('.c-tray'),function(bar){var btns=[].slice.call(bar.querySelectorAll('.c-tray-btns button'));
+btns.forEach(function(b){b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')!=='true';btns.forEach(function(x){var on=x===b&&open;x.setAttribute('aria-expanded',on?'true':'false');document.getElementById(x.getAttribute('aria-controls')).hidden=!on})})})});
+function hash(){if(location.hash!=='#stagevergoeding')return;var b=document.querySelector('[aria-controls=stagevergoeding]');if(b.getAttribute('aria-expanded')!=='true')b.click();setTimeout(function(){b.closest('.c-tray').scrollIntoView({behavior:'instant',block:'center'})},50)}
+hash();addEventListener('load',hash);addEventListener('hashchange',hash)})();
 </script>
 </body>
 </html>
