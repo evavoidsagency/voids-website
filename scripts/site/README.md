@@ -29,6 +29,8 @@ The old React pages under `app/(nl)` and `app/en` are shadowed by those rewrites
 Order: edit NL page -> `run_tr.py` -> (`genblog.js` if blog changed) -> `partners.py` -> `finalize.py`.
 `partners.py` fills the impact partner blocks (Impact page and home) from `lib/content/partners.json`; see [`PARTNERS.md`](PARTNERS.md).
 
+The map "Waar ons talent zit" on the companies page is drawn by `talentmap.py` (cities are listed at the top). After changing a city, run it before `run_tr.py`.
+
 ## Company forms and mails
 
 All company forms mail contact@voids.agency via `lib/company-mail.ts`, with the same subject
