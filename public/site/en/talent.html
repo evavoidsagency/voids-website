@@ -435,6 +435,114 @@
   </div>
 </section>
 
+<!-- WERKSTUDENT-ROUTE: vier stappen, van eerste idee tot afstuderen (feiten; ervaringen staan in "Vraag het een student") -->
+<section class="k-sec tight k-beige" id="werkstudentschap">
+  <style>
+    .wj-head{margin-bottom:32px}
+    .wj{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;height:360px;transition:grid-template-columns .5s cubic-bezier(.2,.8,.2,1)}
+    @media(min-width:1101px){
+    .wj:has(.wj-p:nth-child(1).on){grid-template-columns:4.2fr 1fr 1fr 1fr}
+    .wj:has(.wj-p:nth-child(2).on){grid-template-columns:1fr 4.2fr 1fr 1fr}
+    .wj:has(.wj-p:nth-child(3).on){grid-template-columns:1fr 1fr 4.2fr 1fr}
+    .wj:has(.wj-p:nth-child(4).on){grid-template-columns:1fr 1fr 1fr 4.2fr}
+    }
+    .wj-p{position:relative;min-width:0;overflow:hidden;border-radius:18px;background:var(--purple);color:#fff}
+    .wj-p>img{position:absolute;inset:0 auto 0 0;width:100%;height:100%;object-fit:cover}
+    .wj-p::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(58,12,163,.95),rgba(58,12,163,.55) 38%,rgba(58,12,163,.12) 75%);transition:opacity .25s}
+    .wj-p:not(.on):hover::after{opacity:.8}
+    .wj-p h3{margin:0;font:inherit}
+    .wj-p button{all:unset;cursor:pointer;font-family:Anton,"Arial Narrow",sans-serif;font-size:clamp(19px,1.75vw,25px);line-height:1.1;text-transform:uppercase}
+    .wj-p:not(.on) button::after{content:"";position:absolute;inset:0;z-index:2}
+    .wj-p:not(.on) .wj-tx{position:absolute;inset:0;display:flex;align-items:flex-end;padding:20px;z-index:1}
+    .wj-p:not(.on) .wj-body{display:none}
+    .wj-p:has(button:focus-visible){outline:3px solid var(--blue);outline-offset:3px}
+    .wj-p:not(.on)>img{object-position:var(--c)!important}
+    .wj-p:not(.on) .wj-tx::after{content:"+";position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--purple);font-size:18px;font-weight:500}
+    .wj-p.on>img{width:38%}
+    .wj-p.on::after{opacity:0}
+    .wj-p.on .wj-tx{height:100%;margin-left:38%;padding:24px 32px;display:flex;flex-direction:column;justify-content:center;animation:wjin .4s .18s both}
+    .wj-p.on button{font-size:34px;cursor:default}
+    .wj-body p{margin-top:12px;font-size:15.5px;line-height:1.55;text-wrap:pretty}
+    .wj-links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}
+    .wj-links a{padding:6px 0;font-size:14.5px;font-weight:600;color:#fff;text-decoration:none;border-radius:4px}
+    .wj-links a span{display:inline-block;transition:transform .2s}
+    .wj-links a:hover span{transform:translateX(5px)}
+    .wj-links a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+    @keyframes wjin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media(max-width:1100px){
+      .wj{grid-template-columns:minmax(0,1fr);height:auto;gap:10px;transition:none}
+      .wj-p:not(.on){height:84px}
+      .wj-p:not(.on){background:var(--purple-100);color:var(--purple)}
+      .wj-p:not(.on)>img,.wj-p:not(.on)::after{display:none}
+      .wj-p:not(.on) .wj-tx{align-items:center}
+      .wj-p:not(.on) .wj-tx::after{top:26px;right:20px}
+      .wj-p button,.wj-p.on button{font-size:28px}
+      .wj-p.on{display:grid;grid-template-columns:2fr 3fr}
+      .wj-p.on>img{position:static;width:100%;height:100%;min-height:0;contain:size}
+      .wj-p.on .wj-tx{margin:0;padding:24px}
+    }
+    @media(max-width:640px){.wj-p.on{grid-template-columns:1fr}.wj-p.on>img{height:190px;contain:none}.wj-p.on .wj-tx{padding:20px 20px 22px}.wj-links{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){.wj,.wj-p::after,.wj-links a span{transition:none}.wj-p.on .wj-tx{animation:none}}
+  </style>
+  <div class="k-wrap">
+    <div class="k-head wj-head" data-reveal>
+      <span class="k-eyebrow">From first idea to graduation</span>
+      <h2 class="k-h2">WHAT A WORKING<br>STUDENT JOB LOOKS LIKE.</h2>
+      <p class="k-lead">Working alongside your studies is only enjoyable when you know what you're getting into. Here's what to expect at each step.</p>
+    </div>
+    <ol class="wj" data-reveal>
+      <li class="wj-p on">
+        <img src="/photography/hg-18.jpg" alt="Student in a red beanbag holding a puzzle cube" style="object-position:44% 50%;--c:42% 35%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="true" aria-controls="wj1">Get acquainted</button></h3>
+          <div class="wj-body" id="wj1">
+            <p>You don't need to know anything yet. Read what a working student does, what you can expect and whether it suits you and your studies.</p>
+            <div class="wj-links"><a href="/en/blog/wat-is-een-werkstudent">What is a working student? <span aria-hidden="true">&rarr;</span></a><a href="/en/blog/hoe-kies-je-een-sector-als-student">How to choose a sector <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+      <li class="wj-p">
+        <img src="/photography/hg-02.jpg" alt="Two students reading something together on the sofa" style="object-position:42% 40%;--c:42% 22%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="false" aria-controls="wj2">Choose</button></h3>
+          <div class="wj-body" id="wj2">
+            <p>As a working student you usually work 4 to 24 hours a week. If you temporarily have more time, it can sometimes be more. If a role consistently takes more than 24 hours, it is in practice an internship. Also compare the hourly wage, the flexibility around exams, what you'll learn and who will guide you.</p>
+            <div class="wj-links"><a href="/en/blog/wat-verdient-een-werkstudent-gemiddeld">What will you earn? <span aria-hidden="true">&rarr;</span></a><a href="/en/blog/hoeveel-uur-mag-een-werkstudent-maximaal-werken">How many hours can you work? <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+      <li class="wj-p">
+        <img src="/photography/hg-11.jpg" alt="Student smiling during a phone call" style="object-position:52% 40%;--c:41% 30%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="false" aria-controls="wj3">Start</button></h3>
+          <div class="wj-body" id="wj3">
+            <p>Join the talent pool or apply for a vacancy and you'll hear from us soon. Before we introduce you, we talk to you ourselves. We think along about the match, preparing for your interview and what you need from the employer, such as flexibility during exam weeks.</p>
+            <div class="wj-links"><a href="/en/blog/sollicitatiegesprek-werkstudent-voorbereiden">Prepare for your interview <span aria-hidden="true">&rarr;</span></a><a href="/en/blog/tentamenweek-vrij-van-werk-werkstudent">Time off during exam week <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+      <li class="wj-p">
+        <img src="/photography/hg-09.jpg" alt="Two colleagues laughing together behind a laptop" style="object-position:50% 60%;--c:28% 62%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="false" aria-controls="wj4">Grow</button></h3>
+          <div class="wj-body" id="wj4">
+            <p>You're not on your own. Your employer guides you at work, and we stay in touch to check the match is still a good one. That's how you build relevant experience during your studies. Sometimes it grows into a permanent job after you graduate.</p>
+            <div class="wj-links"><a href="/en/blog/van-werkstudent-naar-vaste-baan">From working student to permanent <span aria-hidden="true">&rarr;</span></a><a href="/en/blog/van-studie-naar-eerste-baan">From studies to first job <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
+  <script>
+  (function(){
+    var ps=[].slice.call(document.querySelectorAll('#werkstudentschap .wj-p'));
+    ps.forEach(function(p){p.querySelector('button').addEventListener('click',function(){
+      ps.forEach(function(q){var o=q===p;q.classList.toggle('on',o);q.querySelector('button').setAttribute('aria-expanded',o)});
+    })});
+  })();
+  </script>
+</section>
+
 <!-- FIT -->
 <section class="k-lav">
   <div class="k-wrap" style="padding-top:80px;padding-bottom:88px">

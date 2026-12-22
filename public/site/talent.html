@@ -435,6 +435,114 @@
   </div>
 </section>
 
+<!-- WERKSTUDENT-ROUTE: vier stappen, van eerste idee tot afstuderen (feiten; ervaringen staan in "Vraag het een student") -->
+<section class="k-sec tight k-beige" id="werkstudentschap">
+  <style>
+    .wj-head{margin-bottom:32px}
+    .wj{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;height:360px;transition:grid-template-columns .5s cubic-bezier(.2,.8,.2,1)}
+    @media(min-width:1101px){
+    .wj:has(.wj-p:nth-child(1).on){grid-template-columns:4.2fr 1fr 1fr 1fr}
+    .wj:has(.wj-p:nth-child(2).on){grid-template-columns:1fr 4.2fr 1fr 1fr}
+    .wj:has(.wj-p:nth-child(3).on){grid-template-columns:1fr 1fr 4.2fr 1fr}
+    .wj:has(.wj-p:nth-child(4).on){grid-template-columns:1fr 1fr 1fr 4.2fr}
+    }
+    .wj-p{position:relative;min-width:0;overflow:hidden;border-radius:18px;background:var(--purple);color:#fff}
+    .wj-p>img{position:absolute;inset:0 auto 0 0;width:100%;height:100%;object-fit:cover}
+    .wj-p::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(58,12,163,.95),rgba(58,12,163,.55) 38%,rgba(58,12,163,.12) 75%);transition:opacity .25s}
+    .wj-p:not(.on):hover::after{opacity:.8}
+    .wj-p h3{margin:0;font:inherit}
+    .wj-p button{all:unset;cursor:pointer;font-family:Anton,"Arial Narrow",sans-serif;font-size:clamp(19px,1.75vw,25px);line-height:1.1;text-transform:uppercase}
+    .wj-p:not(.on) button::after{content:"";position:absolute;inset:0;z-index:2}
+    .wj-p:not(.on) .wj-tx{position:absolute;inset:0;display:flex;align-items:flex-end;padding:20px;z-index:1}
+    .wj-p:not(.on) .wj-body{display:none}
+    .wj-p:has(button:focus-visible){outline:3px solid var(--blue);outline-offset:3px}
+    .wj-p:not(.on)>img{object-position:var(--c)!important}
+    .wj-p:not(.on) .wj-tx::after{content:"+";position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--purple);font-size:18px;font-weight:500}
+    .wj-p.on>img{width:38%}
+    .wj-p.on::after{opacity:0}
+    .wj-p.on .wj-tx{height:100%;margin-left:38%;padding:24px 32px;display:flex;flex-direction:column;justify-content:center;animation:wjin .4s .18s both}
+    .wj-p.on button{font-size:34px;cursor:default}
+    .wj-body p{margin-top:12px;font-size:15.5px;line-height:1.55;text-wrap:pretty}
+    .wj-links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}
+    .wj-links a{padding:6px 0;font-size:14.5px;font-weight:600;color:#fff;text-decoration:none;border-radius:4px}
+    .wj-links a span{display:inline-block;transition:transform .2s}
+    .wj-links a:hover span{transform:translateX(5px)}
+    .wj-links a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+    @keyframes wjin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media(max-width:1100px){
+      .wj{grid-template-columns:minmax(0,1fr);height:auto;gap:10px;transition:none}
+      .wj-p:not(.on){height:84px}
+      .wj-p:not(.on){background:var(--purple-100);color:var(--purple)}
+      .wj-p:not(.on)>img,.wj-p:not(.on)::after{display:none}
+      .wj-p:not(.on) .wj-tx{align-items:center}
+      .wj-p:not(.on) .wj-tx::after{top:26px;right:20px}
+      .wj-p button,.wj-p.on button{font-size:28px}
+      .wj-p.on{display:grid;grid-template-columns:2fr 3fr}
+      .wj-p.on>img{position:static;width:100%;height:100%;min-height:0;contain:size}
+      .wj-p.on .wj-tx{margin:0;padding:24px}
+    }
+    @media(max-width:640px){.wj-p.on{grid-template-columns:1fr}.wj-p.on>img{height:190px;contain:none}.wj-p.on .wj-tx{padding:20px 20px 22px}.wj-links{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){.wj,.wj-p::after,.wj-links a span{transition:none}.wj-p.on .wj-tx{animation:none}}
+  </style>
+  <div class="k-wrap">
+    <div class="k-head wj-head" data-reveal>
+      <span class="k-eyebrow">Van eerste idee tot afstuderen</span>
+      <h2 class="k-h2">ZO ZIET EEN<br>WERKSTUDENTSCHAP ERUIT.</h2>
+      <p class="k-lead">Werken naast je studie is pas fijn als je weet waar je aan begint. Dit kun je per stap verwachten.</p>
+    </div>
+    <ol class="wj" data-reveal>
+      <li class="wj-p on">
+        <img src="/photography/hg-18.jpg" alt="Student in een rode zitzak met een kubus in de hand" style="object-position:44% 50%;--c:42% 35%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="true" aria-controls="wj1">Kennismaken</button></h3>
+          <div class="wj-body" id="wj1">
+            <p>Je hoeft nog niets te weten. Lees wat een werkstudent doet, wat je mag verwachten en of het past bij jou en je studie.</p>
+            <div class="wj-links"><a href="/blog/wat-is-een-werkstudent">Wat is een werkstudent? <span aria-hidden="true">&rarr;</span></a><a href="/blog/hoe-kies-je-een-sector-als-student">Zo kies je een sector <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+      <li class="wj-p">
+        <img src="/photography/hg-02.jpg" alt="Twee studenten lezen samen iets door op de bank" style="object-position:42% 40%;--c:42% 22%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="false" aria-controls="wj2">Kiezen</button></h3>
+          <div class="wj-body" id="wj2">
+            <p>Als werkstudent werk je meestal 4 tot 24 uur per week. Heb je tijdelijk meer tijd, dan kan het soms ook meer zijn. Is een rol structureel meer dan 24 uur, dan is het in de praktijk een stage. Vergelijk ook het uurloon, de ruimte rond tentamens, wat je leert en wie je begeleidt.</p>
+            <div class="wj-links"><a href="/blog/wat-verdient-een-werkstudent-gemiddeld">Wat verdien je? <span aria-hidden="true">&rarr;</span></a><a href="/blog/hoeveel-uur-mag-een-werkstudent-maximaal-werken">Hoeveel uur mag je werken? <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+      <li class="wj-p">
+        <img src="/photography/hg-11.jpg" alt="Student lacht tijdens een telefoongesprek" style="object-position:52% 40%;--c:41% 30%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="false" aria-controls="wj3">Starten</button></h3>
+          <div class="wj-body" id="wj3">
+            <p>Meld je aan voor de talentpool of reageer op een vacature, dan hoor je snel van ons. Voordat we je voorstellen, spreken we je eerst zelf. We denken met je mee over de match, de voorbereiding op je gesprek en wat jij van de werkgever nodig hebt, zoals ruimte in je tentamenweken.</p>
+            <div class="wj-links"><a href="/blog/sollicitatiegesprek-werkstudent-voorbereiden">Je gesprek voorbereiden <span aria-hidden="true">&rarr;</span></a><a href="/blog/tentamenweek-vrij-van-werk-werkstudent">Vrij in je tentamenweek <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+      <li class="wj-p">
+        <img src="/photography/hg-09.jpg" alt="Twee collega's lachen samen achter een laptop" style="object-position:50% 60%;--c:28% 62%" loading="lazy">
+        <div class="wj-tx">
+          <h3><button type="button" aria-expanded="false" aria-controls="wj4">Groeien</button></h3>
+          <div class="wj-body" id="wj4">
+            <p>Je staat er niet alleen voor. Je werkgever begeleidt je op de werkvloer, en wij houden contact om te checken of de match goed blijft. Zo bouw je tijdens je studie relevante ervaring op. Soms groei je na je afstuderen door naar een vaste baan.</p>
+            <div class="wj-links"><a href="/blog/van-werkstudent-naar-vaste-baan">Van werkstudent naar vast <span aria-hidden="true">&rarr;</span></a><a href="/blog/van-studie-naar-eerste-baan">Van studie naar eerste baan <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
+  <script>
+  (function(){
+    var ps=[].slice.call(document.querySelectorAll('#werkstudentschap .wj-p'));
+    ps.forEach(function(p){p.querySelector('button').addEventListener('click',function(){
+      ps.forEach(function(q){var o=q===p;q.classList.toggle('on',o);q.querySelector('button').setAttribute('aria-expanded',o)});
+    })});
+  })();
+  </script>
+</section>
+
 <!-- FIT -->
 <section class="k-lav">
   <div class="k-wrap" style="padding-top:80px;padding-bottom:88px">
