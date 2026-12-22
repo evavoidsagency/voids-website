@@ -67,7 +67,7 @@ for i,c in enumerate(CITIES):
 data=' '.join(f'{x:.0f} {y:.0f}' for x,y in dots)
 a=CITIES[0]
 out=f'''
-    <div class="tm-stage" data-reveal>
+    <div class="tm-stage">
       <div class="tm-map" data-w="{W}" data-h="{H}" data-dots="{data}"><canvas role="img" aria-label="Kaart van Nederland: talent in de Randstad en in studentensteden door het hele land"></canvas><div class="tm-pins" aria-hidden="true">{pins}</div></div>
       <div class="tm-side">
         <div class="tm-wall anton">{names}</div>
