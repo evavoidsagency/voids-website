@@ -33,10 +33,10 @@ const COPY: Record<
 > = {
   nl: {
     eyebrow: "Vacatures adverteren",
-    title: "BRENG JE VACATURE ONDER DE AANDACHT VAN\n4.000+ STUDENTEN EN STARTERS.",
+    title: "BRENG JE VACATURE ONDER DE AANDACHT VAN\n5.000+ STUDENTEN EN STARTERS.",
     sub: "Naast onze werving & selectie-dienst kun je je vacature ook zelf onder de aandacht brengen: rechtstreeks in onze WhatsApp-community en op ons jobboard.",
     heroStats: [
-      { value: "4.000+", label: "studenten en starters bereikt" },
+      { value: "5.000+", label: "studenten en starters bereikt" },
       { value: "Wekelijks", label: "een nieuwe update naar de community" },
       { value: "2 kanalen", label: "WhatsApp-community en jobboard" },
     ],
@@ -44,7 +44,7 @@ const COPY: Record<
     how: [
       {
         title: "WhatsApp-community",
-        text: "Je vacature gaat wekelijks mee in de update naar 4.000+ studenten en starters die actief op zoek zijn, verdeeld over kanalen per vakgebied.",
+        text: "Je vacature gaat wekelijks mee in de update naar 5.000+ studenten en starters die actief op zoek zijn, verdeeld over kanalen per vakgebied.",
         accent: "purple",
       },
       {
@@ -74,10 +74,10 @@ const COPY: Record<
   },
   en: {
     eyebrow: "Advertise vacancies",
-    title: "PUT YOUR VACANCY IN FRONT OF\n4,000+ STUDENTS AND STARTERS.",
+    title: "PUT YOUR VACANCY IN FRONT OF\n5,000+ STUDENTS AND STARTERS.",
     sub: "Alongside our recruitment & selection service, you can also put your vacancy in front of candidates yourself: directly in our WhatsApp community and on our job board.",
     heroStats: [
-      { value: "4,000+", label: "students and starters reached" },
+      { value: "5,000+", label: "students and starters reached" },
       { value: "Weekly", label: "a fresh update to the community" },
       { value: "2 channels", label: "WhatsApp community and job board" },
     ],
@@ -85,7 +85,7 @@ const COPY: Record<
     how: [
       {
         title: "WhatsApp community",
-        text: "Your vacancy goes out weekly to 4,000+ students and starters who are actively looking, spread across channels by field.",
+        text: "Your vacancy goes out weekly to 5,000+ students and starters who are actively looking, spread across channels by field.",
         accent: "purple",
       },
       {

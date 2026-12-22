@@ -6,7 +6,7 @@ export const metadata: Metadata = pageMetadata({
   lang: "en",
   path: "/companies/community-jobboard",
   title: "Community & job board",
-  description: "Put your vacancy directly in front of 4,000+ students and starters in our WhatsApp community and on our job board.",
+  description: "Put your vacancy directly in front of 5,000+ students and starters in our WhatsApp community and on our job board.",
 });
 
 export default function Page() {

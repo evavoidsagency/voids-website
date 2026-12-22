@@ -17,7 +17,7 @@ def relink(s):
     s=s.replace('<span class="lang"><b>NL</b><a href="/en" hreflang="en" aria-label="English version">EN</a></span>','<span class="lang"><a href="/" hreflang="nl" aria-label="Nederlandse versie">NL</a><b>EN</b></span>')
     s=re.sub(r'(href|action)="(/[^"]*)"',_enlink,s)
     s=s.replace('<html lang="nl">','<html lang="en">')
-    for a,b in (('Stap 1 van 2','Step 1 of 2'),('Stap 2 van 2','Step 2 of 2'),('Versturen…','Sending…'),('4.000+','4,000+'),('data-suffix="+">4.000','data-suffix="+">4,000')):
+    for a,b in (('Stap 1 van 2','Step 1 of 2'),('Stap 2 van 2','Step 2 of 2'),('Versturen…','Sending…'),('5.000+','5,000+'),('data-suffix="+">5.000','data-suffix="+">5,000')):
         s=s.replace(a,b)
     s=s.replace('Bedrijven &#9662;','Companies &#9662;').replace('Word lid van de pool','Join the talent pool').replace('Word lid van de talentpool','Join the talent pool').replace('Over ons','About')
     for a,b in (('Veelgestelde vragen | VOIDS','FAQ | VOIDS'),('Algemene voorwaarden | VOIDS','Terms and conditions | VOIDS'),('Privacybeleid | VOIDS','Privacy policy | VOIDS'),
@@ -25,8 +25,8 @@ def relink(s):
         ('Partnerships | VOIDS concept','Partnerships | VOIDS concept'),
         ('<h3 class="anton">Vacatures adverteren.</h3>','<h3 class="anton">Advertise vacancies.</h3>'),
         ('AMBITIEUS TALENT.','AMBITIOUS TALENT.'),("'\\u00c9\\u00c9N MATCH.'","'ONE MATCH.'"),('<em>ÉÉN MATCH.</em>','<em>ONE MATCH.</em>'),('AMBITIEUZE BEDRIJVEN.','AMBITIOUS COMPANIES.'),
-        ('4,000+ studenten krijgen nieuwe vacatures direct in WhatsApp.','4,000+ students get new vacancies straight in WhatsApp.'),
-        ('4.000+ studenten krijgen nieuwe vacatures direct in WhatsApp.','4,000+ students get new vacancies straight in WhatsApp.')):
+        ('5,000+ studenten krijgen nieuwe vacatures direct in WhatsApp.','5,000+ students get new vacancies straight in WhatsApp.'),
+        ('5.000+ studenten krijgen nieuwe vacatures direct in WhatsApp.','5,000+ students get new vacancies straight in WhatsApp.')):
         s=s.replace(a,b)
     for a,b in (("toLocaleString('nl-NL')","toLocaleString('en-US')"),('€ 1.732','€ 1,732'),('€ 2.078','€ 2,078'),('€ 14,99','€ 14.99'),("o.textContent=h+'u'","o.textContent=h+'h'"),(">20u<",">20h<")):
         s=s.replace(a,b)

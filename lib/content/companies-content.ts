@@ -6,7 +6,7 @@ export const PROCESS: Record<Lang, { num: string; title: string; text: string; w
     {
       num: "02",
       title: "Sourcing, binnen en buiten de community",
-      text: "We zoeken actief binnen onze community van 4.000+ studenten, via ons bredere netwerk van samenwerkingspartners, en daarbuiten via studieverenigingen, om zoveel mogelijk geschikte kandidaten te bereiken.",
+      text: "We zoeken actief binnen onze community van 5.000+ studenten, via ons bredere netwerk van samenwerkingspartners, en daarbuiten via studieverenigingen, om zoveel mogelijk geschikte kandidaten te bereiken.",
       when: "Dag 1-7",
     },
     { num: "03", title: "Voorselectie & check", text: "Een recruiter beoordeelt elke match handmatig. Alleen de sterkste gaan door.", when: "Dag 8-14" },
@@ -24,7 +24,7 @@ export const PROCESS: Record<Lang, { num: string; title: string; text: string; w
     {
       num: "02",
       title: "Sourcing, inside and outside our community",
-      text: "We search actively across our 4,000+ student community, our wider network of partner organisations, and beyond through partnerships with study associations, to reach as many suitable candidates as possible.",
+      text: "We search actively across our 5,000+ student community, our wider network of partner organisations, and beyond through partnerships with study associations, to reach as many suitable candidates as possible.",
       when: "Day 1-7",
     },
     { num: "03", title: "Pre-selection & review", text: "A recruiter reviews every match personally. Only the strongest make the cut.", when: "Day 8-14" },

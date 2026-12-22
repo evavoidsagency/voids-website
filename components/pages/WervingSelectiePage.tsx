@@ -55,7 +55,7 @@ const COPY: Record<
     heroStats: [
       { value: "2-4", label: "voorgeselecteerde kandidaten per shortlist" },
       { value: "~3 weken", label: "gemiddelde tijd tot shortlist" },
-      { value: "4.000+", label: "studenten en starters in onze community" },
+      { value: "5.000+", label: "studenten en starters in onze community" },
     ],
     processTitle: "HOE HET WERKT",
     processSub: "Zes stappen, wij doen het werk, jullie beslissen.",
@@ -79,7 +79,7 @@ const COPY: Record<
     taasSubBullets: [
       "Vast, voordeliger tarief per maand, ongeacht het aantal plaatsingen",
       "Naadloze vervanging inbegrepen zodra een werkstudent stopt",
-      "Binnen 30 dagen versterking uit onze community van 4.000+ studenten",
+      "Binnen 30 dagen versterking uit onze community van 5.000+ studenten",
     ],
     taasCta: "Vraag naar de abonnementsvorm",
     testimonialP1:
@@ -103,7 +103,7 @@ const COPY: Record<
     heroStats: [
       { value: "2-4", label: "pre-selected candidates per shortlist" },
       { value: "~3 weeks", label: "average time to shortlist" },
-      { value: "4,000+", label: "students and starters in our community" },
+      { value: "5,000+", label: "students and starters in our community" },
     ],
     processTitle: "HOW IT WORKS",
     processSub: "Six steps, we do the work, you decide.",
@@ -127,7 +127,7 @@ const COPY: Record<
     taasSubBullets: [
       "Fixed, better-value monthly fee, regardless of how many placements",
       "Seamless replacement included the moment a working student stops",
-      "Reinforcements within 30 days from our community of 4,000+ students",
+      "Reinforcements within 30 days from our community of 5,000+ students",
     ],
     taasCta: "Ask about the subscription",
     testimonialP1:

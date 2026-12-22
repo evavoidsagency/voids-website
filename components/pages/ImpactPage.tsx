@@ -85,7 +85,7 @@ const COPY: Record<
       "Wij helpen organisaties betaalde werkstudentfuncties te creëren waarin studenten al tijdens hun studie aan echte vraagstukken werken, verantwoordelijkheid dragen en zich ontwikkelen. Inkomen én relevante ervaring, tegelijk. Kiezen hoeft niet meer.",
     stats: [
       { value: "100%", text: "transparante voorwaarden & eerlijke beloning voor elk talent", color: "blue" },
-      { value: "4.000+", text: "studenten met gelijke toegang tot kansen", color: "purple" },
+      { value: "5.000+", text: "studenten met gelijke toegang tot kansen", color: "purple" },
     ],
     ambitionEyebrow: "Onze ambitie",
     ambitionText:
@@ -148,7 +148,7 @@ const COPY: Record<
       "We help organisations create paid working-student roles where students work on real challenges during their studies, take responsibility and develop. Income and relevant experience at the same time. No more trade-off.",
     stats: [
       { value: "100%", text: "transparent terms & fair wages for every talent", color: "blue" },
-      { value: "4,000+", text: "students with equal access to opportunity", color: "purple" },
+      { value: "5,000+", text: "students with equal access to opportunity", color: "purple" },
     ],
     ambitionEyebrow: "Our ambition",
     ambitionText:

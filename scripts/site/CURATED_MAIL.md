@@ -16,7 +16,7 @@ Hi [voornaam],
 
 Hoop alles goed! Ik ben Eva, founder van VOIDS. Wij helpen studenten en starters aan betaalde, relevante werkervaring bij ambitieuze organisaties, van werkstudentposities en stages tot eerste banen. Dat doen we omdat zulke ervaring lastiger te vinden is dan het zou moeten, zeker als je het niet kunt maken om onbetaald stage te lopen.
 
-Op jullie website kwamen we [functietitel] tegen: [link naar de vacature]. Die past echt goed bij onze doelgroep, dus we hebben hem op ons jobboard gezet en delen hem met onze community van 4.000+ studenten. Hetzelfde doen we in de toekomst met andere vacatures van jullie die bij ons passen.
+Op jullie website kwamen we [functietitel] tegen: [link naar de vacature]. Die past echt goed bij onze doelgroep, dus we hebben hem op ons jobboard gezet en delen hem met onze community van 5.000+ studenten. Hetzelfde doen we in de toekomst met andere vacatures van jullie die bij ons passen.
 
 Zo gaan we daarmee om:
 - We zetten de basis neer (functie, plek, uren) plus een korte tekst van onszelf over waarom de rol past bij studenten.
@@ -46,7 +46,7 @@ Hi [first name],
 
 Hope you're well! I'm Eva, founder of VOIDS. We help students and starters get paid, relevant work experience at ambitious organisations, from working student roles and internships to first jobs. We do that because that kind of experience is harder to find than it should be, especially if you can't afford an unpaid internship.
 
-On your website we came across [job title]: [link to the vacancy]. It fits our audience really well, so we put it on our job board and share it with our community of 4,000+ students. We'll do the same with other vacancies of yours that fit us in the future.
+On your website we came across [job title]: [link to the vacancy]. It fits our audience really well, so we put it on our job board and share it with our community of 5,000+ students. We'll do the same with other vacancies of yours that fit us in the future.
 
 This is how we handle it:
 - We list the basics (role, location, hours) plus a short text of our own about why the role suits students.

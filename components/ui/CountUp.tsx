@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-/** Animates a stat's numeric portion up from 0 when it scrolls into view (e.g. "4.000+", "100%", "±30 dagen"). Non-numeric strings render as-is. */
+/** Animates a stat's numeric portion up from 0 when it scrolls into view (e.g. "5.000+", "100%", "±30 dagen"). Non-numeric strings render as-is. */
 export function CountUp({ value, duration = 1200 }: { value: string; duration?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
   const [display, setDisplay] = useState(value);

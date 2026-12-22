@@ -553,7 +553,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Zoek breder dan je eigen netwerk",
-          p: "Onderzoek laat zien dat persoonlijke netwerken homogeen zijn: mensen hebben vaker contact met mensen die op hen lijken, ook qua leeftijd, opleiding en achtergrond [4]. Wie alleen via via werft, spreekt dus vooral mensen die lijken op wie er al werkt. VOIDS heeft een eigen WhatsApp-community van 4.000+ studenten en starters [5]: zoveel mensen zitten er in de community, niet in de talentpool.",
+          p: "Onderzoek laat zien dat persoonlijke netwerken homogeen zijn: mensen hebben vaker contact met mensen die op hen lijken, ook qua leeftijd, opleiding en achtergrond [4]. Wie alleen via via werft, spreekt dus vooral mensen die lijken op wie er al werkt. VOIDS heeft een eigen WhatsApp-community van 5.000+ studenten en starters [5]: zoveel mensen zitten er in de community, niet in de talentpool.",
         },
         {
           h2: "Hoe lang blijft een werkstudent, en hoe plan je dat?",
@@ -592,7 +592,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Look beyond your own network",
-          p: "Research shows personal networks are homogeneous: people have more contact with people who resemble them, including in age, education and background [4]. If you hire only through connections, you mostly meet people who look like those already on the team. VOIDS has its own WhatsApp community of 4,000+ students and starters [5]: that's the size of the community, not of the talent pool.",
+          p: "Research shows personal networks are homogeneous: people have more contact with people who resemble them, including in age, education and background [4]. If you hire only through connections, you mostly meet people who look like those already on the team. VOIDS has its own WhatsApp community of 5,000+ students and starters [5]: that's the size of the community, not of the talent pool.",
         },
         {
           h2: "How long does a working student stay, and how do you plan for it?",
@@ -1129,7 +1129,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "3. Bouw een netwerk voordat je het nodig hebt",
-          p: "Een netwerk opbouwen op het moment dat je een baan nodig hebt, is laat. Praat tijdens je studie al met mensen die het werk doen waar jij nieuwsgierig naar bent, sluit je aan bij een community van andere studenten en starters, en vraag hoe hun werk er in de praktijk uitziet. Het hoeft geen formeel netwerkevent te zijn. VOIDS heeft een WhatsApp-community van 4.000+ studenten en starters waarin wekelijks vacatures worden gedeeld [3].",
+          p: "Een netwerk opbouwen op het moment dat je een baan nodig hebt, is laat. Praat tijdens je studie al met mensen die het werk doen waar jij nieuwsgierig naar bent, sluit je aan bij een community van andere studenten en starters, en vraag hoe hun werk er in de praktijk uitziet. Het hoeft geen formeel netwerkevent te zijn. VOIDS heeft een WhatsApp-community van 5.000+ studenten en starters waarin wekelijks vacatures worden gedeeld [3].",
         },
         {
           h2: "4. Schrijf sollicitaties die specifiek zijn, niet compleet",
@@ -1158,7 +1158,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "3. Build a network before you need one",
-          p: "Building a network the moment you need a job is late. While you're still studying, talk to people who do the work you're curious about, join a community of other students and starters, and ask what their work actually looks like. It doesn't have to be a formal networking event. VOIDS has a WhatsApp community of 4,000+ students and starters in which vacancies are shared weekly [3].",
+          p: "Building a network the moment you need a job is late. While you're still studying, talk to people who do the work you're curious about, join a community of other students and starters, and ask what their work actually looks like. It doesn't have to be a formal networking event. VOIDS has a WhatsApp community of 5,000+ students and starters in which vacancies are shared weekly [3].",
         },
         {
           h2: "4. Write applications that are specific, not complete",
@@ -4459,7 +4459,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Waarom dit is waar VOIDS voor bestaat",
-          p: "VOIDS werkt met een community van 4.000+ studenten en starters [4], bedoeld om bedrijven toegang te geven tot talent dat ze via hun eigen netwerk mogelijk niet bereiken. Kijken naar drijfveren en werkstijl naast cv-signalen is ons uitgangspunt. De omvang is die van de community, niet van een talentpool.",
+          p: "VOIDS werkt met een community van 5.000+ studenten en starters [4], bedoeld om bedrijven toegang te geven tot talent dat ze via hun eigen netwerk mogelijk niet bereiken. Kijken naar drijfveren en werkstijl naast cv-signalen is ons uitgangspunt. De omvang is die van de community, niet van een talentpool.",
         },
       ],
       en: [
@@ -4485,7 +4485,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Why this is what VOIDS exists for",
-          p: "VOIDS works with a community of 4,000+ students and starters [4], meant to give companies access to talent they may not reach through their own network. Looking at motivation and working style alongside CV signals is our starting point. The size is that of the community, not of a talent pool.",
+          p: "VOIDS works with a community of 5,000+ students and starters [4], meant to give companies access to talent they may not reach through their own network. Looking at motivation and working style alongside CV signals is our starting point. The size is that of the community, not of a talent pool.",
         },
       ],
     },
@@ -6240,7 +6240,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Opleidingen. Ondernemersplein noemt voor stages op hbo- en wo-niveau vacatureplatforms, het eigen stagebureau van opleidingen en het delen van de vacature op social media [2]. Voor werkstudentvacatures zijn dezelfde kanalen een logisch startpunt.",
             "Vacatureplatforms en social media. Je bereikt veel mensen, maar je moet zelf reacties beoordelen en gesprekken plannen.",
-            "Communities en studieverenigingen. Een directe route naar studenten die actief zoeken. VOIDS bereikt ruim 4.000 studenten en starters via een WhatsApp-community en een jobboard; dat is de omvang van de community, niet van een talentpool [3].",
+            "Communities en studieverenigingen. Een directe route naar studenten die actief zoeken. VOIDS bereikt ruim 5.000 studenten en starters via een WhatsApp-community en een jobboard; dat is de omvang van de community, niet van een talentpool [3].",
             "Je eigen netwerk. Snel en vertrouwd, maar het bereik beperkt zich tot mensen die je netwerk al kent.",
             "Werving en selectie door een bureau. Het bureau zoekt, selecteert en draagt voor; jij kiest en sluit het contract. Bij VOIDS ontvang je na de intake een voorgeselecteerde shortlist [4]. Zie ons artikel over werving en selectie, uitzenden of zelf werven voor de verschillen.",
           ],
@@ -6271,7 +6271,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Study programmes. For internships at university and applied-sciences level, the government's business portal mentions job platforms, the programme's own internship office and sharing the vacancy on social media [2]. For working-student vacancies the same channels are a logical starting point.",
             "Job platforms and social media. You reach many people, but you have to assess responses and schedule interviews yourself.",
-            "Communities and study associations. A direct route to students who are actively looking. VOIDS reaches more than 4,000 students and starters through a WhatsApp community and a job board; that's the size of the community, not of a talent pool [3].",
+            "Communities and study associations. A direct route to students who are actively looking. VOIDS reaches more than 5,000 students and starters through a WhatsApp community and a job board; that's the size of the community, not of a talent pool [3].",
             "Your own network. Fast and familiar, but the reach is limited to people your network already knows.",
             "Recruitment and selection by an agency. The agency searches, selects and presents; you choose and sign the contract. At VOIDS you receive a pre-selected shortlist after the intake [4]. See our article on recruitment and selection, temp agencies or hiring yourself for the differences.",
           ],
@@ -7735,7 +7735,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat is een talentpool?",
-          p: "Een talentpool is een verzameling kandidaten die een bureau proactief aan werkgevers voorstelt, ook voor rollen die nog niet openbaar zijn. Volgens de VOIDS-website krijg je als lid persoonlijke matches, offmarket-kansen en uitnodigingen voor events; we stellen je voor aan een werkgever als er een concrete match is, niet breed [2]. Let op het verschil met de community: 4.000+ is het aantal studenten en starters in onze community, niet het aantal mensen in de talentpool.",
+          p: "Een talentpool is een verzameling kandidaten die een bureau proactief aan werkgevers voorstelt, ook voor rollen die nog niet openbaar zijn. Volgens de VOIDS-website krijg je als lid persoonlijke matches, offmarket-kansen en uitnodigingen voor events; we stellen je voor aan een werkgever als er een concrete match is, niet breed [2]. Let op het verschil met de community: 5.000+ is het aantal studenten en starters in onze community, niet het aantal mensen in de talentpool.",
         },
         {
           h2: "Wat kost het jou?",
@@ -7774,7 +7774,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What is a talent pool?",
-          p: "A talent pool is a collection of candidates that an agency proactively proposes to employers, including for roles that aren't yet public. According to the VOIDS website, as a member you get personal matches, off-market opportunities and invitations to events; we put you forward to an employer if there's a concrete match, not broadly [2]. Note the difference with the community: 4,000+ is the number of students and starters in our community, not the number of people in the talent pool.",
+          p: "A talent pool is a collection of candidates that an agency proactively proposes to employers, including for roles that aren't yet public. According to the VOIDS website, as a member you get personal matches, off-market opportunities and invitations to events; we put you forward to an employer if there's a concrete match, not broadly [2]. Note the difference with the community: 5,000+ is the number of students and starters in our community, not the number of people in the talent pool.",
         },
         {
           h2: "What does it cost you?",
@@ -8948,7 +8948,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Hoe VOIDS je helpt",
-          p: "VOIDS zit in Amsterdam en werkt met studenten, starters en bedrijven in heel Nederland, ook voor hybride rollen en werk op afstand. Je kunt je aansluiten bij onze WhatsApp-community met meer dan 4.000 studenten en starters, vacatures bekijken op het jobboard of je aanmelden voor de talentpool. Meedoen is voor studenten altijd gratis: bedrijven betalen voor plaatsingen, en we delen je profiel alleen met een werkgever als er een concrete match is [6]. We kijken daarbij naar je drijfveren, je werkstijl en de cultuur die bij je past, niet alleen naar je ervaring.",
+          p: "VOIDS zit in Amsterdam en werkt met studenten, starters en bedrijven in heel Nederland, ook voor hybride rollen en werk op afstand. Je kunt je aansluiten bij onze WhatsApp-community met meer dan 5.000 studenten en starters, vacatures bekijken op het jobboard of je aanmelden voor de talentpool. Meedoen is voor studenten altijd gratis: bedrijven betalen voor plaatsingen, en we delen je profiel alleen met een werkgever als er een concrete match is [6]. We kijken daarbij naar je drijfveren, je werkstijl en de cultuur die bij je past, niet alleen naar je ervaring.",
         },
         {
           h2: "Studeer je in een andere stad?",
@@ -9037,7 +9037,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "How VOIDS helps",
-          p: "VOIDS is based in Amsterdam and works with students, starters and companies throughout the Netherlands, including hybrid and remote roles. You can join our WhatsApp community of more than 4,000 students and starters, browse vacancies on the job board or sign up for the talent pool. Taking part is always free for students: companies pay for placements, and we only share your profile with an employer when there's a concrete match [6]. We look at your drives, your working style and the culture that suits you, not just your experience.",
+          p: "VOIDS is based in Amsterdam and works with students, starters and companies throughout the Netherlands, including hybrid and remote roles. You can join our WhatsApp community of more than 5,000 students and starters, browse vacancies on the job board or sign up for the talent pool. Taking part is always free for students: companies pay for placements, and we only share your profile with an employer when there's a concrete match [6]. We look at your drives, your working style and the culture that suits you, not just your experience.",
         },
         {
           h2: "Studying in another city?",
@@ -9529,7 +9529,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Hoe VOIDS deze vragen beantwoordt",
-          p: "Na een intake nemen we het wervingsproces uit handen en kies jij uit een shortlist van voorgeselecteerde kandidaten. Er zijn twee tariefvormen: één tarief alleen bij een geslaagde plaatsing, of een vast bedrag per maand met vervanging inbegrepen zodra een werkstudent stopt [4]. Jij sluit het contract met de werkstudent en neemt de aannamebeslissing; VOIDS werkt op basis van een inspanningsverplichting [5]. Wil je liever zelf werven, dan kun je een vacature plaatsen in onze WhatsApp-community en op ons jobboard [6]. Die community telt ruim 4.000 studenten en starters. We matchen op drijfveren, werkstijl en cultuur, niet alleen op vaardigheden.",
+          p: "Na een intake nemen we het wervingsproces uit handen en kies jij uit een shortlist van voorgeselecteerde kandidaten. Er zijn twee tariefvormen: één tarief alleen bij een geslaagde plaatsing, of een vast bedrag per maand met vervanging inbegrepen zodra een werkstudent stopt [4]. Jij sluit het contract met de werkstudent en neemt de aannamebeslissing; VOIDS werkt op basis van een inspanningsverplichting [5]. Wil je liever zelf werven, dan kun je een vacature plaatsen in onze WhatsApp-community en op ons jobboard [6]. Die community telt ruim 5.000 studenten en starters. We matchen op drijfveren, werkstijl en cultuur, niet alleen op vaardigheden.",
         },
         {
           h2: "Veelgestelde vragen",
@@ -9672,7 +9672,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "How VOIDS answers these questions",
-          p: "After an intake we take the recruitment process off your hands and you choose from a shortlist of pre-selected candidates. There are two pricing forms: one fee only on a successful placement, or a fixed monthly amount with replacement included as soon as a working student stops [4]. You sign the contract with the working student and make the hiring decision; VOIDS works on a best-efforts basis [5]. If you'd rather recruit yourself, you can post a vacancy in our WhatsApp community and on our job board [6]. That community has over 4,000 students and starters. We match on drives, working style and culture, not only on skills.",
+          p: "After an intake we take the recruitment process off your hands and you choose from a shortlist of pre-selected candidates. There are two pricing forms: one fee only on a successful placement, or a fixed monthly amount with replacement included as soon as a working student stops [4]. You sign the contract with the working student and make the hiring decision; VOIDS works on a best-efforts basis [5]. If you'd rather recruit yourself, you can post a vacancy in our WhatsApp community and on our job board [6]. That community has over 5,000 students and starters. We match on drives, working style and culture, not only on skills.",
         },
         {
           h2: "Frequently asked questions",
@@ -10144,7 +10144,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Zelf werven of met VOIDS",
-          p: "VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, van startups en scale-ups tot impactorganisaties, mkb en corporates, ook voor hybride rollen en werk op afstand. Bij werving en selectie nemen we na een intake het werven uit handen en kies je uit een korte lijst voorgeselecteerde kandidaten. Je kiest uit twee prijsvormen: een vergoeding alleen bij een geslaagde plaatsing, of een vast bedrag per maand met vervanging inbegrepen als een werkstudent stopt [6]. Wil je zelf selecteren, dan kun je je vacature plaatsen in onze community van meer dan 4.000 studenten en starters en op het jobboard [7]. We werken op basis van een inspanningsverplichting en jij neemt de aannamebeslissing [8]. Een vergelijking van de opties staat in ons artikel over werving en selectie, uitzenden of zelf werven.",
+          p: "VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, van startups en scale-ups tot impactorganisaties, mkb en corporates, ook voor hybride rollen en werk op afstand. Bij werving en selectie nemen we na een intake het werven uit handen en kies je uit een korte lijst voorgeselecteerde kandidaten. Je kiest uit twee prijsvormen: een vergoeding alleen bij een geslaagde plaatsing, of een vast bedrag per maand met vervanging inbegrepen als een werkstudent stopt [6]. Wil je zelf selecteren, dan kun je je vacature plaatsen in onze community van meer dan 5.000 studenten en starters en op het jobboard [7]. We werken op basis van een inspanningsverplichting en jij neemt de aannamebeslissing [8]. Een vergelijking van de opties staat in ons artikel over werving en selectie, uitzenden of zelf werven.",
         },
         {
           h2: "Ook in andere steden",
@@ -10222,7 +10222,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Recruit yourself or with VOIDS",
-          p: "VOIDS is based in Amsterdam and works with companies and students throughout the Netherlands, from startups and scale-ups to impact organisations, SMEs and corporates, including hybrid and remote roles. With recruitment and selection, we take recruiting off your hands after an intake and you choose from a pre-selected shortlist. You pick one of two pricing forms: a fee only on a successful placement, or a fixed monthly amount with replacement included if a working student stops [6]. Prefer to select yourself? You can post your vacancy in our community of more than 4,000 students and starters and on the job board [7]. We work on a best-efforts basis and you make the hiring decision [8]. A comparison of the options is in our article on recruitment, temporary agency work or hiring yourself.",
+          p: "VOIDS is based in Amsterdam and works with companies and students throughout the Netherlands, from startups and scale-ups to impact organisations, SMEs and corporates, including hybrid and remote roles. With recruitment and selection, we take recruiting off your hands after an intake and you choose from a pre-selected shortlist. You pick one of two pricing forms: a fee only on a successful placement, or a fixed monthly amount with replacement included if a working student stops [6]. Prefer to select yourself? You can post your vacancy in our community of more than 5,000 students and starters and on the job board [7]. We work on a best-efforts basis and you make the hiring decision [8]. A comparison of the options is in our article on recruitment, temporary agency work or hiring yourself.",
         },
         {
           h2: "Other cities too",
@@ -10952,7 +10952,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Hoe VOIDS je helpt",
-          p: "VOIDS zit in Amsterdam, maar we werken met studenten en bedrijven in heel Nederland, dus ook in Rotterdam en de regio, op locatie, hybride of op afstand. Via onze WhatsApp-community met meer dan 4.000 studenten en starters, het jobboard en de talentpool kom je in beeld voor rollen die passen bij je drijfveren en werkstijl. Meedoen kost je als student niets: bedrijven betalen voor plaatsingen, en je profiel gaat alleen naar een werkgever als er een concrete match is [7].",
+          p: "VOIDS zit in Amsterdam, maar we werken met studenten en bedrijven in heel Nederland, dus ook in Rotterdam en de regio, op locatie, hybride of op afstand. Via onze WhatsApp-community met meer dan 5.000 studenten en starters, het jobboard en de talentpool kom je in beeld voor rollen die passen bij je drijfveren en werkstijl. Meedoen kost je als student niets: bedrijven betalen voor plaatsingen, en je profiel gaat alleen naar een werkgever als er een concrete match is [7].",
         },
         {
           h2: "Andere steden en werkgevers",
@@ -11027,7 +11027,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "How VOIDS helps",
-          p: "VOIDS is based in Amsterdam, but we work with students and companies throughout the Netherlands, so also in Rotterdam and the region, on site, hybrid or remote. Through our WhatsApp community of more than 4,000 students and starters, the job board and the talent pool, you come into view for roles that suit your drives and working style. Taking part costs you nothing as a student: companies pay for placements, and your profile only goes to an employer when there's a concrete match [7].",
+          p: "VOIDS is based in Amsterdam, but we work with students and companies throughout the Netherlands, so also in Rotterdam and the region, on site, hybrid or remote. Through our WhatsApp community of more than 5,000 students and starters, the job board and the talent pool, you come into view for roles that suit your drives and working style. Taking part costs you nothing as a student: companies pay for placements, and your profile only goes to an employer when there's a concrete match [7].",
         },
         {
           h2: "Other cities and employers",
@@ -11195,7 +11195,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Hoe VOIDS je helpt",
-          p: "VOIDS is gevestigd in Amsterdam en werkt met studenten en bedrijven in heel Nederland, dus ook in Utrecht, op locatie, hybride of op afstand. Sluit je aan bij onze WhatsApp-community met meer dan 4.000 studenten en starters, kijk op het jobboard of meld je aan voor de talentpool. Voor studenten is meedoen altijd gratis, bedrijven betalen voor plaatsingen, en we delen je profiel pas met een werkgever als er een concrete match is [7]. We matchen op drijfveren, werkstijl en cultuur, niet alleen op wat er op je cv staat.",
+          p: "VOIDS is gevestigd in Amsterdam en werkt met studenten en bedrijven in heel Nederland, dus ook in Utrecht, op locatie, hybride of op afstand. Sluit je aan bij onze WhatsApp-community met meer dan 5.000 studenten en starters, kijk op het jobboard of meld je aan voor de talentpool. Voor studenten is meedoen altijd gratis, bedrijven betalen voor plaatsingen, en we delen je profiel pas met een werkgever als er een concrete match is [7]. We matchen op drijfveren, werkstijl en cultuur, niet alleen op wat er op je cv staat.",
         },
         {
           h2: "Lees ook",
@@ -11271,7 +11271,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "How VOIDS helps",
-          p: "VOIDS is based in Amsterdam and works with students and companies throughout the Netherlands, so also in Utrecht, on site, hybrid or remote. Join our WhatsApp community of more than 4,000 students and starters, check the job board or sign up for the talent pool. Taking part is always free for students, companies pay for placements, and we only share your profile with an employer when there's a concrete match [7]. We match on drives, working style and culture, not just on what's on your CV.",
+          p: "VOIDS is based in Amsterdam and works with students and companies throughout the Netherlands, so also in Utrecht, on site, hybrid or remote. Join our WhatsApp community of more than 5,000 students and starters, check the job board or sign up for the talent pool. Taking part is always free for students, companies pay for placements, and we only share your profile with an employer when there's a concrete match [7]. We match on drives, working style and culture, not just on what's on your CV.",
         },
         {
           h2: "Read also",
@@ -11451,7 +11451,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Werven met VOIDS",
-          p: "VOIDS is gevestigd in Amsterdam, maar we werken voor bedrijven en studenten in heel Nederland, dus ook in Rotterdam en de regio, voor rollen op locatie, hybride of op afstand. We werken met startups, scale-ups, impactorganisaties, mkb en corporates. Met werving en selectie nemen we het werven na een intake van je over en kies je uit een korte lijst voorgeselecteerde kandidaten. Je betaalt een vergoeding alleen bij een geslaagde plaatsing, of een vast maandbedrag waarbij vervanging is inbegrepen als een werkstudent stopt [7]. Je kunt ook zelf een vacature plaatsen in onze community van meer dan 4.000 studenten en starters en op ons jobboard [8]. We werken op basis van een inspanningsverplichting; de beslissing om iemand aan te nemen ligt bij jou [9].",
+          p: "VOIDS is gevestigd in Amsterdam, maar we werken voor bedrijven en studenten in heel Nederland, dus ook in Rotterdam en de regio, voor rollen op locatie, hybride of op afstand. We werken met startups, scale-ups, impactorganisaties, mkb en corporates. Met werving en selectie nemen we het werven na een intake van je over en kies je uit een korte lijst voorgeselecteerde kandidaten. Je betaalt een vergoeding alleen bij een geslaagde plaatsing, of een vast maandbedrag waarbij vervanging is inbegrepen als een werkstudent stopt [7]. Je kunt ook zelf een vacature plaatsen in onze community van meer dan 5.000 studenten en starters en op ons jobboard [8]. We werken op basis van een inspanningsverplichting; de beslissing om iemand aan te nemen ligt bij jou [9].",
         },
         {
           h2: "Andere steden",
@@ -11527,7 +11527,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Recruiting with VOIDS",
-          p: "VOIDS is based in Amsterdam, but we work for companies and students throughout the Netherlands, so also in Rotterdam and the region, for on-site, hybrid or remote roles. We work with startups, scale-ups, impact organisations, SMEs and corporates. With recruitment and selection, we take recruiting off your hands after an intake and you choose from a shortlist of pre-selected candidates. You pay a fee only on a successful placement, or a fixed monthly amount with replacement included if a working student stops [7]. You can also post a vacancy yourself in our community of more than 4,000 students and starters and on our job board [8]. We work on a best-efforts basis; the decision to hire someone is yours [9].",
+          p: "VOIDS is based in Amsterdam, but we work for companies and students throughout the Netherlands, so also in Rotterdam and the region, for on-site, hybrid or remote roles. We work with startups, scale-ups, impact organisations, SMEs and corporates. With recruitment and selection, we take recruiting off your hands after an intake and you choose from a shortlist of pre-selected candidates. You pay a fee only on a successful placement, or a fixed monthly amount with replacement included if a working student stops [7]. You can also post a vacancy yourself in our community of more than 5,000 students and starters and on our job board [8]. We work on a best-efforts basis; the decision to hire someone is yours [9].",
         },
         {
           h2: "Other cities",
@@ -11703,7 +11703,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Werven met VOIDS",
-          p: "VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, dus ook in Utrecht en de regio, op locatie, hybride of op afstand. We werken voor startups, scale-ups, impactorganisaties, mkb en corporates. Kies je voor werving en selectie, dan nemen we het werven na een intake van je over en kies je uit een korte lijst voorgeselecteerde kandidaten. Er zijn twee prijsvormen: een vergoeding alleen als de plaatsing slaagt, of een vast maandbedrag met vervanging inbegrepen als een werkstudent stopt [7]. Liever zelf selecteren? Plaats je vacature in onze community van meer dan 4.000 studenten en starters en op het jobboard [8]. We werken op basis van een inspanningsverplichting en jij neemt de aannamebeslissing [9]. Twijfel je welke route past, lees dan ons artikel over een recruitmentpartner voor werkstudenten kiezen.",
+          p: "VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, dus ook in Utrecht en de regio, op locatie, hybride of op afstand. We werken voor startups, scale-ups, impactorganisaties, mkb en corporates. Kies je voor werving en selectie, dan nemen we het werven na een intake van je over en kies je uit een korte lijst voorgeselecteerde kandidaten. Er zijn twee prijsvormen: een vergoeding alleen als de plaatsing slaagt, of een vast maandbedrag met vervanging inbegrepen als een werkstudent stopt [7]. Liever zelf selecteren? Plaats je vacature in onze community van meer dan 5.000 studenten en starters en op het jobboard [8]. We werken op basis van een inspanningsverplichting en jij neemt de aannamebeslissing [9]. Twijfel je welke route past, lees dan ons artikel over een recruitmentpartner voor werkstudenten kiezen.",
         },
         {
           h2: "Andere steden",
@@ -11775,7 +11775,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Recruiting with VOIDS",
-          p: "VOIDS is based in Amsterdam and works with companies and students throughout the Netherlands, so also in Utrecht and the region, on site, hybrid or remote. We work for startups, scale-ups, impact organisations, SMEs and corporates. If you choose recruitment and selection, we take recruiting off your hands after an intake and you choose from a shortlist of pre-selected candidates. There are two pricing forms: a fee only if the placement succeeds, or a fixed monthly amount with replacement included if a working student stops [7]. Prefer to select yourself? Post your vacancy in our community of more than 4,000 students and starters and on the job board [8]. We work on a best-efforts basis and you make the hiring decision [9]. Unsure which route fits? Read our article on choosing a recruitment partner for working students.",
+          p: "VOIDS is based in Amsterdam and works with companies and students throughout the Netherlands, so also in Utrecht and the region, on site, hybrid or remote. We work for startups, scale-ups, impact organisations, SMEs and corporates. If you choose recruitment and selection, we take recruiting off your hands after an intake and you choose from a shortlist of pre-selected candidates. There are two pricing forms: a fee only if the placement succeeds, or a fixed monthly amount with replacement included if a working student stops [7]. Prefer to select yourself? Post your vacancy in our community of more than 5,000 students and starters and on the job board [8]. We work on a best-efforts basis and you make the hiring decision [9]. Unsure which route fits? Read our article on choosing a recruitment partner for working students.",
         },
         {
           h2: "Other cities",
@@ -12181,7 +12181,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Zelf werven of met een partner?",
-          p: "Zelf werven kost vooral tijd: vacature schrijven, verspreiden, reacties beoordelen en gesprekken voeren. VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, ook voor rollen die deels op afstand of hybride zijn. Je kunt je vacature plaatsen in onze WhatsApp-community van ruim 4.000 studenten en starters en op ons jobboard [6]. Of je kiest voor werving en selectie: na een intake nemen we het werven uit handen en kies je uit een voorgeselecteerde shortlist, met een vergoeding alleen bij een geslaagde plaatsing of een vast maandbedrag met vervanging als een werkstudent stopt [7]. We matchen op drijfveren, werkstijl en cultuur, niet alleen op vaardigheden. We werken op basis van een inspanningsverplichting en jij neemt de beslissing over wie je aanneemt [8]. Een vergelijking van routes staat in ons artikel over werving en selectie, uitzenden of zelf werven.",
+          p: "Zelf werven kost vooral tijd: vacature schrijven, verspreiden, reacties beoordelen en gesprekken voeren. VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, ook voor rollen die deels op afstand of hybride zijn. Je kunt je vacature plaatsen in onze WhatsApp-community van ruim 5.000 studenten en starters en op ons jobboard [6]. Of je kiest voor werving en selectie: na een intake nemen we het werven uit handen en kies je uit een voorgeselecteerde shortlist, met een vergoeding alleen bij een geslaagde plaatsing of een vast maandbedrag met vervanging als een werkstudent stopt [7]. We matchen op drijfveren, werkstijl en cultuur, niet alleen op vaardigheden. We werken op basis van een inspanningsverplichting en jij neemt de beslissing over wie je aanneemt [8]. Een vergelijking van routes staat in ons artikel over werving en selectie, uitzenden of zelf werven.",
         },
         {
           h2: "Veelgestelde vragen",
@@ -12250,7 +12250,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Recruit yourself or with a partner?",
-          p: "Recruiting yourself mainly costs time: writing the vacancy, sharing it, reviewing responses and holding interviews. VOIDS is based in Amsterdam and works with companies and students all over the Netherlands, including roles that are partly remote or hybrid. You can post your vacancy in our WhatsApp community of over 4,000 students and starters and on our job board [6]. Or you choose recruitment and selection: after an intake we take recruitment off your hands and you choose from a pre-selected shortlist, with either a fee only on a successful placement or a fixed monthly amount with replacement if a working student stops [7]. We match on drives, working style and culture, not only on skills. We work on a best-efforts basis and you make the hiring decision [8]. A comparison of routes is in our article on recruitment, temporary agency work or hiring yourself.",
+          p: "Recruiting yourself mainly costs time: writing the vacancy, sharing it, reviewing responses and holding interviews. VOIDS is based in Amsterdam and works with companies and students all over the Netherlands, including roles that are partly remote or hybrid. You can post your vacancy in our WhatsApp community of over 5,000 students and starters and on our job board [6]. Or you choose recruitment and selection: after an intake we take recruitment off your hands and you choose from a pre-selected shortlist, with either a fee only on a successful placement or a fixed monthly amount with replacement if a working student stops [7]. We match on drives, working style and culture, not only on skills. We work on a best-efforts basis and you make the hiring decision [8]. A comparison of routes is in our article on recruitment, temporary agency work or hiring yourself.",
         },
         {
           h2: "Frequently asked questions",
@@ -12629,7 +12629,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Zelf werven of met een partner?",
-          p: "VOIDS zit in Amsterdam en werkt voor bedrijven in heel Nederland, ook in Leiden en voor rollen die hybride of deels op afstand zijn. We werken met startups, scale-ups, impactorganisaties, mkb en corporates. Je kunt je vacature delen in onze WhatsApp-community van ruim 4.000 studenten en starters en op ons jobboard [6]. Of je laat het werven aan ons over: na een intake krijg je een voorgeselecteerde shortlist, en je kiest uit twee prijsvormen, een vergoeding alleen bij een geslaagde plaatsing of een vast maandbedrag met vervanging als een werkstudent stopt [7]. We kijken naar drijfveren, werkstijl en cultuur, niet alleen naar vaardigheden. We werken op basis van een inspanningsverplichting; de keuze wie je aanneemt, maak je zelf [8]. Waar je op let bij een partner, lees je in ons artikel over een recruitmentpartner voor werkstudenten kiezen.",
+          p: "VOIDS zit in Amsterdam en werkt voor bedrijven in heel Nederland, ook in Leiden en voor rollen die hybride of deels op afstand zijn. We werken met startups, scale-ups, impactorganisaties, mkb en corporates. Je kunt je vacature delen in onze WhatsApp-community van ruim 5.000 studenten en starters en op ons jobboard [6]. Of je laat het werven aan ons over: na een intake krijg je een voorgeselecteerde shortlist, en je kiest uit twee prijsvormen, een vergoeding alleen bij een geslaagde plaatsing of een vast maandbedrag met vervanging als een werkstudent stopt [7]. We kijken naar drijfveren, werkstijl en cultuur, niet alleen naar vaardigheden. We werken op basis van een inspanningsverplichting; de keuze wie je aanneemt, maak je zelf [8]. Waar je op let bij een partner, lees je in ons artikel over een recruitmentpartner voor werkstudenten kiezen.",
         },
         {
           h2: "Veelgestelde vragen",
@@ -12689,7 +12689,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Recruit yourself or with a partner?",
-          p: "VOIDS is based in Amsterdam and works for companies all over the Netherlands, including Leiden and roles that are hybrid or partly remote. We work with startups, scale-ups, impact organisations, SMEs and corporates. You can share your vacancy in our WhatsApp community of over 4,000 students and starters and on our job board [6]. Or you leave recruitment to us: after an intake you get a pre-selected shortlist, and you choose between two pricing models, a fee only on a successful placement or a fixed monthly amount with replacement if a working student stops [7]. We look at drives, working style and culture, not only at skills. We work on a best-efforts basis; you decide whom to hire [8]. What to look for in a partner is in our article on choosing a recruitment partner for working students.",
+          p: "VOIDS is based in Amsterdam and works for companies all over the Netherlands, including Leiden and roles that are hybrid or partly remote. We work with startups, scale-ups, impact organisations, SMEs and corporates. You can share your vacancy in our WhatsApp community of over 5,000 students and starters and on our job board [6]. Or you leave recruitment to us: after an intake you get a pre-selected shortlist, and you choose between two pricing models, a fee only on a successful placement or a fixed monthly amount with replacement if a working student stops [7]. We look at drives, working style and culture, not only at skills. We work on a best-efforts basis; you decide whom to hire [8]. What to look for in a partner is in our article on choosing a recruitment partner for working students.",
         },
         {
           h2: "Frequently asked questions",
@@ -13086,7 +13086,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Zelf werven of met een partner?",
-          p: "VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, ook in Delft en voor rollen die hybride of deels op afstand zijn. Een vacature kan bij ons op het jobboard en in de WhatsApp-community, waarin ruim 4.000 studenten en starters zitten [6]. Wil je het werven uit handen geven, dan doen we na een intake de werving en selectie en kies je uit een voorgeselecteerde shortlist. Je betaalt een vergoeding alleen bij een geslaagde plaatsing, of een vast maandbedrag waarbij vervanging is inbegrepen als een werkstudent stopt [7]. Naast vaardigheden matchen we op drijfveren, werkstijl en cultuur. We werken op basis van een inspanningsverplichting en de aannamebeslissing ligt bij jou [8]. Wil je eerst de opties vergelijken, lees dan ons artikel over werving en selectie, uitzenden of zelf werven.",
+          p: "VOIDS zit in Amsterdam en werkt met bedrijven en studenten in heel Nederland, ook in Delft en voor rollen die hybride of deels op afstand zijn. Een vacature kan bij ons op het jobboard en in de WhatsApp-community, waarin ruim 5.000 studenten en starters zitten [6]. Wil je het werven uit handen geven, dan doen we na een intake de werving en selectie en kies je uit een voorgeselecteerde shortlist. Je betaalt een vergoeding alleen bij een geslaagde plaatsing, of een vast maandbedrag waarbij vervanging is inbegrepen als een werkstudent stopt [7]. Naast vaardigheden matchen we op drijfveren, werkstijl en cultuur. We werken op basis van een inspanningsverplichting en de aannamebeslissing ligt bij jou [8]. Wil je eerst de opties vergelijken, lees dan ons artikel over werving en selectie, uitzenden of zelf werven.",
         },
         {
           h2: "Veelgestelde vragen",
@@ -13156,7 +13156,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Recruit yourself or with a partner?",
-          p: "VOIDS is based in Amsterdam and works with companies and students all over the Netherlands, including Delft and roles that are hybrid or partly remote. A vacancy can go on our job board and into our WhatsApp community, which has over 4,000 students and starters [6]. If you'd rather hand recruitment over, we run recruitment and selection after an intake and you choose from a pre-selected shortlist. You pay a fee only on a successful placement, or a fixed monthly amount with replacement included if a working student stops [7]. Besides skills, we match on drives, working style and culture. We work on a best-efforts basis and the hiring decision is yours [8]. Want to compare the options first? Read our article on recruitment, temporary agency work or hiring yourself.",
+          p: "VOIDS is based in Amsterdam and works with companies and students all over the Netherlands, including Delft and roles that are hybrid or partly remote. A vacancy can go on our job board and into our WhatsApp community, which has over 5,000 students and starters [6]. If you'd rather hand recruitment over, we run recruitment and selection after an intake and you choose from a pre-selected shortlist. You pay a fee only on a successful placement, or a fixed monthly amount with replacement included if a working student stops [7]. Besides skills, we match on drives, working style and culture. We work on a best-efforts basis and the hiring decision is yours [8]. Want to compare the options first? Read our article on recruitment, temporary agency work or hiring yourself.",
         },
         {
           h2: "Frequently asked questions",
@@ -13534,7 +13534,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Zelf werven of met een partner?",
-          p: "VOIDS zit in Amsterdam, op korte afstand van Haarlem, en werkt met bedrijven en studenten in heel Nederland, ook voor rollen die hybride of deels op afstand zijn. Je kunt je vacature plaatsen in onze WhatsApp-community van ruim 4.000 studenten en starters en op ons jobboard [4]. Of je kiest voor werving en selectie: na een intake nemen we het werven over en kies je uit een voorgeselecteerde shortlist, met een vergoeding alleen bij een geslaagde plaatsing of een vast maandbedrag inclusief vervanging als een werkstudent stopt [5]. Onze match draait niet alleen om vaardigheden, maar ook om drijfveren, werkstijl en de cultuur van je team. We werken op basis van een inspanningsverplichting en jij beslist wie je aanneemt [6]. Wat een werkstudent je kost vergeleken met een starter, lees je in ons artikel over de kosten van een werkstudent tegenover een starter.",
+          p: "VOIDS zit in Amsterdam, op korte afstand van Haarlem, en werkt met bedrijven en studenten in heel Nederland, ook voor rollen die hybride of deels op afstand zijn. Je kunt je vacature plaatsen in onze WhatsApp-community van ruim 5.000 studenten en starters en op ons jobboard [4]. Of je kiest voor werving en selectie: na een intake nemen we het werven over en kies je uit een voorgeselecteerde shortlist, met een vergoeding alleen bij een geslaagde plaatsing of een vast maandbedrag inclusief vervanging als een werkstudent stopt [5]. Onze match draait niet alleen om vaardigheden, maar ook om drijfveren, werkstijl en de cultuur van je team. We werken op basis van een inspanningsverplichting en jij beslist wie je aanneemt [6]. Wat een werkstudent je kost vergeleken met een starter, lees je in ons artikel over de kosten van een werkstudent tegenover een starter.",
         },
         {
           h2: "Veelgestelde vragen",
@@ -13605,7 +13605,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Recruit yourself or with a partner?",
-          p: "VOIDS is based in Amsterdam, a short distance from Haarlem, and works with companies and students all over the Netherlands, including roles that are hybrid or partly remote. You can post your vacancy in our WhatsApp community of over 4,000 students and starters and on our job board [4]. Or you choose recruitment and selection: after an intake we take over the recruiting and you choose from a pre-selected shortlist, with a fee only on a successful placement or a fixed monthly amount including replacement if a working student stops [5]. Our matching is not only about skills, but also about drives, working style and your team's culture. We work on a best-efforts basis and you decide whom to hire [6]. What a working student costs compared with a starter is in our article on the cost of a working student compared with a starter.",
+          p: "VOIDS is based in Amsterdam, a short distance from Haarlem, and works with companies and students all over the Netherlands, including roles that are hybrid or partly remote. You can post your vacancy in our WhatsApp community of over 5,000 students and starters and on our job board [4]. Or you choose recruitment and selection: after an intake we take over the recruiting and you choose from a pre-selected shortlist, with a fee only on a successful placement or a fixed monthly amount including replacement if a working student stops [5]. Our matching is not only about skills, but also about drives, working style and your team's culture. We work on a best-efforts basis and you decide whom to hire [6]. What a working student costs compared with a starter is in our article on the cost of a working student compared with a starter.",
         },
         {
           h2: "Frequently asked questions",

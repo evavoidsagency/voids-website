@@ -45,7 +45,7 @@ const COPY: Record<
     strengthPoints: [
       "Studieverenigingen als partner",
       "Aanwezig bij events voor jong talent",
-      "4.000+ studenten in de community",
+      "5.000+ studenten in de community",
     ],
     whatEyebrow: "Wat we doen",
     whatTitle: "HOE WE DAT WAARMAKEN.",
@@ -60,7 +60,7 @@ const COPY: Record<
       {
         verb: "Vacatures adverteren",
         title: "Community & jobboard",
-        text: "Wil je zelf actief werven? Zet je vacature rechtstreeks onder de aandacht van 4.000+ studenten en starters in onze WhatsApp-community en op ons jobboard, naast onze werving & selectie-dienst.",
+        text: "Wil je zelf actief werven? Zet je vacature rechtstreeks onder de aandacht van 5.000+ studenten en starters in onze WhatsApp-community en op ons jobboard, naast onze werving & selectie-dienst.",
         path: "/companies/community-jobboard",
         cta: "Bekijk de opties →",
       },
@@ -95,7 +95,7 @@ const COPY: Record<
     strengthPoints: [
       "Study associations as partners",
       "Present at young talent events",
-      "4,000+ students in the community",
+      "5,000+ students in the community",
     ],
     whatEyebrow: "What we do",
     whatTitle: "WHAT WE ACTUALLY DELIVER.",
@@ -110,7 +110,7 @@ const COPY: Record<
       {
         verb: "Advertise vacancies",
         title: "Community & job board",
-        text: "Want to recruit actively yourself? Put your vacancy directly in front of 4,000+ students and starters in our WhatsApp community and on our job board, alongside our recruitment & selection service.",
+        text: "Want to recruit actively yourself? Put your vacancy directly in front of 5,000+ students and starters in our WhatsApp community and on our job board, alongside our recruitment & selection service.",
         path: "/companies/community-jobboard",
         cta: "See the options →",
       },
