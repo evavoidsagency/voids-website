@@ -31,6 +31,9 @@ Order: edit NL page -> `run_tr.py` -> (`genblog.js` if blog changed) -> `partner
 
 The map in the "Ons talent" section on the companies page is drawn by `talentmap.py` (cities are listed at the top). After changing a city, run it before `run_tr.py`.
 
+**Intro text width:** the intro under a section heading (`.k-head`) always runs the full page width; this is set once, in `kit.css`.
+Do not give it a `max-width` or `text-wrap:balance`, in `kit.css` or on a page: `finalize.py` stops when it finds one.
+
 ## Company forms and mails
 
 All company forms mail contact@voids.agency via `lib/company-mail.ts`, with the same subject

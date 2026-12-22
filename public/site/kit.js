@@ -94,3 +94,15 @@
   }
   if(document.readyState!=='loading')setup();else document.addEventListener('DOMContentLoaded',setup);
 })();
+
+/* section-head intros run the full page width: keep the last four words together so no single word is left on the last line */
+(function(){
+  function setup(){
+    document.querySelectorAll('.k-head>.k-lead,.k-head>.k-p').forEach(function(p){
+      var t=p.lastChild;if(!t||t.nodeType!==3)return;
+      var w=t.nodeValue.replace(/\s+$/,'').split(/[ \n\t]+/);if(w.length<12)return;
+      t.nodeValue=w.slice(0,-4).join(' ')+' '+w.slice(-4).join('\u00a0');
+    });
+  }
+  if(document.readyState!=='loading')setup();else document.addEventListener('DOMContentLoaded',setup);
+})();

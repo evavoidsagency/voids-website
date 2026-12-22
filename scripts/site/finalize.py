@@ -283,7 +283,30 @@ def apply_chrome(out, lang, nl_path, rel):
     return out
 
 
+def check_intro_width():
+    """Intro text under a section heading (.k-head) runs the full page width. This has been narrowed by accident
+    several times, so stop when a stylesheet, page style or inline style limits it again."""
+    limit = re.compile(r"(?<![-\w])(?:max-width|width|max-inline-size)\s*:\s*(?!none|100%|auto)[^;}]+|text-wrap\s*:\s*balance")
+    bad = []
+    for f in sorted(glob.glob(os.path.join(SITE, "*.css")) + glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True)):
+        src = open(f, encoding="utf-8").read()
+        css = src if f.endswith(".css") else "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", src, re.S))
+        css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+        for sel, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css):
+            if re.search(r"\.k-head(?![-\w])[^,]*\.k-(?:lead|p)(?![-\w])", sel) and limit.search(body):
+                bad.append(f"{os.path.relpath(f, ROOT)}: {sel.strip()} {{{limit.search(body).group(0)}}}")
+        for head in re.findall(r'<div class="k-head[" ].*?</div>', src, re.S):
+            for tag in re.findall(r'<p class="k-(?:lead|p)[" ][^>]*>', head):
+                style = re.search(r'style="([^"]*)"', tag)
+                if style and limit.search(style.group(1)):
+                    bad.append(f"{os.path.relpath(f, ROOT)}: {tag}")
+    if bad:
+        raise SystemExit("STOPPED, nothing written. Intro text under a section heading must run the full page width:\n  "
+                         + "\n  ".join(bad))
+
+
 def main():
+    check_intro_width()
     bid = build_id()
     files = [f for f in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True)]
     missing, n = [], 0

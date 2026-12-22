@@ -65,7 +65,7 @@ a{color:inherit}
 .k-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;row-gap:0;align-items:start;max-width:none!important}
 .k-head>.k-eyebrow{grid-column:1/-1}
 .k-head>.k-h2{grid-column:1}
-.k-head>.k-lead,.k-head>.k-p{grid-column:2;grid-row:2;max-width:34em!important;margin:0!important;padding-top:1.05rem}
+.k-head>.k-lead,.k-head>.k-p{grid-column:2;grid-row:2;margin:0!important;padding-top:1.05rem}
 .k-head>.k-h2{grid-row:2;margin-top:12px}
 .k-head:not(:has(.k-lead,.k-p))>.k-h2{grid-column:1/-1}
 .k-head>*:not(.k-eyebrow):not(.k-h2):not(.k-lead):not(.k-p){grid-column:1/-1}
@@ -319,7 +319,6 @@ h1,h2,h3,.k-h1,.k-h2{text-wrap:balance}
 .k-prose sup{font-size:.7em;line-height:0;vertical-align:super}
 /* FAQ at the end of articles: the question on its own line, the answer below it */
 .k-prose .k-faq-q{display:block;font-weight:600;margin-bottom:4px}
-.k-head .k-lead{max-width:34em}
 /* small supporting text keeps comfortable contrast */
 .k-tile .k-p,.c-svc-card .k-p{opacity:1}
 
@@ -328,7 +327,7 @@ h1,h2,h3,.k-h1,.k-h2{text-wrap:balance}
 
 /* heads without eyebrow: lead centred on the heading block, wider measure so it sets in two tidy lines */
 .k-head:not(:has(.k-eyebrow)){align-items:center}
-.k-head:not(:has(.k-eyebrow))>.k-lead,.k-head:not(:has(.k-eyebrow))>.k-p{padding-top:0;max-width:40em!important;text-wrap:balance}
+.k-head:not(:has(.k-eyebrow))>.k-lead,.k-head:not(:has(.k-eyebrow))>.k-p{padding-top:0}
 @media(max-width:960px){.k-head:not(:has(.k-eyebrow)){align-items:start}}
 
 /* head intro fills the right-hand column to the container edge */
@@ -437,12 +436,12 @@ body[data-nav=companies] .k-header .k-burger{order:2}body[data-nav=companies] .k
 body[data-nav=companies] .k-mn-cta .k-btn:not(.ghost){background:none;color:var(--purple);box-shadow:inset 0 0 0 1.5px currentColor}
 body[data-nav=companies] .k-mn-cta .k-btn.ghost{order:-1;background:var(--purple);color:#fff;box-shadow:none}
 
-/* section heads: intro text always sits under the heading, never floating beside it */
+/* section heads: intro text always sits under the heading, never floating beside it,
+   and always runs the full page width. Do not add a max-width or text-wrap:balance here (finalize.py checks this) */
 @media(min-width:961px){
   .k-sec .k-head,.k-head{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}
   .k-head>.k-h2{padding-right:0}
-  .k-sec .k-head>.k-lead,.k-sec .k-head>.k-p{grid-column:1!important;grid-row:3!important;max-width:46em!important;padding-top:16px!important;text-wrap:balance!important}
-  .k-sec .k-head[data-wide]>.k-lead{max-width:none!important;text-wrap:pretty!important}
+  .k-sec .k-head>.k-lead,.k-sec .k-head>.k-p{grid-column:1!important;grid-row:3!important;max-width:none!important;padding-top:16px!important;text-wrap:pretty!important}
   .k-hero.solo .k-wrap>div:first-child{grid-template-columns:minmax(0,1fr)}
   .k-hero.solo .k-wrap>div:first-child>.k-lead{grid-column:1;grid-row:3;max-width:46em!important;margin-top:18px!important}
 }
