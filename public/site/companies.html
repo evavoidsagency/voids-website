@@ -291,6 +291,46 @@
 @media(prefers-reduced-motion:reduce){.sv-pie .cut{transition:none;transform:translate(var(--dx),var(--dy))}}
 @media(max-width:860px){.sv-grid{grid-template-columns:1fr}.sv-vis{height:72px}.sv-vis svg{height:72px;width:72px}}
 @media(prefers-reduced-motion:reduce){.sv-vis .fg{transition:none;stroke-dasharray:var(--len) 100}}
+/* process: the steps VOIDS takes over are big, purple and get ticked off; the client's two moments stay small. One step open, photo follows */
+.td{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,4.5vw,72px);align-items:stretch}
+.td-l{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.td-l li{border-bottom:1px solid rgba(58,12,163,.22)}
+.td-l li:last-child{border-bottom:2px solid var(--ink)}
+.td-l h3{margin:0;font:inherit}
+.td-b{width:100%;display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:0 16px;align-items:baseline;text-align:left;background:none;border:0;padding:15px 0 14px;cursor:pointer;color:var(--ink);font:inherit}
+.td-b small{font-size:14.5px;font-weight:600;color:var(--soft)}
+.td-t{font:400 clamp(28px,3.1vw,46px)/1.08 Anton,"Arial Narrow",sans-serif;text-transform:uppercase}
+.td-t span{transition:color .4s}
+.td-b em{font-style:normal;font-size:15px;font-weight:700}
+.td-l .w .td-t{color:var(--purple)}
+.td-l .j .td-b{padding:13px 0 12px}
+.td-l .j .td-t{font-size:clamp(20px,1.75vw,25px);color:var(--soft)}
+.td-l .j em{font-weight:500;color:var(--soft)}
+.td-l .w em{display:inline-flex;align-items:center;gap:10px;align-self:center;color:var(--purple)}
+.td-l .w em::after{content:"";width:28px;height:28px;border-radius:50%;background:var(--purple) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4L18 8'/%3E%3C/svg%3E") center/18px no-repeat;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.td-l .w.wait .td-t span{color:#a797dc}
+.td-l .w.wait em::after{transform:scale(0)}
+.td-b:hover .td-t span{color:var(--ink)}
+.td-b:focus-visible{outline:3px solid var(--blue);outline-offset:-3px;border-radius:6px}
+.td-d{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s cubic-bezier(.2,.8,.2,1),visibility .4s}
+.td-d p{overflow:hidden;min-height:0;padding-left:92px;font-size:16.5px;line-height:1.5;color:var(--ink);text-wrap:pretty}
+.on>.td-d{grid-template-rows:1fr;visibility:visible}
+.on>.td-d p{padding-bottom:18px}
+.td-ph{position:relative;border-radius:22px;overflow:hidden;min-height:460px;background:var(--purple)}
+.td-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+.td-ph img.on{opacity:1}
+.td-ph b{position:absolute;left:0;bottom:0;padding:14px 22px 12px;border-radius:0 18px 0 0;font:400 clamp(24px,2.2vw,32px)/1.1 Anton,"Arial Narrow",sans-serif;text-transform:uppercase;color:#fff;background:var(--purple);transition:background .4s}
+.td-ph b.j{background:var(--ink)}
+/* closing statement: large calm type, the three promises get a marker sweep when it scrolls into view */
+.td-f{margin-top:clamp(30px,3vw,44px)}
+.td-f p{font-size:clamp(17px,1.4vw,20px);line-height:1.75;color:var(--ink);text-wrap:pretty}
+.td-f mark{color:var(--purple);font-weight:600;padding:.04em .2em;margin:0 -.06em;border-radius:.22em;background:linear-gradient(#fff,#fff) 0 0/100% 100% no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .8s cubic-bezier(.6,0,.2,1)}
+.td-f mark:nth-of-type(2){transition-delay:.45s}.td-f mark:nth-of-type(3){transition-delay:.9s}
+.td-f.wait mark{background-size:0 100%}
+.td-f .k-btn{margin-top:24px}
+@media(max-width:960px){.td{grid-template-columns:1fr;gap:24px}.td-ph{min-height:0;aspect-ratio:4/3;order:-1}}
+@media(max-width:560px){.td-b{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:13px 0 12px}.td-b small{grid-column:1/-1;font-size:14px}.td-d p{padding-left:0;font-size:16px}.td-t{font-size:24px}.td-l .j .td-t{font-size:19px}.td-l .w em{gap:8px}.td-l .w em::after{width:24px;height:24px;background-size:16px}}
+@media(prefers-reduced-motion:reduce){.td *,.td-f mark{transition:none!important}}
 /* where our talent is: interactive dot map (markup by scripts/site/talentmap.py) */
 .tm-stage{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,3vw,44px);align-items:stretch;padding:clamp(28px,3vw,44px);border-radius:24px;background:var(--purple);color:#fff;overflow:hidden}
 .tm-side{display:flex;flex-direction:column;justify-content:space-between;gap:28px;order:-1;min-width:0}
@@ -418,6 +458,32 @@
   </div>
 </section>
 
+<!-- 2b PROCESS IN ONE VIEW (details live on /companies/recruitment-selection) -->
+<section class="k-sec k-lav" id="proces" style="scroll-margin-top:70px">
+  <div class="k-wrap">
+    <div class="k-head" data-reveal>
+      <span class="k-eyebrow">Zo werkt werving &amp; selectie</span>
+      <h2 class="k-h2">WIJ NEMEN JE HET WERK UIT HANDEN.</h2>
+      <p class="k-lead">Na ongeveer drie weken ligt er een shortlist van 3 tot 5 kandidaten voor je klaar.</p>
+    </div>
+    <div class="td">
+      <ol class="td-l">
+        <li class="j"><h3><button type="button" class="td-b" aria-expanded="false" aria-controls="td0"><small>Dag 1</small><span class="td-t"><span>Vertel wie je zoekt</span></span><em>Jij</em></button></h3><div class="td-d" id="td0"><p>In een kennismaking bespreken we de rol, je team, de cultuur en je groeifase. Jij geeft de richting, wij gaan ermee aan de slag.</p></div></li>
+        <li class="w on"><h3><button type="button" class="td-b" aria-expanded="true" aria-controls="td1"><small>Week 1</small><span class="td-t"><span>Actief werven</span></span><em>Doen wij</em></button></h3><div class="td-d" id="td1"><p>Voor elke vacature benaderen we actief studenten: via studieverenigingen, partners en ons netwerk, én in onze eigen community.</p></div></li>
+        <li class="w"><h3><button type="button" class="td-b" aria-expanded="false" aria-controls="td2"><small>Week 2</small><span class="td-t"><span>Profielen beoordelen</span></span><em>Doen wij</em></button></h3><div class="td-d" id="td2"><p>Een recruiter bekijkt elke match zelf. We letten op vaardigheden, maar ook op motivatie en cultuurfit. Alleen de sterkste gaan door.</p></div></li>
+        <li class="w"><h3><button type="button" class="td-b" aria-expanded="false" aria-controls="td3"><small>Week 2</small><span class="td-t"><span>Kandidaten spreken</span></span><em>Doen wij</em></button></h3><div class="td-d" id="td3"><p>Wij voeren de eerste gesprekken. Zo weten we wie er echt past, voordat jij tijd vrijmaakt om iemand te ontmoeten.</p></div></li>
+        <li class="w"><h3><button type="button" class="td-b" aria-expanded="false" aria-controls="td4"><small>Week 3</small><span class="td-t"><span>Shortlist maken</span></span><em>Doen wij</em></button></h3><div class="td-d" id="td4"><p>Je krijgt 3 tot 5 kandidaten die aan al je eisen voldoen, met uitleg waarom. Bewust een kleine groep, zodat het je weinig tijd kost.</p></div></li>
+        <li class="j"><h3><button type="button" class="td-b" aria-expanded="false" aria-controls="td5"><small>Daarna</small><span class="td-t"><span>Kies je match</span></span><em>Jij</em></button></h3><div class="td-d" id="td5"><p>Je ontmoet de kandidaten van je shortlist en kiest wie het best past. Daarna houden we contact om te checken of de match werkt.</p></div></li>
+      </ol>
+      <div class="td-ph" aria-hidden="true"><img src="/photography/hg-11.jpg" alt="" style="object-position:55% 30%" loading="lazy"><img src="/photography/hg-20-c.jpg" alt="" style="object-position:50% 30%" loading="lazy" class="on"><img src="/photography/mariselle-6-c.jpg" alt="" style="object-position:40% 30%" loading="lazy"><img src="/photography/hg-01.jpg" alt="" style="object-position:70% 40%" loading="lazy"><img src="/photography/hg-09.jpg" alt="" style="object-position:50% 60%" loading="lazy"><img src="/photography/hg-05.jpg" alt="" style="object-position:70% 30%" loading="lazy"><b><span hidden>Dit doe jij</span><span>Dit doen wij</span></b></div>
+    </div>
+    <div class="td-f">
+      <p>Zit er toch geen goede match tussen, dan <mark>zoeken we voor je verder.</mark> Je betaalt <mark>één keer, pas als we iemand plaatsen.</mark> Je nieuwe collega komt <mark>direct bij jou in dienst,</mark> dus zonder uitzendmarge bovenop elk gewerkt uur. Zo weet je vooraf waar je aan toe bent en hoort je collega vanaf dag één echt bij het team.</p>
+      <a class="k-btn" href="/companies/recruitment-selection">Bekijk het hele proces</a>
+    </div>
+  </div>
+</section>
+
 <!-- 3 TALENT PROFILES -->
 <section class="k-sec k-beige">
   <div class="k-wrap">
@@ -427,7 +493,7 @@
         <h2 class="k-h2">UITBLINKERS, GESELECTEERD OP KWALITEIT EN CULTUUR.</h2>
       </div>
       <div class="c-tl-r">
-        <p class="k-lead">We richten ons bewust op de top: ambitieuze wo- en hbo-studenten en jonge professionals die uitblinken en gewend zijn te presteren naast hun studie. Dat zie je terug in hoge cijfers of een bestuursjaar, maar net zo goed in een eigen bedrijfje, een bijbaan die je naast je studie volhoudt, topsport, doorzettingsvermogen of in hoe iemand zich op eigen kracht heeft ontwikkeld. We bereiken ze via onze eigen talentpool, de community en het jobboard en het netwerk van studieverenigingen en andere studentenorganisaties, en we matchen op skills én cultuurfit. Een greep uit de vakgebieden:</p>
+        <p class="k-lead">We richten ons bewust op de top: ambitieuze wo- en hbo-studenten en jonge professionals die willen uitblinken. Maar niet iedereen krijgt dezelfde kansen om ervaring op te doen. Een onbetaalde stage of een bestuursjaar moet je je ook kunnen veroorloven. Daarom kijken we verder dan het cv: een bijbaan die iemand naast de studie volhoudt, een eigen bedrijfje, topsport of doorzettingsvermogen zegt ons net zoveel. We werven ze actief, via studieverenigingen, partners en ons netwerk én in onze eigen community en talentpool, en matchen op potentieel, skills én cultuurfit. Een greep uit de vakgebieden:</p>
       </div>
     </div>
     <div class="c-tl-roles" data-reveal>
@@ -700,6 +766,17 @@ function run(c){c.classList.add('in');var d=c.querySelectorAll('.sv-dots i');d.f
 if(rm){cards.forEach(run);return}
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){run(x.target);io.unobserve(x.target)}})},{threshold:.4});cards.forEach(function(c){io.observe(c)});
 })();
+
+/* process: on first view it runs once through the steps we do, ticking them off; after that you open a step yourself */
+(function(){var t=document.querySelector('.td');if(!t)return;var li=[].slice.call(t.querySelectorAll('.td-l>li')),im=t.querySelectorAll('.td-ph img'),b=t.querySelector('.td-ph b'),timer=0;
+function open(i){li.forEach(function(x,k){x.classList.toggle('on',k===i);x.querySelector('button').setAttribute('aria-expanded',k===i?'true':'false');im[k].classList.toggle('on',k===i)});var j=li[i].classList.contains('j');b.classList.toggle('j',j);b.children[0].hidden=!j;b.children[1].hidden=j}
+function all(){clearTimeout(timer);li.forEach(function(x){x.classList.remove('wait')})}
+li.forEach(function(x,i){x.querySelector('button').addEventListener('click',function(){all();open(i)})});
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+li.forEach(function(x){if(x.classList.contains('w'))x.classList.add('wait')});
+function run(i){timer=setTimeout(function(){open(i);li[i].classList.remove('wait');if(i<li.length-2)run(i+1)},i===1?500:1100)}
+var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){io.disconnect();if(t.querySelector('.wait'))run(1)}},{threshold:.35});io.observe(t);
+var f=document.querySelector('.td-f');f.classList.add('wait');var fo=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){fo.disconnect();f.classList.remove('wait')}},{threshold:.5});fo.observe(f)})();
 
 /* talent map: dots react to the chosen city and the cursor; tours the cities until someone picks one */
 (function(){var m=document.querySelector('.tm-map');if(!m)return;
