@@ -18,7 +18,7 @@ export const CLIENT_CASES: Record<
         "Cold outreach via telefoon en e-mail",
         "CRM-beheer en opvolging van de pipeline",
       ],
-      outcome: "Inmiddels zes plaatsingen. De eerste stagiair groeide door naar een vaste rol.",
+      outcome: "Inmiddels zes plaatsingen. Meerdere stagiairs kwamen na hun stage fulltime in dienst.",
       photo: "/photography/case-traveltech.jpg",
     },
     {
@@ -101,7 +101,7 @@ export const CLIENT_CASES: Record<
         "Cold outreach by phone and email",
         "CRM management and pipeline follow-up",
       ],
-      outcome: "Six placements to date. The first intern has since grown into a full-time role.",
+      outcome: "Six placements to date. Several interns were hired full-time after their internship.",
       photo: "/photography/case-traveltech.jpg",
     },
     {
