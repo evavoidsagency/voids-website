@@ -12,13 +12,13 @@ export const CLIENT_CASES: Record<
       company: "HotelPlanner",
       sector: "Internationale travel-tech scale-up",
       metric: "6 plaatsingen Business Development",
-      text: "Werkstudenten die meedraaien in het commerciële team, 24-40 uur per week, langer dan een jaar.",
+      text: "Stagiairs die meedraaien in het commerciële team, 24-40 uur per week.",
       bullets: [
         "Leads identificeren en kwalificeren via deskresearch",
         "Cold outreach via telefoon en e-mail",
         "CRM-beheer en opvolging van de pipeline",
       ],
-      outcome: "Inmiddels zes plaatsingen. De eerste werkstudent groeide door naar een vaste rol.",
+      outcome: "Inmiddels zes plaatsingen. De eerste stagiair groeide door naar een vaste rol.",
       photo: "/photography/case-traveltech.jpg",
     },
     {
@@ -95,13 +95,13 @@ export const CLIENT_CASES: Record<
       company: "HotelPlanner",
       sector: "International travel-tech scale-up",
       metric: "6 placements, Business Development",
-      text: "Working students embedded in the commercial team, 24-40 hours a week, over a year.",
+      text: "Interns embedded in the commercial team, 24-40 hours a week.",
       bullets: [
         "Identifying and qualifying leads through desk research",
         "Cold outreach by phone and email",
         "CRM management and pipeline follow-up",
       ],
-      outcome: "Six placements to date. The first working student has since grown into a full-time role.",
+      outcome: "Six placements to date. The first intern has since grown into a full-time role.",
       photo: "/photography/case-traveltech.jpg",
     },
     {
