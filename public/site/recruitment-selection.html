@@ -28,7 +28,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "VOIDS", "legalName": "VOIDS vof", "url": "https://voids.agency", "logo": "https://voids.agency/logo.svg", "description": "VOIDS is een junior talent agency in Amsterdam die hoogopgeleid junior talent verbindt aan ambitieuze bedrijven via werkstudentschappen, stages en starterrollen.", "founder": [{"@type": "Person", "name": "Eva van Raaij"}, {"@type": "Person", "name": "Wieke Sleutjes"}], "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"}, "email": "contact@voids.agency", "sameAs": ["https://www.linkedin.com/company/voidsagency", "https://www.instagram.com/voids_agency/", "https://www.tiktok.com/@voidstalentagency"]}</script>
 <!--/seo-->
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site/kit.css?v=9e53dbb5">
+<link rel="stylesheet" href="/site/kit.css?v=f2865642">
 <style>
 /* hero */
 .r-hero{padding:92px 0 96px}
@@ -469,8 +469,74 @@
 .rs-ap-sent .anton{font-size:32px;text-transform:uppercase;color:var(--purple);margin-bottom:10px}
 @media(max-width:600px){.rh-cta{justify-self:stretch}.rh-cta .k-btn{width:100%;justify-content:center}}
 @media(max-width:960px){.rs-ap{grid-template-columns:1fr;gap:28px}}
+
+/* client logos */
+.cl{padding:44px 0 48px;overflow:hidden}
+.cl h2{font-size:clamp(20px,1.7vw,24px);line-height:1.1;margin-bottom:24px}
+.cl-row{overflow:hidden}
+.cl-track{display:flex;gap:14px;width:max-content;animation:cll 80s linear infinite}
+.cl-row:hover .cl-track{animation-play-state:paused}
+.cl .lt{flex:none;width:158px;height:80px;display:grid;place-items:center;background:var(--beige);border-radius:16px;padding:12px 22px}
+.cl .lt img{max-width:100%;max-height:42px;width:auto;height:auto;object-fit:contain}
+@keyframes cll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.cl-track{animation:none}.cl-row{overflow-x:auto}}
+/* process rows */
+.pr-l{border-top:2px solid var(--purple-100)}
+.pr{border-bottom:2px solid var(--purple-100)}
+.pr summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.1fr) 24px;gap:28px;align-items:center;padding:18px 0}
+.pr summary::-webkit-details-marker{display:none}
+.pr summary::after{content:"+";justify-self:end;font-size:26px;line-height:1;color:var(--purple);transition:transform .25s}
+.pr[open] summary::after{transform:rotate(45deg)}
+.pr summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:8px}
+.pr-w{font:400 21px/1.1 Anton,"Arial Narrow",sans-serif;color:var(--purple)}
+.pr b{font-size:19px;font-weight:600;line-height:1.3;transition:color .2s}.pr summary:hover b{color:var(--purple)}
+.pr-g{font-size:15.5px;line-height:1.45}.pr-g small{display:block;font-size:13px;font-weight:600;color:var(--purple)}
+.pr p{margin:0;padding:0 52px 22px 148px;font-size:16px;line-height:1.55;color:var(--soft)}
+.rs-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:30px}
+.rs-more{display:inline-block;padding:8px 0;font-weight:600;font-size:15px;color:var(--purple);text-decoration:none}.rs-more:hover{text-decoration:underline;text-underline-offset:4px}
+/* cases on beige, with the client quote */
+#cases .rs-cb:not(.on){background:#fff}#cases .rs-cp{background:#fff}#cases .rs-cpanels{min-height:0}
+.cq{display:grid;grid-template-columns:150px minmax(0,1fr);gap:32px;align-items:center;margin:18px 0 0;padding:28px 32px;border-radius:24px;background:#fff}
+.cq img{width:150px;height:170px;border-radius:18px;object-fit:cover;object-position:50% 20%}
+.cq blockquote{margin:0}.cq blockquote p{margin:0 0 8px;font-size:17px;line-height:1.5;font-weight:500;text-wrap:pretty}
+.cq mark{background:none;color:var(--purple)}
+.cq figcaption{margin-top:12px;font-size:14.5px;color:var(--soft)}.cq figcaption b{color:var(--ink);margin-right:10px}
+/* compact example profiles */
+.rs-anon-note svg{flex:none}
+.pp-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pp{display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:20px;background:#fff}
+.pp .fr{display:flex;align-items:center;gap:12px}
+.pp .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--purple-100);color:var(--purple);display:grid;place-items:center}.pp .ic svg{width:21px;height:21px}
+.pp .fd{font:600 18px/1.25 Inter,sans-serif}
+.pp .bk{display:flex;flex-direction:column;gap:9px;flex:1}
+.pp .edu{font-size:14.5px;font-weight:600}
+.pp .sk{display:flex;flex-wrap:wrap;gap:6px}.pp .sk i{font-style:normal;padding:4px 11px;border-radius:99px;background:var(--purple-100);color:var(--purple);font-size:12.5px;font-weight:600}
+.pp .tr{font-size:14px;line-height:1.5;color:var(--soft)}
+/* costs under the contract model */
+.ks{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.ks-m{grid-row:span 2;display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:30px 36px;border-radius:24px;background:var(--beige)}
+.ks-m h3,.ks-m ul{margin:0}.ks-m{justify-content:center}
+.ks-l{display:block;padding:24px 28px;border-radius:24px;background:var(--beige);color:var(--ink);text-decoration:none;transition:background .25s}
+.ks-l:hover{background:var(--purple-100)}.ks-l:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ks-l b{display:block;font-size:18px;font-weight:600}.ks-l span{display:block;margin:5px 0 10px;font-size:15px;line-height:1.45}
+.ks-l i{font-style:normal;font-weight:600;font-size:15px;color:var(--purple);text-decoration:underline;text-underline-offset:4px}
+.fq .k-acc details{background:#fff}.fq .rs-act{margin-top:18px}
+.br-grid.sm .br-card{flex-direction:row;align-items:stretch}
+.br-grid.sm .br-ph{flex:none;width:36%;aspect-ratio:auto;position:relative}.br-grid.sm .br-ph img{position:absolute;inset:0}
+.br-grid.sm .br-tx{padding:20px;gap:8px;min-height:170px}.br-grid.sm h3{font-size:16.5px}
+.od{padding:26px 0}.od p{margin:0;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px}.od a{font-weight:600;color:var(--purple);text-decoration:none}.od a:hover{text-decoration:underline}
+@media(max-width:960px){.ks{grid-template-columns:minmax(0,1fr)}.ks-m{grid-row:auto}}
+@media(max-width:860px){
+  .pr summary{grid-template-columns:minmax(0,1fr) 24px;gap:4px 14px;padding:16px 0}
+  .pr-w,.pr b,.pr-g{grid-column:1}.pr summary::after{grid-column:2;grid-row:1/4}
+  .pr-w{font-size:16px}.pr b{font-size:17px}.pr-g small{display:inline;margin-right:6px}.pr p{padding:0 38px 18px 0;font-size:15.5px}
+  .cq{grid-template-columns:minmax(0,1fr);gap:18px;padding:24px 22px}.cq img{width:84px;height:84px}.cq figcaption b{display:block}
+  .pp-g{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}.pp{flex:0 0 78%;scroll-snap-align:center}
+  .ks-m,.ks-l{padding:24px 22px}
+}
+@media(prefers-reduced-motion:reduce){.pr summary::after{transition:none}}
 </style>
-<link rel="stylesheet" href="/site/mobile.css?v=9e53dbb5">
+<link rel="stylesheet" href="/site/mobile.css?v=f2865642">
 </head>
 <body data-nav="companies">
 <!--k-header--><header class="k-header" id="kh"><a class="k-logo" href="/"><img src="/logo.svg" alt="VOIDS"></a><nav class="k-nav"><a href="/talent" class="">Talent</a><span class="k-dd"><a href="/companies" class="on">Bedrijven &#9662;</a><span class="k-dd-menu"><a href="/companies/community-jobboard">Vacatures adverteren</a><a href="/companies/recruitment-selection">Werving &amp; selectie</a><a href="/companies/partnerships">Partnerships</a></span></span><a href="/impact" class="">Impact</a><a href="/about" class="">Over ons</a><a href="/blog" class="">Blog</a><a href="/jobboard" class="">Jobs</a></nav><span class="k-sp"></span><span class="k-lang"><b>NL</b><a href="/en/companies/recruitment-selection">EN</a></span><a class="k-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a><a class="k-hbtn" href="/about?route=contact-header#contact">Contact</a><a class="k-hbtn p" href="/pager">Word lid van de talentpool</a><button class="k-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="k-mnav"><span class="k-bars" aria-hidden="true"><i></i><i></i></span></button><div class="k-mnav" id="k-mnav"><nav aria-label="Menu"><a class="k-mn" href="/talent">Talent</a><a class="k-mn on" href="/companies">Bedrijven</a><div class="k-mn-sub"><a href="/companies/community-jobboard">Vacatures adverteren</a><a href="/companies/recruitment-selection">Werving &amp; selectie</a><a href="/companies/partnerships">Partnerships</a></div><a class="k-mn" href="/impact">Impact</a><a class="k-mn" href="/about">Over ons</a><a class="k-mn" href="/blog">Blog</a><a class="k-mn" href="/jobboard">Jobs</a></nav><div class="k-mn-cta"><a class="k-btn" href="/pager">Word lid van de talentpool</a><a class="k-btn ghost" href="/about?route=contact-header#contact">Contact</a><a class="k-mn-wa" href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a></div></div></header><!--/k-header-->
@@ -481,7 +547,7 @@
     <div class="rh-l">
       <span class="k-eyebrow">Werving &amp; selectie</span>
       <h1 class="k-h1 rh-title">HET HELE PROCES,<br>UIT HANDEN.</h1>
-      <p class="k-lead">Wij zoeken in opdracht van jouw organisatie naar junior talent, van werkstudent tot stagiair en starter. Wij filteren en spreken de kandidaten, jij krijgt een shortlist van 3 tot 5 geselecteerden en kiest wie het best past.</p>
+      <p class="k-lead">Wij zoeken in opdracht van jouw organisatie naar junior talent, van werkstudent tot stagiair en starter. Wij filteren en spreken de kandidaten, jij krijgt een shortlist van 3 tot 5 geselecteerden en kiest wie het best past. Je betaalt alleen bij een plaatsing.</p>
       <div class="rh-cta"><a class="k-btn light" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&amp;utm_medium=website&amp;utm_campaign=werving-selectie" target="_blank" rel="noopener">Plan een kennismaking</a><a class="k-btn ghost" href="#aanvraag">Vertel ons wat je zoekt</a></div>
     </div>
     <div class="rh-stats">
@@ -491,8 +557,10 @@
     </div>
   </div>
 </section>
-<section class="k-strip" aria-hidden="false" style="background:var(--beige)"><div class="k-strip-in"><figure><img src="/photography/mariselle-6-c.jpg" alt="Twee collega's werken samen aan tafel" style="object-position:50% 45%" loading="lazy"></figure><figure><img src="/photography/mariselle-9.jpg" alt="Collega lacht aan zijn bureau" style="object-position:50% 28%" loading="lazy"></figure><figure><img src="/photography/mariselle-5-c.jpg" alt="Drie collega's werken samen aan tafel" style="object-position:50% 40%" loading="lazy"></figure><figure><img src="/photography/mariselle-1.jpg" alt="Collega schrijft aan tafel met een radio naast zich" style="object-position:50% 40%" loading="lazy"></figure><figure><img src="/photography/mariselle-3.jpg" alt="Twee collega's in overleg op de bank" style="object-position:50% 32%" loading="lazy"></figure></div></section>
-
+<section class="k-white cl" aria-label="Werkgevers voor wie we werven">
+  <div class="k-wrap"><h2 class="anton">Al met ons aan de slag.</h2></div>
+  <div class="cl-row"><div class="cl-track"><span class="lt"><img src="/logos/joulz.svg" alt="Joulz"></span><span class="lt"><img src="/logos/hubby.svg" alt="Hubby"></span><span class="lt"><img src="/logos/van-oort-van-oort.png" alt="Van Oort &amp; Van Oort"></span><span class="lt"><img src="/logos/de-kiesmannen.svg" alt="De Kiesmannen"></span><span class="lt"><img src="/logos/relive.svg" alt="Relive"></span><span class="lt"><img src="/logos/writify.png" alt="Writify"></span><span class="lt"><img src="/logos/structural-collective.png" alt="Structural Collective"></span><span class="lt"><img src="/logos/onestone.png" alt="Onestone"></span><span class="lt"><img src="/logos/mg.svg" alt="M&amp;G"></span><span class="lt"><img src="/logos/dropp.png" alt="Dropp"></span><span class="lt"><img src="/logos/mila-health.png" alt="Mila Health"></span><span class="lt"><img src="/logos/hotelplanner.png" alt="HotelPlanner"></span><span class="lt"><img src="/logos/meute.svg" alt="Meute"></span><span class="lt"><img src="/logos/wepartynow.svg" alt="WePartyNow"></span><span class="lt"><img src="/logos/stuwr.svg" alt="Stuwr"></span><span class="lt"><img src="/logos/cribconnects.jpg" alt="CribConnects"></span><span class="lt"><img src="/logos/de-huismeesters.png" alt="De Huismeesters"></span><span class="lt"><img src="/logos/go-delphi.png" alt="Go Delphi"></span><span class="lt"><img src="/logos/masterjecijfers.png" alt="#MasterJeCijfers"></span><span class="lt"><img src="/logos/monsterscore.png" alt="Monsterscore"></span><span class="lt"><img src="/logos/house-of-inclusion.svg" alt="House of Inclusion"></span><span class="lt"><img src="/logos/the-cirqle.png" alt="The Cirqle"></span><span class="lt"><img src="/logos/check-and-charge.svg" alt="Check and Charge"></span><span class="lt"><img src="/logos/enerzien.png" alt="Enerzien"></span><span class="lt"><img src="/logos/bit.svg" alt="Bit"></span><span class="lt"><img src="/logos/green-team.png" alt="Green Team"></span><span class="lt"><img src="/logos/doing-goods.svg" alt="Doing Goods"></span><span class="lt"><img src="/logos/the-longevity-store.svg" alt="The Longevity Store"></span><span class="lt" aria-hidden="true"><img src="/logos/joulz.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/hubby.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/van-oort-van-oort.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/de-kiesmannen.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/relive.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/writify.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/structural-collective.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/onestone.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/mg.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/dropp.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/mila-health.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/hotelplanner.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/meute.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/wepartynow.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/stuwr.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/cribconnects.jpg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/de-huismeesters.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/go-delphi.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/masterjecijfers.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/monsterscore.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/house-of-inclusion.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/the-cirqle.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/check-and-charge.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/enerzien.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/bit.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/green-team.png" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/doing-goods.svg" alt=""></span><span class="lt" aria-hidden="true"><img src="/logos/the-longevity-store.svg" alt=""></span></div></div>
+</section>
 
 <!-- 1a FILTER -->
 <section class="k-sec k-beige rs-filter" id="filter">
@@ -520,11 +588,68 @@
   </div>
 </section>
 
+<!-- 2 PROCESS: one row per step, full text opens -->
+<section class="k-sec k-white" id="proces" style="scroll-margin-top:70px">
+  <div class="k-wrap">
+    <div class="k-head" data-reveal>
+      <h2 class="k-h2">HOE HET WERKT</h2>
+      <p class="k-lead">Zes stappen, wij doen het werk, jullie beslissen.</p>
+    </div>
+    <div class="pr-l" data-reveal>
+      <details class="pr" open><summary><span class="pr-w">Dag 1</span><b>Intake &amp; briefing</b><span class="pr-g"><small>Jij krijgt</small>Een scherp beeld van wie je zoekt</span></summary><p>Wij nemen jullie rol, cultuur en groeifase door. Jij levert de richting, wij de rest.</p></details>
+      <details class="pr"><summary><span class="pr-w">Dag 1-7</span><b>Sourcing, binnen en buiten de community</b><span class="pr-g"><small>Jij krijgt</small>Kandidaten uit onze community, ons netwerk en studieverenigingen</span></summary><p>We zoeken actief binnen onze community van 5.000+ studenten, via ons bredere netwerk van samenwerkingspartners, en daarbuiten via studieverenigingen, om zoveel mogelijk geschikte kandidaten te bereiken.</p></details>
+      <details class="pr"><summary><span class="pr-w">Dag 8-14</span><b>Voorselectie &amp; check</b><span class="pr-g"><small>Jij krijgt</small>Alleen kandidaten die we zelf hebben gesproken</span></summary><p>Een recruiter beoordeelt elke match handmatig en spreekt de kandidaten zelf. Alleen de sterkste gaan door.</p></details>
+      <details class="pr"><summary><span class="pr-w">Week 3</span><b>Shortlist i.p.v. cv-stapel</b><span class="pr-g"><small>Jij krijgt</small>3 tot 5 kandidaten, met onderbouwing waarom</span></summary><p>Geen stapel om zelf uit te pluizen: 3 tot 5 geselecteerde kandidaten die we allemaal hebben gesproken en die aan alle eisen van je vacature voldoen, met onderbouwing waarom. Bewust een kleine groep, zodat jij weinig tijd kwijt bent.</p></details>
+      <details class="pr"><summary><span class="pr-w">Na shortlist</span><b>Gesprekken &amp; match</b><span class="pr-g"><small>Jij krijgt</small>Een match, of we zoeken verder</span></summary><p>Jullie plannen zelf de gesprekken met de kandidaten uit de shortlist en kiezen wie het beste past. Zit er geen goede bij, dan zoeken we verder.</p></details>
+      <details class="pr"><summary><span class="pr-w">Doorlopend</span><b>Nazorg &amp; retentie</b><span class="pr-g"><small>Jij krijgt</small>Contact na de start, om te checken of het werkt</span></summary><p>We blijven contact houden om te checken of de match werkt.</p></details>
+    </div>
+    <div class="rs-act" data-reveal><a class="k-btn" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&amp;utm_medium=website&amp;utm_campaign=werving-selectie" target="_blank" rel="noopener">Plan een kennismaking</a></div>
+  </div>
+</section>
+
+<!-- 3 CASES: split selector -->
+<section class="k-sec k-beige" id="cases">
+  <div class="k-wrap">
+    <div class="k-head" data-reveal>
+      <h2 class="k-h2">MATCHES DIE WERKEN, VAN SCALE-UP TOT CORPORATE.</h2>
+    </div>
+    <div class="rs-cases">
+      <div class="rs-cl" role="tablist"><button type="button" class="rs-cb on" data-c="0"><span class="lg"><img src="/logos/hotelplanner.png" alt="HotelPlanner"></span><span class="nm"><b>HotelPlanner</b></span></button><button type="button" class="rs-cb" data-c="1"><span class="lg"><img src="/logos/enerzien.png" alt="Enerzien"></span><span class="nm"><b>Enerzien</b></span></button><button type="button" class="rs-cb" data-c="2"><span class="lg"><img src="/logos/joulz.svg" alt="Joulz"></span><span class="nm"><b>Joulz</b></span></button><button type="button" class="rs-cb" data-c="3"><span class="lg"><img src="/logos/structural-collective.png" alt="Structural Collective"></span><span class="nm"><b>Structural Collective</b></span></button><button type="button" class="rs-cb" data-c="4"><span class="lg"><img src="/logos/the-longevity-store.svg" alt="The Longevity Store"></span><span class="nm"><b>The Longevity Store</b></span></button></div>
+      <div class="rs-cpanels"><div class="rs-cp on" data-p="0"><div class="ph"><img src="/photography/case-traveltech.jpg" alt="HotelPlanner" loading="lazy"></div><div class="in"><div class="se">Internationale travel-tech scale-up</div><h3 class="rs-ct anton">HotelPlanner</h3><div class="mt">6 plaatsingen Business Development</div><p class="tx">Stagiairs die meedraaien in het commerciële team, 24-40 uur per week.</p><ul><li>Leads identificeren en kwalificeren via deskresearch</li><li>Cold outreach via telefoon en e-mail</li><li>CRM-beheer en opvolging van de pipeline</li></ul><p class="oc">→ Inmiddels zes plaatsingen. Meerdere stagiairs kwamen na hun stage fulltime in dienst.</p></div></div><div class="rs-cp" data-p="1"><div class="ph"><img src="/photography/case-terra.jpg" alt="Enerzien" loading="lazy"></div><div class="in"><div class="se">Advies &amp; engineering voor smart energy systems</div><h3 class="rs-ct anton">Enerzien</h3><div class="mt">Werkstudent Marketing &amp; Communicatie</div><p class="tx">16-24 uur per week, 6+ maanden, verantwoordelijk voor de marketing- en contentstrategie.</p><ul><li>Marketing- en contentstrategie ontwikkelen en uitvoeren</li><li>Copy schrijven voor LinkedIn, website en externe communicatie</li><li>Leadgeneratie ondersteunen, afgestemd op het salesproces</li></ul><p class="oc">→ Koos bewust voor een werkstudent in plaats van een klassieke stagiair. Nog steeds aan boord.</p></div></div><div class="rs-cp" data-p="2"><div class="ph"><img src="/photography/case-finance.jpg" alt="Joulz" loading="lazy"></div><div class="in"><div class="se">Energie &amp; infrastructuur</div><h3 class="rs-ct anton">Joulz</h3><div class="mt">3 werkstudenten Finance</div><p class="tx">16-24 uur per week, 12+ maanden, in de financiële operatie van het bedrijf.</p><ul><li>Facturatie en debiteurenbeheer verwerken en opvolgen (O2C)</li><li>Inkoopfacturen verwerken en bankreconciliatie ondersteunen (P2P)</li><li>Facturen matchen aan orders en afwijkingen signaleren</li></ul><p class="oc">→ Drie betrokken werkstudenten die blijven. De kwaliteit en continuïteit die eerder ontbrak.</p></div></div><div class="rs-cp" data-p="3"><div class="ph"><img class="flip" src="/photography/companies-band.jpg" alt="Structural Collective" loading="lazy"></div><div class="in"><div class="se">Onderzoek &amp; advies, duurzaamheid en impact</div><h3 class="rs-ct anton">Structural Collective</h3><div class="mt">Werkstudent Communicatie</div><p class="tx">16 uur per week, 6 maanden, verantwoordelijk voor communicatie richting buiten.</p><ul><li>Onderzoeksresultaten vertalen naar toegankelijke content en copy</li><li>Persberichten, LinkedIn-posts en websitecontent schrijven</li><li>Rapportages en publicaties ondersteunen</li></ul><p class="oc">→ Senior consultants structureel ontlast om zich op inhoudelijk werk te richten.</p></div></div><div class="rs-cp" data-p="4"><div class="ph"><img src="/photography/case-longevity-store.jpg" alt="The Longevity Store" loading="lazy"></div><div class="in"><div class="se">E-commerce, longevity en supplementen</div><h3 class="rs-ct anton">The Longevity Store</h3><div class="mt">2 plaatsingen Founder's Associate</div><p class="tx">40 uur per week, 6 maanden, direct samenwerkend met de founders.</p><ul><li>AI-tools implementeren in interne processen en workflows</li><li>Terugkerende taken automatiseren, processen optimaliseren</li><li>Meedenken met de founders over strategische vraagstukken</li></ul><p class="oc">→ Twee plaatsingen, waarvan er één binnen 3 maanden een vast aanbod kreeg.</p></div></div></div>
+    </div>
+    <figure class="cq" data-reveal>
+      <img src="/testimonials/noortje-jonk.jpg" alt="Noortje Jonk" loading="lazy">
+      <div>
+        <blockquote>
+          <p>“We zochten een vrij specifiek profiel voor onze werkstudent: iemand met zowel theoretische als praktische kennis van marketing, en affiniteit met de energietransitie, met name netcongestie-oplossingen.</p>
+          <p>VOIDS vond op korte termijn vier kandidaten voor ons, en na onze eigen gesprekken <mark>vonden we een uitstekende match.</mark> Complimenten aan VOIDS voor hun professionaliteit en betrokkenheid.”</p>
+        </blockquote>
+        <figcaption><b>Noortje Jonk</b><span>Commercial Manager bij Enerzien</span></figcaption>
+      </div>
+    </figure>
+    <div class="rs-act" data-reveal><a class="k-btn" href="https://calendly.com/wieke-voids/introduction?utm_source=voids.agency&amp;utm_medium=website&amp;utm_campaign=werving-selectie" target="_blank" rel="noopener">Plan een kennismaking</a><a class="rs-more" href="https://share.google/Ki4rN5ZbP3TjyTBCI" target="_blank" rel="noopener">Lees de andere reviews →</a></div>
+  </div>
+</section>
+
+<!-- 5 PROFILES: tap/hover reveal tiles -->
+<section class="k-sec k-lav" id="profielen" style="scroll-margin-top:70px">
+  <div class="k-wrap">
+    <div class="k-head" data-reveal data-wide>
+      <h2 class="k-h2">GEDREVEN TALENT, GESELECTEERD OP KWALITEIT EN CULTUUR.</h2>
+      <p class="k-lead">We werven vooral wo- en hbo-studenten en jonge professionals: ambitieus, snel zelfstandig en gewend om te presteren naast hun studie. We matchen niet alleen op skills, maar vooral op cultuurfit.</p>
+    </div>
+    
+    <p class="rs-anon-note" data-reveal><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3Z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg>Geanonimiseerde profielen van talent dat we hebben geplaatst, als voorbeeld van wie we voorstellen.</p>
+    <div class="pp-g"><div class="pp"><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10H3Z"/><path d="M17 9.5c1 .8 1 4.2 0 5M20 7c2 2 2 8 0 10"/></svg></span><span class="fd anton">Marketing</span></span><span class="bk"><span class="edu">UvA, MSc Communication Science</span><span class="sk"><i>Adobe</i><i>Canva</i><i>Meta Ads</i></span><span class="tr">Creatief, zelfstandig, sterk in executie.</span></span></div><div class="pp"><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 19h16"/><path d="M7 19v-6M12 19V7M17 19v-9"/></svg></span><span class="fd anton">Finance</span></span><span class="bk"><span class="edu">EUR, BSc Economics, Finance &amp; Investments</span><span class="sk"><i>Excel macro's</i><i>Power Query</i></span><span class="tr">Nauwkeurig, gestructureerd, betrouwbaar.</span></span></div><div class="pp"><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M7 20h10"/><path d="M12 5 5 8l3.2 6.2a4 4 0 0 0 7.6 0L19 8l-7-3Z"/></svg></span><span class="fd anton">Legal</span></span><span class="bk"><span class="edu">VU, LLM Regulation &amp; Governance</span><span class="sk"><i>Beleidsanalyse</i><i>Research</i></span><span class="tr">Analytisch, zorgvuldig, maakt complexe materie toegankelijk.</span></span></div><div class="pp"><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="8" y="8" width="8" height="8" rx="1.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></span><span class="fd anton">Data &amp; AI</span></span><span class="bk"><span class="edu">UU, BSc Artificial Intelligence</span><span class="sk"><i>Python</i><i>APIs</i><i>Automatisering</i></span><span class="tr">Pragmatisch, analytisch, scherp in het spotten van bottlenecks.</span></span></div><div class="pp"><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l5-4 5 4v11M13 21v-6h3v6"/><path d="M15 6l3-3 3 3M18 3v6"/></svg></span><span class="fd anton">Business development</span></span><span class="bk"><span class="edu">UvA, BSc International Business</span><span class="sk"><i>Klantcontact</i><i>Outbound</i></span><span class="tr">Commercieel gedreven, sociaal, doorzettend.</span></span></div><div class="pp"><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2M6.3 6.3l1.4 1.4M16.3 16.3l1.4 1.4M17.7 6.3l-1.4 1.4M7.7 16.3l-1.4 1.4"/></svg></span><span class="fd anton">Business support</span></span><span class="bk"><span class="edu">EUR, MSc Strategic Management</span><span class="sk"><i>Operations &amp; planning</i></span><span class="tr">Vindingrijk, flexibel, pakt eigenaarschap.</span></span></div></div>
+    <div class="rs-act" data-reveal><a class="k-btn" href="#aanvraag">Vertel ons wat je zoekt</a><a class="rs-more" href="/companies#waar">Zo selecteren we <span aria-hidden="true">&rarr;</span></a></div>
+  </div>
+</section>
+
 <!-- 1b MODEL -->
 <section class="k-sec k-white rs-model" id="model">
   <div class="k-wrap">
     <div class="k-head">
-      <span class="k-eyebrow" data-reveal>Ons model</span>
+      <span class="k-eyebrow" data-reveal>Contract en kosten</span>
       <h2 class="k-h2 sv-h2" data-reveal data-delay="60">Wij zenden niet uit. Je talent komt gewoon bij jou in dienst.</h2>
       <p class="k-lead" data-reveal data-delay="120">Wij zoeken, selecteren en matchen. Daarna tekent het talent direct bij jou, zonder bureau ertussen.</p>
     </div>
@@ -574,118 +699,40 @@
       </div>
     </div>
     </div>
-  </div>
-</section>
-
-<!-- 2 PROCESS: pinned scroll steps -->
-<section class="rs-proc k-beige" id="proces">
-  <div class="rs-pin">
-    <div class="rs-top"><h2 class="k-h2">HOE HET WERKT</h2><p class="k-lead">Zes stappen, wij doen het werk, jullie beslissen.</p></div>
-    <div class="rs-stage"><div class="rs-step on" data-i="0"><div class="rs-num anton" style="background-image:url(/photography/hg-03.jpg);background-position:50% 40%">01</div><div class="rs-body"><div class="rs-meta"><span class="rs-when">Dag 1</span><span class="rs-cnt">01 / 06</span></div><div class="rs-main"><h3 class="rs-t anton">Intake &amp; briefing</h3><p class="rs-p">Wij nemen jullie rol, cultuur en groeifase door. Jij levert de richting, wij de rest.</p></div></div></div><div class="rs-step" data-i="1"><div class="rs-num anton" style="background-image:url(/photography/hg-17.jpg);background-position:50% 45%">02</div><div class="rs-body"><div class="rs-meta"><span class="rs-when">Dag 1-7</span><span class="rs-cnt">02 / 06</span></div><div class="rs-main"><h3 class="rs-t anton">Sourcing, binnen en buiten de community</h3><p class="rs-p">We zoeken actief binnen onze community van 5.000+ studenten, via ons bredere netwerk van samenwerkingspartners, en daarbuiten via studieverenigingen, om zoveel mogelijk geschikte kandidaten te bereiken.</p></div></div></div><div class="rs-step" data-i="2"><div class="rs-num anton" style="background-image:url(/photography/hg-15.jpg);background-position:50% 25%">03</div><div class="rs-body"><div class="rs-meta"><span class="rs-when">Dag 8-14</span><span class="rs-cnt">03 / 06</span></div><div class="rs-main"><h3 class="rs-t anton">Voorselectie &amp; check</h3><p class="rs-p">Een recruiter beoordeelt elke match handmatig en spreekt de kandidaten zelf. Alleen de sterkste gaan door.</p></div></div></div><div class="rs-step" data-i="3"><div class="rs-num anton" style="background-image:url(/photography/hg-14.jpg);background-position:50% 38%">04</div><div class="rs-body"><div class="rs-meta"><span class="rs-when">Week 3</span><span class="rs-cnt">04 / 06</span></div><div class="rs-main"><h3 class="rs-t anton">Shortlist i.p.v. cv-stapel</h3><p class="rs-p">Geen stapel om zelf uit te pluizen: 3 tot 5 geselecteerde kandidaten die we allemaal hebben gesproken en die aan alle eisen van je vacature voldoen, met onderbouwing waarom. Bewust een kleine groep, zodat jij weinig tijd kwijt bent.</p></div></div></div><div class="rs-step" data-i="4"><div class="rs-num anton" style="background-image:url(/photography/hg-19.jpg);background-position:50% 50%">05</div><div class="rs-body"><div class="rs-meta"><span class="rs-when">Na shortlist</span><span class="rs-cnt">05 / 06</span></div><div class="rs-main"><h3 class="rs-t anton">Gesprekken &amp; match</h3><p class="rs-p">Jullie plannen zelf de gesprekken met de kandidaten uit de shortlist en kiezen wie het beste past. Zit er geen goede bij, dan zoeken we verder.</p></div></div></div><div class="rs-step" data-i="5"><div class="rs-num anton" style="background-image:url(/photography/hg-04.jpg);background-position:50% 30%">06</div><div class="rs-body"><div class="rs-meta"><span class="rs-when">Doorlopend</span><span class="rs-cnt">06 / 06</span></div><div class="rs-main"><h3 class="rs-t anton">Nazorg &amp; retentie</h3><p class="rs-p">We blijven contact houden om te checken of de match werkt.</p></div></div></div></div>
-    <div class="rs-rail"><button type="button" class="rs-dot on" data-go="0" aria-label="Stap 01"><i>01</i><span>Intake &amp; briefing</span></button><button type="button" class="rs-dot" data-go="1" aria-label="Stap 02"><i>02</i><span>Sourcing, binnen en buiten de community</span></button><button type="button" class="rs-dot" data-go="2" aria-label="Stap 03"><i>03</i><span>Voorselectie &amp; check</span></button><button type="button" class="rs-dot" data-go="3" aria-label="Stap 04"><i>04</i><span>Shortlist i.p.v. cv-stapel</span></button><button type="button" class="rs-dot" data-go="4" aria-label="Stap 05"><i>05</i><span>Gesprekken &amp; match</span></button><button type="button" class="rs-dot" data-go="5" aria-label="Stap 06"><i>06</i><span>Nazorg &amp; retentie</span></button></div>
-  </div>
-</section>
-
-<!-- 5 PROFILES: tap/hover reveal tiles -->
-<section class="k-sec k-lav" id="profielen" style="scroll-margin-top:70px">
-  <div class="k-wrap">
-    <div class="k-head" data-reveal data-wide>
-      <h2 class="k-h2">GEDREVEN TALENT, GESELECTEERD OP KWALITEIT EN CULTUUR.</h2>
-      <p class="k-lead" data-words>We sourcen voornamelijk wo- en hbo-studenten en jonge professionals: ambitieus, snel zelfstandig en gewend om te presteren naast hun studie. Die gedrevenheid zie je niet alleen terug in een bestuursjaar of torenhoge cijfers, maar net zo goed in doorzettingsvermogen, ondernemerschap of hoe iemand zich op eigen kracht heeft ontwikkeld. We matchen niet alleen op skills, maar vooral op cultuurfit, zodat wie we voorstellen ook echt past.</p>
+    <div class="ks" data-reveal>
+      <div class="ks-m">
+        <h3 class="k-h3">Per plaatsing</h3>
+        <ul class="k-list"><li>Eén tarief, alleen bij een succesvolle plaatsing</li><li>Geen doorlopende verplichting of vast contract</li><li>Ideaal voor een concrete, eenmalige vacature</li></ul>
+        <a class="k-btn" href="#aanvraag">Vraag naar het per-plaatsing tarief</a>
+      </div>
+      <a class="ks-l" href="/companies/partnerships"><b>Vaker werven?</b><span>Als partner krijg je bijvoorbeeld een gunstiger tarief, naadloze vervanging zodra een werkstudent stopt en binnen 30 dagen versterking.</span><i>Bekijk partnerships</i></a>
+      <a class="ks-l" href="/companies#kiezen"><b>Welke rol heb je nodig?</b><span>Bekijk wat een werkstudent, stagiair of starter kost en wanneer je voor wie kiest.</span><i>Bekijk de calculator en checklist</i></a>
     </div>
-    
-    <p class="rs-anon-note" data-reveal><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3Z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg>Geanonimiseerde profielen van talent dat we hebben geplaatst, als voorbeeld van wie we voorstellen.</p>
-    <div class="rs-prof"><button type="button" class="rs-pt" aria-expanded="false"><span class="av" aria-hidden="true"><svg viewBox="0 0 120 72"><circle cx="60" cy="26" r="15"/><path d="M26 72c2-18 16-26 34-26s32 8 34 26Z"/></svg><em>Geanonimiseerd profiel</em></span><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l6 4V6L7 10H3Z"/><path d="M17 9.5c1 .8 1 4.2 0 5M20 7c2 2 2 8 0 10"/></svg></span><span class="fd anton">Marketing</span></span><span class="bk"><span class="edu">UvA, MSc Communication Science</span><span class="sk"><i>Adobe</i><i>Canva</i><i>Meta Ads</i></span><span class="tr">Creatief, zelfstandig, sterk in executie.</span></span></button><button type="button" class="rs-pt" aria-expanded="false"><span class="av" aria-hidden="true"><svg viewBox="0 0 120 72"><circle cx="60" cy="26" r="15"/><path d="M26 72c2-18 16-26 34-26s32 8 34 26Z"/></svg><em>Geanonimiseerd profiel</em></span><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 19h16"/><path d="M7 19v-6M12 19V7M17 19v-9"/></svg></span><span class="fd anton">Finance</span></span><span class="bk"><span class="edu">EUR, BSc Economics, Finance &amp; Investments</span><span class="sk"><i>Excel macro's</i><i>Power Query</i></span><span class="tr">Nauwkeurig, gestructureerd, betrouwbaar.</span></span></button><button type="button" class="rs-pt" aria-expanded="false"><span class="av" aria-hidden="true"><svg viewBox="0 0 120 72"><circle cx="60" cy="26" r="15"/><path d="M26 72c2-18 16-26 34-26s32 8 34 26Z"/></svg><em>Geanonimiseerd profiel</em></span><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M7 20h10"/><path d="M12 5 5 8l3.2 6.2a4 4 0 0 0 7.6 0L19 8l-7-3Z"/></svg></span><span class="fd anton">Legal</span></span><span class="bk"><span class="edu">VU, LLM Regulation &amp; Governance</span><span class="sk"><i>Beleidsanalyse</i><i>Research</i></span><span class="tr">Analytisch, zorgvuldig, maakt complexe materie toegankelijk.</span></span></button><button type="button" class="rs-pt" aria-expanded="false"><span class="av" aria-hidden="true"><svg viewBox="0 0 120 72"><circle cx="60" cy="26" r="15"/><path d="M26 72c2-18 16-26 34-26s32 8 34 26Z"/></svg><em>Geanonimiseerd profiel</em></span><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="8" y="8" width="8" height="8" rx="1.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></span><span class="fd anton">Data &amp; AI</span></span><span class="bk"><span class="edu">UU, BSc Artificial Intelligence</span><span class="sk"><i>Python</i><i>APIs</i><i>Automatisering</i></span><span class="tr">Pragmatisch, analytisch, scherp in het spotten van bottlenecks.</span></span></button><button type="button" class="rs-pt" aria-expanded="false"><span class="av" aria-hidden="true"><svg viewBox="0 0 120 72"><circle cx="60" cy="26" r="15"/><path d="M26 72c2-18 16-26 34-26s32 8 34 26Z"/></svg><em>Geanonimiseerd profiel</em></span><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l5-4 5 4v11M13 21v-6h3v6"/><path d="M15 6l3-3 3 3M18 3v6"/></svg></span><span class="fd anton">Business development</span></span><span class="bk"><span class="edu">UvA, BSc International Business</span><span class="sk"><i>Klantcontact</i><i>Outbound</i></span><span class="tr">Commercieel gedreven, sociaal, doorzettend.</span></span></button><button type="button" class="rs-pt" aria-expanded="false"><span class="av" aria-hidden="true"><svg viewBox="0 0 120 72"><circle cx="60" cy="26" r="15"/><path d="M26 72c2-18 16-26 34-26s32 8 34 26Z"/></svg><em>Geanonimiseerd profiel</em></span><span class="fr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2M6.3 6.3l1.4 1.4M16.3 16.3l1.4 1.4M17.7 6.3l-1.4 1.4M7.7 16.3l-1.4 1.4"/></svg></span><span class="fd anton">Business support</span></span><span class="bk"><span class="edu">EUR, MSc Strategic Management</span><span class="sk"><i>Operations &amp; planning</i></span><span class="tr">Vindingrijk, flexibel, pakt eigenaarschap.</span></span></button></div>
   </div>
 </section>
 
-<!-- 3 CASES: split selector -->
-<section class="k-sec k-white" id="cases">
-  <div class="k-wrap">
+<!-- FAQ -->
+<section class="k-sec k-beige">
+  <div class="k-wrap fq">
     <div class="k-head" data-reveal>
-      <h2 class="k-h2">MATCHES DIE WERKEN, VAN SCALE-UP TOT CORPORATE.</h2>
+      <h2 class="k-h2">VEELGESTELDE VRAGEN</h2>
     </div>
-    <div class="rs-cases">
-      <div class="rs-cl" role="tablist"><button type="button" class="rs-cb on" data-c="0"><span class="lg"><img src="/logos/hotelplanner.png" alt="HotelPlanner"></span><span class="nm"><b>HotelPlanner</b></span></button><button type="button" class="rs-cb" data-c="1"><span class="lg"><img src="/logos/enerzien.png" alt="Enerzien"></span><span class="nm"><b>Enerzien</b></span></button><button type="button" class="rs-cb" data-c="2"><span class="lg"><img src="/logos/joulz.svg" alt="Joulz"></span><span class="nm"><b>Joulz</b></span></button><button type="button" class="rs-cb" data-c="3"><span class="lg"><img src="/logos/structural-collective.png" alt="Structural Collective"></span><span class="nm"><b>Structural Collective</b></span></button><button type="button" class="rs-cb" data-c="4"><span class="lg"><img src="/logos/the-longevity-store.svg" alt="The Longevity Store"></span><span class="nm"><b>The Longevity Store</b></span></button></div>
-      <div class="rs-cpanels"><div class="rs-cp on" data-p="0"><div class="ph"><img src="/photography/case-traveltech.jpg" alt="HotelPlanner" loading="lazy"></div><div class="in"><div class="se">Internationale travel-tech scale-up</div><h3 class="rs-ct anton">HotelPlanner</h3><div class="mt">6 plaatsingen Business Development</div><p class="tx">Stagiairs die meedraaien in het commerciële team, 24-40 uur per week.</p><ul><li>Leads identificeren en kwalificeren via deskresearch</li><li>Cold outreach via telefoon en e-mail</li><li>CRM-beheer en opvolging van de pipeline</li></ul><p class="oc">→ Inmiddels zes plaatsingen. Meerdere stagiairs kwamen na hun stage fulltime in dienst.</p></div></div><div class="rs-cp" data-p="1"><div class="ph"><img src="/photography/case-terra.jpg" alt="Enerzien" loading="lazy"></div><div class="in"><div class="se">Advies &amp; engineering voor smart energy systems</div><h3 class="rs-ct anton">Enerzien</h3><div class="mt">Werkstudent Marketing &amp; Communicatie</div><p class="tx">16-24 uur per week, 6+ maanden, verantwoordelijk voor de marketing- en contentstrategie.</p><ul><li>Marketing- en contentstrategie ontwikkelen en uitvoeren</li><li>Copy schrijven voor LinkedIn, website en externe communicatie</li><li>Leadgeneratie ondersteunen, afgestemd op het salesproces</li></ul><p class="oc">→ Koos bewust voor een werkstudent in plaats van een klassieke stagiair. Nog steeds aan boord.</p></div></div><div class="rs-cp" data-p="2"><div class="ph"><img src="/photography/case-finance.jpg" alt="Joulz" loading="lazy"></div><div class="in"><div class="se">Energie &amp; infrastructuur</div><h3 class="rs-ct anton">Joulz</h3><div class="mt">3 werkstudenten Finance</div><p class="tx">16-24 uur per week, 12+ maanden, in de financiële operatie van het bedrijf.</p><ul><li>Facturatie en debiteurenbeheer verwerken en opvolgen (O2C)</li><li>Inkoopfacturen verwerken en bankreconciliatie ondersteunen (P2P)</li><li>Facturen matchen aan orders en afwijkingen signaleren</li></ul><p class="oc">→ Drie betrokken werkstudenten die blijven. De kwaliteit en continuïteit die eerder ontbrak.</p></div></div><div class="rs-cp" data-p="3"><div class="ph"><img class="flip" src="/photography/companies-band.jpg" alt="Structural Collective" loading="lazy"></div><div class="in"><div class="se">Onderzoek &amp; advies, duurzaamheid en impact</div><h3 class="rs-ct anton">Structural Collective</h3><div class="mt">Werkstudent Communicatie</div><p class="tx">16 uur per week, 6 maanden, verantwoordelijk voor communicatie richting buiten.</p><ul><li>Onderzoeksresultaten vertalen naar toegankelijke content en copy</li><li>Persberichten, LinkedIn-posts en websitecontent schrijven</li><li>Rapportages en publicaties ondersteunen</li></ul><p class="oc">→ Senior consultants structureel ontlast om zich op inhoudelijk werk te richten.</p></div></div><div class="rs-cp" data-p="4"><div class="ph"><img src="/photography/case-longevity-store.jpg" alt="The Longevity Store" loading="lazy"></div><div class="in"><div class="se">E-commerce, longevity en supplementen</div><h3 class="rs-ct anton">The Longevity Store</h3><div class="mt">2 plaatsingen Founder's Associate</div><p class="tx">40 uur per week, 6 maanden, direct samenwerkend met de founders.</p><ul><li>AI-tools implementeren in interne processen en workflows</li><li>Terugkerende taken automatiseren, processen optimaliseren</li><li>Meedenken met de founders over strategische vraagstukken</li></ul><p class="oc">→ Twee plaatsingen, waarvan er één binnen 3 maanden een vast aanbod kreeg.</p></div></div></div>
+    <div class="k-acc" data-reveal>
+      <details><summary>Zijn jullie een uitzendbureau?</summary><p>Nee. Wij zenden niet uit en detacheren niet. Je talent komt rechtstreeks bij jou in dienst: je sluit zelf het contract en het talent staat bij jou op de payroll. Wij zijn geen partij in dat contract.</p></details>
+      <details><summary>Hoe snel kan ik kandidaten verwachten?</summary><p>Dat verschilt per rol, maar na de intake nemen we actief in en buiten onze community door om kandidaten te vinden. Richting week 3 ontvang je meestal een voorgeselecteerde shortlist.</p></details>
+      <details><summary>Wat als er geen goede match tussen zit?</summary><p>Dan zoeken we door tot die er wel is. Je betaalt alleen bij een succesvolle plaatsing.</p></details>
+      <details><summary>Hoe zorgt VOIDS voor een goede match tussen talent en bedrijf?</summary><p>Onze expertise zit in matchen op drijfveren, werkstijl en cultuurfit, niet alleen op cv. Vaardigheden zijn te leren waar talent aanwezig is, maar een match met de bedrijfscultuur is essentieel voor een succesvolle samenwerking.</p></details>
+      <details><summary>In welke regio's is VOIDS actief?</summary><p>We zijn gevestigd in Amsterdam. Het merendeel van de bedrijven en het talent in onze community zit in de Randstad, maar samenwerken op afstand is net zo goed mogelijk.</p></details>
     </div>
-      <div class="rs-marq" aria-label="Bedrijven waar we mee werkten"><div class="rs-mrow l"><div class="rs-mtrack"><span class="lt"><img src="/logos/hotelplanner.png" alt="HotelPlanner" loading="lazy"></span><span class="lt"><img src="/logos/enerzien.png" alt="Enerzien" loading="lazy"></span><span class="lt"><img src="/logos/joulz.svg" alt="Joulz" loading="lazy"></span><span class="lt"><img src="/logos/structural-collective.png" alt="Structural Collective" loading="lazy"></span><span class="lt"><img src="/logos/the-longevity-store.svg" alt="The Longevity Store" loading="lazy"></span><span class="lt"><img src="/logos/hubby.svg" alt="Hubby" loading="lazy"></span><span class="lt"><img src="/logos/van-oort-van-oort.png" alt="Van Oort &amp; Van Oort" loading="lazy"></span><span class="lt"><img src="/logos/de-kiesmannen.svg" alt="De Kiesmannen" loading="lazy"></span><span class="lt"><img src="/logos/relive.svg" alt="Relive" loading="lazy"></span><span class="lt"><img src="/logos/writify.png" alt="Writify" loading="lazy"></span><span class="lt"><img src="/logos/onestone.png" alt="Onestone" loading="lazy"></span><span class="lt"><img src="/logos/mg.svg" alt="M&amp;G" loading="lazy"></span><span class="lt"><img src="/logos/dropp.png" alt="Dropp" loading="lazy"></span><span class="lt"><img src="/logos/mila-health.png" alt="Mila Health" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/hotelplanner.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/enerzien.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/joulz.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/structural-collective.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/the-longevity-store.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/hubby.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/van-oort-van-oort.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/de-kiesmannen.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/relive.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/writify.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/onestone.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/mg.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/dropp.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/mila-health.png" alt="" loading="lazy"></span></div></div><div class="rs-mrow r"><div class="rs-mtrack"><span class="lt"><img src="/logos/meute.svg" alt="Meute" loading="lazy"></span><span class="lt"><img src="/logos/wepartynow.svg" alt="WePartyNow" loading="lazy"></span><span class="lt"><img src="/logos/stuwr.svg" alt="Stuwr" loading="lazy"></span><span class="lt"><img src="/logos/cribconnects.jpg" alt="CribConnects" loading="lazy"></span><span class="lt"><img src="/logos/de-huismeesters.png" alt="De Huismeesters" loading="lazy"></span><span class="lt"><img src="/logos/go-delphi.png" alt="Go Delphi" loading="lazy"></span><span class="lt"><img src="/logos/masterjecijfers.png" alt="#MasterJeCijfers" loading="lazy"></span><span class="lt"><img src="/logos/monsterscore.png" alt="Monsterscore" loading="lazy"></span><span class="lt"><img src="/logos/house-of-inclusion.svg" alt="House of Inclusion" loading="lazy"></span><span class="lt"><img src="/logos/the-cirqle.png" alt="The Cirqle" loading="lazy"></span><span class="lt"><img src="/logos/check-and-charge.svg" alt="Check and Charge" loading="lazy"></span><span class="lt"><img src="/logos/bit.svg" alt="Bit" loading="lazy"></span><span class="lt"><img src="/logos/green-team.png" alt="Green Team" loading="lazy"></span><span class="lt"><img src="/logos/doing-goods.svg" alt="Doing Goods" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/meute.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/wepartynow.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/stuwr.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/cribconnects.jpg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/de-huismeesters.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/go-delphi.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/masterjecijfers.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/monsterscore.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/house-of-inclusion.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/the-cirqle.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/check-and-charge.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/bit.svg" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/green-team.png" alt="" loading="lazy"></span><span class="lt" aria-hidden="true"><img src="/logos/doing-goods.svg" alt="" loading="lazy"></span></div></div></div>
+    <div class="rs-act"><a class="rs-more" href="/faq">Alle veelgestelde vragen <span aria-hidden="true">&rarr;</span></a></div>
   </div>
 </section>
 
-<!-- 4 TESTIMONIAL -->
-<section class="k-sec k-beige rs-quote-sec" style="padding:72px 0">
-  <div class="k-wrap">
-    <div class="k-rev wide" data-reveal>
-      <div class="rv-ph"><img src="/testimonials/noortje-jonk.jpg" alt="Noortje Jonk" loading="lazy"></div>
-      <div>
-        <blockquote>
-          <p>“We zochten een vrij specifiek profiel voor onze werkstudent: iemand met zowel theoretische als praktische kennis van marketing, en affiniteit met de energietransitie, met name netcongestie-oplossingen.</p>
-          <p>VOIDS vond op korte termijn vier kandidaten voor ons, en na onze eigen gesprekken <mark>vonden we een uitstekende match.</mark> Complimenten aan VOIDS voor hun professionaliteit en betrokkenheid.”</p>
-        </blockquote>
-        <div class="rv-who"><b>Noortje Jonk</b><span>Commercial Manager bij Enerzien</span></div>
-        <a class="k-btn" href="https://share.google/Ki4rN5ZbP3TjyTBCI" target="_blank" rel="noopener">Lees de andere reviews →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 6 HOW WE WORK TOGETHER: toggle -->
-<section class="k-sec k-white">
-  <div class="k-wrap">
-    <div class="k-head" data-reveal>
-      <h2 class="k-h2">ZO WERKEN WE SAMEN.</h2>
-    </div>
-    
-    <div class="rs-toggle"><button type="button" class="on" data-o="0">Per plaatsing</button><button type="button" class="" data-o="1">Vaker werven?</button></div>
-    <div class="rs-ops"><div class="rs-op on" data-p="0"><div class="big anton">Per plaatsing</div><span class="k-badge">Eenmalig</span><ul class="k-list"><li>Eén tarief, alleen bij een succesvolle plaatsing</li><li>Geen doorlopende verplichting of vast contract</li><li>Ideaal voor een concrete, eenmalige vacature</li></ul><div class="ft"><a class="k-btn blue" href="#aanvraag">Vraag naar het per-plaatsing tarief</a></div></div><div class="rs-op" data-p="1"><div class="big anton">Vaker werven?</div><span class="k-badge">Via een partnership</span><p class="rs-vl">Voorbeelden van voordelen als partner:</p><ul class="k-list"><li>Gunstiger tarief bij doorlopend werven</li><li>Naadloze vervanging zodra een werkstudent stopt</li><li>Binnen 30 dagen versterking uit onze community van 5.000+ studenten</li></ul><div class="ft"><a class="k-btn" href="/companies/partnerships">Bekijk partnerships</a><p class="rs-pn">Een partnership is maatwerk en alles is bespreekbaar. Het kan ook alleen over zichtbaarheid gaan, bijvoorbeeld employer branding of inhouse dagen.</p></div></div></div>
-  </div>
-</section>
-
-<!-- 7 CALC NOTE -->
-<section class="k-sec tight k-beige">
-  <div class="k-wrap">
-    <div class="r-note2" data-reveal>
-      <div class="rn-l"><span class="k-eyebrow">Calculator &amp; checklist</span><p>Benieuwd wat een werkstudent, stagiair of starter kost, en wanneer je voor welke kiest?</p></div>
-      <div class="rn-chips" aria-hidden="true"><span class="k-badge">Werkstudent</span><span class="k-badge">Stagiair</span><span class="k-badge">Starter</span></div>
-      <a class="k-btn" href="/companies">Bekijk de calculator en checklist &rarr;</a>
-    </div>
-  </div>
-</section>
-
-<!-- service menu -->
-<section class="k-sec k-lav">
-  <div class="k-wrap">
-    <div class="k-head">
-      <span class="k-eyebrow" data-reveal>Onze diensten</span>
-      <h2 class="k-h2 sv-h2" data-reveal data-delay="60">Wat heb je nodig?</h2>
-      <p class="k-lead" data-reveal data-delay="120">Elke dienst kun je los afnemen. Plaats of werf je vaker? Dan loont een partnership.</p>
-    </div>
-    <div class="sv-menu">
-      <div class="k-tile white" data-reveal>
-        <h3 class="k-h3">Adverteren</h3>
-        <p class="k-p"><b>Je hebt een vacature.</b> Wij zetten hem bij studenten en starters, via de community en het jobboard.</p>
-        <div class="k-tile-foot"><a class="sv-go" href="/companies/community-jobboard">Vacatures adverteren →</a></div>
-      </div>
-      <div class="k-tile purple" data-reveal data-delay="80">
-        <h3 class="k-h3">Werving &amp; selectie</h3>
-        <p class="k-p"><b>Je zoekt de juiste persoon.</b> Wij sourcen, selecteren en matchen. Jij kiest.</p>
-        <div class="k-tile-foot"><span class="sv-here">Je bent hier</span></div>
-      </div>
-      <div class="k-tile white" data-reveal data-delay="160">
-        <h3 class="k-h3">Partnerships</h3>
-        <p class="k-p"><b>Je wilt dat studenten je kennen.</b> Je kiest wat bij je past: zichtbaarheid, doorlopend vacatures plaatsen of doorlopend werven, met een gunstiger tarief.</p>
-        <div class="k-tile-foot"><a class="sv-go" href="/companies/partnerships">Meer over partnerships →</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 8 FINAL CTA -->
-<section class="k-sec k-white k-blogrow">
+<!-- ARTIKELEN -->
+<section class="k-sec tight k-white k-blogrow">
   <div class="k-wrap">
     <div class="k-head" data-reveal><h2 class="k-h2" style="margin-top:0">ZO WERKEN WE ACHTER DE SCHERMEN.</h2></div>
-    <div class="br-grid">
+    <div class="br-grid sm">
       <a class="br-card" href="/blog/vacaturetekst-die-junior-talent-aanspreekt" data-reveal data-delay="0"><div class="br-ph"><img src="/photography/hg-09.jpg" alt="" style="object-position:50% 62%" loading="lazy"></div><div class="br-tx"><span class="br-m">6 min</span><h3>Zo schrijf je een vacaturetekst die junior talent echt aanspreekt</h3><span class="br-go">Lees het artikel →</span></div></a>
       <a class="br-card" href="/blog/gen-z-matcht-op-karakter" data-reveal data-delay="100"><div class="br-ph"><img src="/photography/mariselle-4.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div><div class="br-tx"><span class="br-m">6 min</span><h3>Waarom Gen Z op karakter matcht, niet op functietitel</h3><span class="br-go">Lees het artikel →</span></div></a>
       <a class="br-card" href="/blog/wanneer-is-het-tijd-voor-een-tweede-werkstudent" data-reveal data-delay="200"><div class="br-ph"><img src="/photography/hg-03.jpg" alt="" style="object-position:50% 40%" loading="lazy"></div><div class="br-tx"><span class="br-m">5 min</span><h3>Wanneer is het tijd voor een tweede werkstudent?</h3><span class="br-go">Lees het artikel →</span></div></a>
@@ -726,24 +773,19 @@
   </div>
 </section>
 
+<!-- andere diensten -->
+<section class="k-beige od">
+  <div class="k-wrap"><p><b>Zoek je iets anders?</b> <a href="/companies/community-jobboard">Vacatures adverteren →</a> <a href="/companies/partnerships">Meer over partnerships →</a></p></div>
+</section>
+
 <script>
 (function(){
-  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var proc=document.getElementById('proces'),steps=[].slice.call(proc.querySelectorAll('.rs-step')),dots=[].slice.call(proc.querySelectorAll('.rs-dot'));
-  dots.forEach(function(d,k){var w=steps[k]&&steps[k].querySelector('.rs-when');if(w&&!d.querySelector('small')){var sm=document.createElement('small');sm.textContent=w.textContent;d.querySelector('span').appendChild(sm)}});
-  function setStep(i){steps.forEach(function(el,k){el.classList.toggle('on',k===i);el.classList.toggle('past',k<i)});dots.forEach(function(d,k){d.classList.toggle('on',k===i);d.classList.toggle('past',k<i)});var rl=proc.querySelector('.rs-rail');if(rl)rl.style.setProperty('--tp',(i/Math.max(1,steps.length-1)).toFixed(3))}
-  function onScroll(){if(reduce||innerWidth<=860)return;var hh=document.querySelector('header')?document.querySelector('header').offsetHeight:56;var r=proc.getBoundingClientRect(),h=proc.offsetHeight-document.querySelector('.rs-pin').offsetHeight,p=Math.max(0,Math.min(0.999,(hh-r.top)/h));setStep(Math.min(steps.length-1,Math.floor(p*steps.length)))}
-  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
-  dots.forEach(function(d){d.addEventListener('click',function(){var i=+d.getAttribute('data-go');var hh=document.querySelector('header').offsetHeight;var h=proc.offsetHeight-document.querySelector('.rs-pin').offsetHeight;scrollTo({top:proc.offsetTop+h*(i+.5)/steps.length,behavior:'smooth'})})});
   var cb=[].slice.call(document.querySelectorAll('.rs-cb')),cp=[].slice.call(document.querySelectorAll('.rs-cp'));
   cb.forEach(function(b){b.addEventListener('click',function(){var i=b.getAttribute('data-c');cb.forEach(function(x){x.classList.toggle('on',x===b)});cp.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-p')===i)})})});
-  [].slice.call(document.querySelectorAll('.rs-pt')).forEach(function(t){t.addEventListener('click',function(){var o=t.classList.toggle('open');t.setAttribute('aria-expanded',o)})});
-  var ob=[].slice.call(document.querySelectorAll('.rs-toggle button')),op=[].slice.call(document.querySelectorAll('.rs-op'));
-  ob.forEach(function(b){b.addEventListener('click',function(){var i=b.getAttribute('data-o');ob.forEach(function(x){x.classList.toggle('on',x===b)});op.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-p')===i)})})});
 })();
 </script>
 <!--k-footer--><footer class="k-footer"><div class="k-wrap"><div><a class="k-logo" href="/" style="padding:0"><img src="/logo.svg" alt="VOIDS" style="height:24px;filter:brightness(0) invert(1)"></a><p>Wij verbinden hoogopgeleid talent aan ambitieuze organisaties.</p></div><div><h4>Menu</h4><a href="/talent">Talent</a><a href="/companies">Bedrijven</a><a href="/impact">Impact</a><a href="/about">Over ons</a><a href="/blog">Blog</a><a href="/jobboard">Jobs</a></div><div><h4>Meer</h4><a href="/faq">FAQ</a><a href="/terms">Voorwaarden</a><a href="/privacy">Privacy</a></div><div><h4>Blijf op de hoogte</h4><a href="https://linktr.ee/voidscommunity" target="_blank" rel="noopener" style="padding:0">Vacaturemeldingen en community-updates via WhatsApp</a><a href="https://linktr.ee/voidsagency" target="_blank" rel="noopener" style="padding:0;margin-top:8px">Vacatures van deze week &rarr;</a><div class="k-soc"><a href="https://www.linkedin.com/company/voidsagency" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/voids_agency/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@voidstalentagency" target="_blank" rel="noopener">TikTok</a></div></div><div class="k-base"><span>© 2026 VOIDS.agency, Amsterdam</span><span>contact@voids.agency</span></div></div></footer><!--/k-footer-->
-<script src="/site/kit.js?v=9e53dbb5"></script>
+<script src="/site/kit.js?v=f2865642"></script>
 <script>
 (function(){
   var tb=[].slice.call(document.querySelectorAll('.rm-tabs button')),pn=[].slice.call(document.querySelectorAll('.rm-panel'));
