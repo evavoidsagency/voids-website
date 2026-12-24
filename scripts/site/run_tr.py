@@ -28,7 +28,7 @@ def relink(s):
         ('5,000+ studenten krijgen nieuwe vacatures direct in WhatsApp.','5,000+ students get new vacancies straight in WhatsApp.'),
         ('5.000+ studenten krijgen nieuwe vacatures direct in WhatsApp.','5,000+ students get new vacancies straight in WhatsApp.')):
         s=s.replace(a,b)
-    for a,b in (("toLocaleString('nl-NL')","toLocaleString('en-US')"),('€ 1.732','€ 1,732'),('€ 2.078','€ 2,078'),('€ 14,99','€ 14.99'),("o.textContent=h+'u'","o.textContent=h+'h'"),(">20u<",">20h<")):
+    for a,b in (("toLocaleString('nl-NL')","toLocaleString('en-US')"),('€ 1.819','€ 1,819'),('€ 2.078','€ 2,078'),('€ 15,29','€ 15.29'),('&euro; 15,29','&euro; 15.29'),("o.textContent=h+'u'","o.textContent=h+'h'"),(">20u<",">20h<")):
         s=s.replace(a,b)
     return s
 def fix_words(h):

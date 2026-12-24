@@ -142,5 +142,5 @@ export const t = {
     nl: "Vacaturemeldingen & community-updates.",
     en: "Job alerts & community updates.",
   },
-  footerCopyright: { nl: "© 2026 VOIDS.agency, Amsterdam", en: "© 2026 VOIDS.agency, Amsterdam" },
+  footerCopyright: { nl: `© ${new Date().getFullYear()} VOIDS.agency, Amsterdam`, en: `© ${new Date().getFullYear()} VOIDS.agency, Amsterdam` },
 } satisfies Record<string, { nl: string; en: string }>;

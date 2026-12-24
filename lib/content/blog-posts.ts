@@ -66,7 +66,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "4 min", en: "4 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Wat is een werkstudent? Contract, uren en salaris",
       en: "What is a working student? Contract, hours and pay",
@@ -99,11 +99,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Ik heb een nulurencontract. Heb ik recht op vakantiedagen en vakantiegeld? (vakantie-uren: 4 keer de uren per week, vakantiegeld minimaal 8%)",
@@ -175,7 +175,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Heeft een werkstudent recht op het minimumloon?",
-          p: "Ja, net als ieder ander. Per 1 juli 2026 is dat € 14,99 bruto per uur vanaf 21 jaar; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [2]. Dat je nog studeert verandert niets aan wat een werkgever verplicht is te betalen. De bedragen veranderen per 1 januari en 1 juli, dus kijk altijd even in de actuele tabel.",
+          p: "Ja, net als ieder ander. Per 1 januari 2027 is dat € 15,29 bruto per uur vanaf 21 jaar; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [2]. Dat je nog studeert verandert niets aan wat een werkgever verplicht is te betalen. De bedragen veranderen per 1 januari en 1 juli, dus kijk altijd even in de actuele tabel.",
         },
         {
           h2: "Werkstudent, stagiair of bijbaan: wat is het verschil?",
@@ -223,7 +223,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Does a working student get the minimum wage?",
-          p: "Yes, just like everyone else. As of 1 July 2026 that's € 14.99 gross per hour from age 21; ages 15 to 20 have lower youth minimum wages by age [2]. Still being enrolled changes nothing about what an employer has to pay. The amounts change on 1 January and 1 July, so check the current table.",
+          p: "Yes, just like everyone else. As of 1 January 2027 that's € 15.29 gross per hour from age 21; ages 15 to 20 have lower youth minimum wages by age [2]. Still being enrolled changes nothing about what an employer has to pay. The amounts change on 1 January and 1 July, so check the current table.",
         },
         {
           h2: "Working student, intern or side job: what's the difference?",
@@ -329,7 +329,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Voor bedrijven: werkstudenten, cases en werkwijze",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies",
+        url: "https://www.voids.agency/companies",
         accessed: "2026-10-11",
       },
       {
@@ -448,7 +448,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Junior talent vasthouden: bouwstenen voor werkgevers",
       en: "Retaining junior talent: building blocks for employers",
@@ -481,11 +481,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werk: Jaarrapport Landelijke Jeugdmonitor 2025",
@@ -504,13 +504,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Voor bedrijven: werkstudenten, cases en werkwijze",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies",
+        url: "https://www.voids.agency/companies",
         accessed: "2026-10-11",
       },
       {
@@ -619,14 +619,14 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Eerlijk uurtarief werkstudent: zo bepaal je het",
       en: "Fair hourly rate for a working student: how to set it",
     },
     metaDescription: {
-      nl: "Wat is een eerlijk uurtarief voor een werkstudent? Minimumloon per 1 juli 2026 als ondergrens, daarna het werk als maatstaf. Met bronnen.",
-      en: "What is a fair hourly rate for a working student? The minimum wage as of 1 July 2026 as a floor, then the work as the yardstick. With sources.",
+      nl: "Wat is een eerlijk uurtarief voor een werkstudent? Minimumloon per 1 januari 2027 als ondergrens, daarna het werk als maatstaf. Met bronnen.",
+      en: "What is a fair hourly rate for a working student? The minimum wage as of 1 January 2027 as a floor, then the work as the yardstick. With sources.",
     },
     keywords: {
       nl: [
@@ -652,11 +652,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Richtlijn (EU) 2023/970 ter versterking van het beginsel van gelijke beloning (artikel 5)",
@@ -675,7 +675,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Impact: onze missie en ambitie",
         publisher: "VOIDS",
-        url: "https://voids.agency/impact",
+        url: "https://www.voids.agency/impact",
         accessed: "2026-10-11",
       },
       {
@@ -704,7 +704,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Begin bij het wettelijk minimumloon, niet erbij vandaan",
-          p: "Het minimumuurloon is een ondergrens: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen per leeftijd voor 15 tot en met 20 jaar [2]. Een tarief dat net boven het minimum blijft hangen omdat het “toch een werkstudent” is, is geen eerlijk tarief maar het wettelijk minimum met een ander label.",
+          p: "Het minimumuurloon is een ondergrens: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen per leeftijd voor 15 tot en met 20 jaar [2]. Een tarief dat net boven het minimum blijft hangen omdat het “toch een werkstudent” is, is geen eerlijk tarief maar het wettelijk minimum met een ander label.",
         },
         {
           h2: "Kijk naar het werk, niet naar de titel op het cv",
@@ -737,7 +737,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Start from the statutory minimum wage, not away from it",
-          p: "The minimum hourly wage is a floor: as of 1 July 2026 € 14.99 gross per hour from age 21, with lower amounts by age for 15 to 20 [2]. A rate that hovers just above the minimum because “it's just a working student” isn't a fair rate but the legal minimum with a different label.",
+          p: "The minimum hourly wage is a floor: as of 1 January 2027 € 15.29 gross per hour from age 21, with lower amounts by age for 15 to 20 [2]. A rate that hovers just above the minimum because “it's just a working student” isn't a fair rate but the legal minimum with a different label.",
         },
         {
           h2: "Look at the work, not the title on the CV",
@@ -808,7 +808,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
     ],
@@ -906,7 +906,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Betaald werken naast je studie: wat levert het op?",
       en: "Paid work alongside your studies: what does it bring?",
@@ -947,11 +947,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Scholieren voortgezet onderwijs werkten derde kwartaal 11 uur per week (met tabellen gebruikelijke arbeidsduur en top 3 beroepen)",
@@ -1104,13 +1104,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Voor bedrijven: werkstudenten, cases en werkwijze",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies",
+        url: "https://www.voids.agency/companies",
         accessed: "2026-10-11",
       },
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -1192,7 +1192,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Gen Z en karakter: waar letten jonge kandidaten op?",
       en: "Gen Z and character: what do young candidates want?",
@@ -1228,7 +1228,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
@@ -1297,7 +1297,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Why leaning less on CV signals can be fairer",
-          p: "CV signals such as a well-known internship are associated with access to opportunities, and that access is not equally distributed. An internship allowance, for example, is not mandatory by law: in March 2024, 42% of secondary vocational students received one, an estimated 75% of students at universities of applied sciences and 65% of research-university students with a compulsory internship [3]. In a report on graduates, CBS refers to a 2021 SER advice in which students whose parents did not study, students with a secondary vocational background, with a non-Western migration background and with a functional impairment experience barriers in or on the way to higher education [4]. Leaning less on signals that presuppose access gives more candidates a chance.",
+          p: "CV signals such as a well-known internship are associated with access to opportunities, and that access is not equally distributed. An internship allowance, for example, is not mandatory by law: in March 2024, 42% of secondary vocational students received one, an estimated 75% of students at universities of applied sciences and 65% of research-university students with a compulsory internship [3]. In a report on graduates, CBS refers to a 2021 SER advisory report in which students whose parents did not study, students with a secondary vocational background, with a non-Western migration background and with a functional impairment experience barriers in or on the way to higher education [4]. Leaning less on signals that presuppose access gives more candidates a chance.",
         },
         {
           h2: "Does this mean experience no longer counts?",
@@ -1323,7 +1323,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudentovereenkomst: wat moet erin staan?",
       en: "Working-student contract: what must it contain?",
@@ -1362,11 +1362,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Ik heb een nulurencontract. Heb ik recht op vakantiedagen en vakantiegeld? (vakantie-uren: 4 keer de uren per week, vakantiegeld minimaal 8%)",
@@ -1437,7 +1437,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Salaris en vergoedingen, zwart op wit",
-          p: "Het uurtarief en hoe en wanneer het wordt uitbetaald, horen in het contract te staan, net als bij elke andere arbeidsovereenkomst. Het salaris is minimaal het wettelijk minimumloon: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [3]. Een reiskostenvergoeding is wettelijk niet verplicht, tenzij een cao, het contract of een regeling dat voorschrijft [7]. Vraag er dus naar en laat het vastleggen.",
+          p: "Het uurtarief en hoe en wanneer het wordt uitbetaald, horen in het contract te staan, net als bij elke andere arbeidsovereenkomst. Het salaris is minimaal het wettelijk minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [3]. Een reiskostenvergoeding is wettelijk niet verplicht, tenzij een cao, het contract of een regeling dat voorschrijft [7]. Vraag er dus naar en laat het vastleggen.",
         },
         {
           h2: "Duur, proeftijd en opzegtermijn",
@@ -1477,7 +1477,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Pay and allowances, in writing",
-          p: "The hourly rate and how and when it's paid belong in the contract, just like in any other employment agreement. The salary is at least the statutory minimum wage: as of 1 July 2026 € 14.99 gross per hour from age 21 [3]. A travel allowance is not mandatory by law unless a collective agreement, the contract or a policy provides for it [7]. So ask about it and have it put in writing.",
+          p: "The hourly rate and how and when it's paid belong in the contract, just like in any other employment agreement. The salary is at least the statutory minimum wage: as of 1 January 2027 € 15.29 gross per hour from age 21 [3]. A travel allowance is not mandatory by law unless a collective agreement, the contract or a policy provides for it [7]. So ask about it and have it put in writing.",
         },
         {
           h2: "Duration, probation and notice period",
@@ -1518,7 +1518,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent in Duitsland en Nederland vergeleken",
       en: "Working students in Germany and the Netherlands compared",
@@ -1580,11 +1580,11 @@ export const BLOG_POSTS: BlogPost[] = [
     body: {
       nl: [
         {
-          p: "Het woord “Werkstudent” komt uit het Duits. In Duitsland is werken naast de studie gebruikelijk en heeft de Werkstudent een erkende status met een eigen regeling in de sociale verzekeringen: het Werkstudentenprivileg [1]. In de studentenenquête van het DZHW (peiljaar 2021) ging 63% van de studenten in Duitsland naast het studeren aan het werk [2]. Wat houdt die status in, en wat kun je er in Nederland mee?",
+          p: "Het woord “Werkstudent” komt uit het Duits. In Duitsland is werken naast de studie gebruikelijk en heeft de Werkstudent een erkende status met een eigen regeling in de sociale verzekeringen: het Werkstudentenprivileg [1]. In de studentenenquête van het DZHW (peiljaar 2021) werkte 63% van de studenten in Duitsland naast de studie [2]. Wat houdt die status in, en wat kun je er in Nederland mee?",
         },
         {
           h2: "Wat houdt het Werkstudentenprivileg in?",
-          p: "Volgens de Duitse wet (§ 6 lid 1 nr. 3 SGB V) zijn studenten van een hogeschool of universiteit die tijdens hun studie tegen loon werken, vrijgesteld van verplichte ziektekostenverzekering [3]. Volgens de Deutsche Rentenversicherung geldt de vrijstelling in de kranken-, pflege- en arbeitslosenversicherung als tijd en arbeidskracht van de student overwegend aan de studie worden besteed; daarvan wordt uitgegaan bij een werkweek van maximaal 20 uur, ongeacht het loon [1]. Bij meer dan 20 uur geldt de vrijstelling alleen als dat komt door werk in het weekend of 's avonds en 's nachts bij een contract van maximaal 26 weken. Werk dat alleen in de semestervakantie wordt gedaan is vrijgesteld [1].",
+          p: "Volgens de Duitse wet (§ 6 lid 1 nr. 3 SGB V) zijn studenten van een hogeschool of universiteit die tijdens hun studie tegen loon werken, vrijgesteld van verplichte ziektekostenverzekering [3]. Volgens de Deutsche Rentenversicherung geldt de vrijstelling in de ziektekosten-, verpleeg- en werkloosheidsverzekering als tijd en arbeidskracht van de student overwegend aan de studie worden besteed; daarvan wordt uitgegaan bij een werkweek van maximaal 20 uur, ongeacht het loon [1]. Bij meer dan 20 uur geldt de vrijstelling alleen als dat komt door werk in het weekend of 's avonds en 's nachts bij een contract van maximaal 26 weken. Werk dat alleen in de semestervakantie wordt gedaan is vrijgesteld [1].",
         },
         {
           h2: "Vaste uren, duidelijke verwachtingen",
@@ -1794,7 +1794,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "5 red flags bij een jobaanbod als student",
       en: "5 red flags in a job offer for students",
@@ -1827,11 +1827,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Wat staat er in een arbeidsovereenkomst?",
@@ -1859,7 +1859,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "1. “Ervaring” moet salaris vervangen",
-          p: "Probeert een bedrijf een laag of geen salaris goed te praten met “je krijgt er zoveel ervaring voor terug”? Vraag door. Doet iemand gewoon werk, dan is er een arbeidsovereenkomst en dus recht op minstens het minimumloon; alleen bij een echte stage, waar leren centraal staat, is dat anders [1]. Per 1 juli 2026 is het minimumloon € 14,99 bruto per uur vanaf 21 jaar [2]. Ervaring en een eerlijk salaris sluiten elkaar niet uit.",
+          p: "Probeert een bedrijf een laag of geen salaris goed te praten met “je krijgt er zoveel ervaring voor terug”? Vraag door. Doet iemand gewoon werk, dan is er een arbeidsovereenkomst en dus recht op minstens het minimumloon; alleen bij een echte stage, waar leren centraal staat, is dat anders [1]. Per 1 januari 2027 is het minimumloon € 15,29 bruto per uur vanaf 21 jaar [2]. Ervaring en een eerlijk salaris sluiten elkaar niet uit.",
         },
         {
           h2: "2. De taken blijven vaag, ook als je doorvraagt",
@@ -1888,7 +1888,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "1. “Experience” is meant to replace pay",
-          p: "Does a company try to justify low or no pay with “think of the experience you'll get”? Ask further. If someone does ordinary work, there's an employment contract and so a right to at least the minimum wage; only in a genuine internship, where learning is central, is that different [1]. As of 1 July 2026 the minimum wage is € 14.99 gross per hour from age 21 [2]. Experience and a fair salary aren't mutually exclusive.",
+          p: "Does a company try to justify low or no pay with “think of the experience you'll get”? Ask further. If someone does ordinary work, there's an employment contract and so a right to at least the minimum wage; only in a genuine internship, where learning is central, is that different [1]. As of 1 January 2027 the minimum wage is € 15.29 gross per hour from age 21 [2]. Experience and a fair salary aren't mutually exclusive.",
         },
         {
           h2: "2. The tasks stay vague, even when you ask",
@@ -1930,7 +1930,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Je eerste junior hire: waarom founders te lang wachten",
       en: "Your first junior hire: why founders wait too long",
@@ -1957,11 +1957,11 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     sources: [
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Burgerlijk Wetboek Boek 7, artikel 668a (ketenregeling), geldend per 1 juli 2026",
@@ -1973,7 +1973,7 @@ export const BLOG_POSTS: BlogPost[] = [
     body: {
       nl: [
         {
-          p: "Je kent het: een takenlijst die groter is dan de tijd om hem af te werken, en het gevoel dat het sneller is om iets zelf te doen dan het uit te leggen. Op korte termijn klopt dat. Maar op een gegeven moment, vaak als het bedrijf begint te groeien, wordt jijzelf de bottleneck.",
+          p: "Je kent het: een takenlijst die groter is dan de tijd om hem af te werken, en het gevoel dat het sneller is om iets zelf te doen dan het uit te leggen. Op korte termijn klopt dat. Maar op een gegeven moment, vaak als het bedrijf begint te groeien, word jij zelf de bottleneck.",
         },
         {
           h2: "Wanneer is een bedrijf klaar voor zijn eerste junior hire?",
@@ -1986,11 +1986,11 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "“Sneller zelf doen” is een valkuil met houdbaarheidsdatum",
-          p: "Op korte termijn is het waar: zelf iets doen kost minder tijd dan het uitleggen. Op de langere termijn blijft je tijd steken in werk dat een ander had kunnen overnemen, terwijl de uren die echt founder-uren waard zijn, zoals strategie, klanten en fondsenwerving, erbij inschieten.",
+          p: "Op korte termijn is het waar: zelf iets doen kost minder tijd dan het uitleggen. Op de langere termijn blijft je tijd steken in werk dat een ander had kunnen overnemen, terwijl de uren die echt founder-uren waard zijn, zoals strategie, klanten en financiering ophalen, erbij inschieten.",
         },
         {
           h2: "De angst is meestal groter dan het risico",
-          p: "Founders vragen zich bij een eerste junior hire vooral af of het te veel kost en of ze tijd hebben om iemand te begeleiden. Een werkstudent kan beide zorgen verkleinen. De totale loonkosten zijn lager dan bij een fulltime hire omdat je minder uren inkoopt, niet omdat het uurtarief lager is (het wettelijk minimumloon is per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [1]), en de rol kan meegroeien met de tijd die je hebt. Begeleiding kost wel tijd, en bij herhaald verlengen van een tijdelijk contract geldt de ketenregeling [2]. Je hebt niet meteen een volledig inwerktraject nodig: begin met één duidelijke taak en een kort wekelijks gesprek.",
+          p: "Founders vragen zich bij een eerste junior hire vooral af of het te veel kost en of ze tijd hebben om iemand te begeleiden. Een werkstudent kan beide zorgen verkleinen. De totale loonkosten zijn lager dan bij een fulltime hire omdat je minder uren inkoopt, niet omdat het uurtarief lager is (het wettelijk minimumloon is per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [1]), en de rol kan meegroeien met de tijd die je hebt. Begeleiding kost wel tijd, en bij herhaald verlengen van een tijdelijk contract geldt de ketenregeling [2]. Je hebt niet meteen een volledig inwerktraject nodig: begin met één duidelijke taak en een kort wekelijks gesprek.",
         },
         {
           h2: "Wachten kost meer dan het lijkt",
@@ -2028,7 +2028,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "The fear is usually bigger than the risk",
-          p: "Founders considering a first junior hire mainly wonder whether it costs too much and whether they have time to guide someone. A working student can reduce both worries. Total payroll cost is lower than for a full-time hire because you buy fewer hours, not because the hourly rate is lower (the statutory minimum wage is € 14.99 gross per hour from age 21 as of 1 July 2026 [1]), and the role can grow with the time you have. Guidance does take time, and the chain rule applies when you extend a fixed-term contract repeatedly [2]. You don't need a full onboarding programme straight away: start with one clear task and a short weekly check-in.",
+          p: "Founders considering a first junior hire mainly wonder whether it costs too much and whether they have time to guide someone. A working student can reduce both worries. Total payroll cost is lower than for a full-time hire because you buy fewer hours, not because the hourly rate is lower (the statutory minimum wage is € 15.29 gross per hour from age 21 as of 1 January 2027 [1]), and the role can grow with the time you have. Guidance does take time, and the chain rule applies when you extend a fixed-term contract repeatedly [2]. You don't need a full onboarding programme straight away: start with one clear task and a short weekly check-in.",
         },
         {
           h2: "Waiting costs more than it seems",
@@ -2067,7 +2067,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Bijbaan of relevante werkervaring: wat telt zwaarder?",
       en: "Side job or relevant work experience: what counts more?",
@@ -2115,22 +2115,22 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Voor bedrijven: werkstudenten, cases en werkwijze",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies",
+        url: "https://www.voids.agency/companies",
         accessed: "2026-10-11",
       },
       {
         title: "Impact: onze missie en ambitie",
         publisher: "VOIDS",
-        url: "https://voids.agency/impact",
+        url: "https://www.voids.agency/impact",
         accessed: "2026-10-11",
       },
     ],
@@ -2221,7 +2221,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Proeftijd bij een werkstudentcontract: wat mag?",
       en: "Probation in a working-student contract: what is allowed?",
@@ -2262,7 +2262,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -2285,7 +2285,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat gebeurt er met de proeftijd als je ziek wordt of tentamens hebt?",
-          p: "Wordt je tijdens de proeftijd ziek, dan krijg je geen langere proeftijd, en ontslag in de proeftijd is ook mogelijk als je ziek bent [2]. Zeg je zelf op tijdens de proeftijd, dan heb je geen recht op WW [2]. Bespreek daarom vooraf hoe de eerste weken samenvallen met je studierooster, zodat je niet halverwege de proeftijd met een tentamenweek zit zonder afspraak.",
+          p: "Word je tijdens de proeftijd ziek, dan krijg je geen langere proeftijd, en ontslag in de proeftijd is ook mogelijk als je ziek bent [2]. Zeg je zelf op tijdens de proeftijd, dan heb je geen recht op WW [2]. Bespreek daarom vooraf hoe de eerste weken samenvallen met je studierooster, zodat je niet halverwege de proeftijd met een tentamenweek zit zonder afspraak.",
         },
         {
           h2: "Checklist voordat je tekent",
@@ -2592,12 +2592,12 @@ export const BLOG_POSTS: BlogPost[] = [
       en: "Combining student finance with work: what does it mean for tax and benefits?",
     },
     excerpt: {
-      nl: "Werken als werkstudent raakt je studiefinanciering niet, maar mogelijk wel je toeslagen. Wat je moet weten voordat het najaar je confronteert met een naheffing.",
+      nl: "Werken als werkstudent raakt je studiefinanciering niet, maar mogelijk wel je toeslagen. Wat je moet weten voordat het najaar je confronteert met een terugbetaling.",
       en: "Working as a working student doesn't touch your student finance, but it can affect your benefits. What to know before autumn hits you with a repayment.",
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Studiefinanciering en werken: belasting en toeslagen",
       en: "Student finance and working: tax and benefits",
@@ -2667,7 +2667,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Ja, mogelijk. Je inkomen telt mee voor de hoogte van je toeslag. Voor toeslagen telt het toetsingsinkomen: heb je een belastingaangifte gedaan, dan is dat je verzamelinkomen, anders je belastbare loon; loon uit een bijbaan en bijverdiensten tellen mee [3]. Een hoger inkomen als werkstudent kan dus invloed hebben op je toeslagen. Hoeveel, hangt af van je situatie en de actuele toeslagregels; reken dat na bij de Belastingdienst.",
         },
         {
-          h2: "Hoe voorkom je een vervelende naheffing achteraf?",
+          h2: "Hoe voorkom je een vervelende terugbetaling achteraf?",
           p: "Geef je inkomen door als het verandert: ook als je al toeslag krijgt en je inkomen verandert, moet je dat doorgeven, anders krijg je een verkeerd bedrag. Maak een zo goed mogelijke schatting van je jaarinkomen en geef die door via Mijn toeslagen of de app. De Dienst Toeslagen raadt aan je inkomen liever te hoog dan te laag te schatten: zo loop je minder risico dat je achteraf moet terugbetalen, en blijkt je inkomen lager, dan krijg je alsnog waar je recht op hebt [4].",
         },
         {
@@ -2728,14 +2728,14 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "ZZP of werkstudent: wat is het verschil?",
       en: "Freelance or working student: what is the difference?",
     },
     metaDescription: {
-      nl: "Zzp'er of werkstudent? Wie draagt het risico, wanneer is een zzp-opdracht een baan en wat verandert er op 31 december 2026 bij een uurtarief onder € 38?",
-      en: "Freelancer or working student? Who carries the risk, when is a freelance assignment really a job and what changes on 31 December 2026 for rates under € 38.",
+      nl: "Zzp'er of werkstudent? Wie draagt het risico, wanneer is een zzp-opdracht een baan en wat verandert er per 1 januari 2027 bij een uurtarief onder € 39?",
+      en: "Freelancer or working student? Who carries the risk, when is a freelance assignment really a job and what changes on 1 January 2027 for rates under € 39.",
     },
     keywords: {
       nl: [
@@ -2782,7 +2782,7 @@ export const BLOG_POSTS: BlogPost[] = [
         title: "Laag uurtarief van zzp'er kan leiden tot arbeidsovereenkomst",
         publisher: "Ondernemersplein (Rijksoverheid)",
         url: "https://ondernemersplein.overheid.nl/wetswijzigingen/laag-uurtarief-van-zzper-kan-leiden-tot-arbeidsovereenkomst/",
-        accessed: "2026-10-11",
+        accessed: "2026-12-24",
       },
       {
         title: "Wat staat er in een arbeidsovereenkomst?",
@@ -2810,7 +2810,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Mag een bedrijf een werkstudentrol zomaar als zzp-opdracht aanbieden?",
-          p: "Niet zonder meer. Of er een arbeidsovereenkomst is, hangt af van de kenmerken: werk onder gezag van de opdrachtgever, loon en persoonlijke uitvoering van het werk [6]. Daarnaast komt er een nieuwe regel: bij een uurtarief lager dan € 38 geldt straks een rechtsvermoeden van een arbeidsovereenkomst. Een zzp'er kan zich daarop beroepen; de opdrachtgever moet dan bewijzen dat er geen arbeidsovereenkomst is, en lukt dat niet, dan heeft de zzp'er aanspraak op rechten zoals loondoorbetaling bij ziekte en ontslagbescherming. Het bedrag is sinds 1 januari 2026 € 38 per uur (eerst € 36) en de wijziging gaat in op 31 december 2026 [5]. Vraag advies voordat je een zzp-constructie aangaat voor iets dat op een gewone baan lijkt.",
+          p: "Niet zonder meer. Of er een arbeidsovereenkomst is, hangt af van de kenmerken: werk onder gezag van de opdrachtgever, loon en persoonlijke uitvoering van het werk [6]. Daarnaast geldt per 1 januari 2027 een nieuwe regel: bij een uurtarief lager dan € 39 is er een rechtsvermoeden van een arbeidsovereenkomst. Een zzp'er kan zich daarop beroepen; de opdrachtgever moet dan bewijzen dat er geen arbeidsovereenkomst is, en lukt dat niet, dan heeft de zzp'er aanspraak op rechten zoals loondoorbetaling bij ziekte en ontslagbescherming. Het bedrag stijgt mee met het wettelijk minimumloon [5]. Ook boven dat tarief kan er sprake zijn van een arbeidsovereenkomst: dan tellen de gewone kenmerken. Vraag advies voordat je een zzp-constructie aangaat voor iets dat op een gewone baan lijkt.",
         },
         {
           h2: "Wanneer past zzp wel goed bij een student of starter?",
@@ -2843,7 +2843,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Can a company just offer a working-student role as a freelance gig?",
-          p: "Not without limits. Whether there's an employment contract depends on the features: work under the client's authority, pay and personal performance of the work [6]. In addition a new rule is coming: for an hourly rate below € 38, a presumption of an employment contract will apply. A freelancer can invoke it; the client must then prove there is no employment contract, and if that fails, the freelancer is entitled to rights such as continued pay during sickness and protection against dismissal. The amount has been € 38 per hour since 1 January 2026 (initially € 36) and the change takes effect on 31 December 2026 [5]. Get advice before entering a freelance setup for something that looks like a regular job.",
+          p: "Not without limits. Whether there's an employment contract depends on the features: work under the client's authority, pay and personal performance of the work [6]. In addition, a new rule applies as of 1 January 2027: for an hourly rate below € 39, there is a presumption of an employment contract. A freelancer can invoke it; the client must then prove there is no employment contract, and if that fails, the freelancer is entitled to rights such as continued pay during sickness and protection against dismissal. The amount rises along with the statutory minimum wage [5]. Above that rate there can still be an employment contract: the usual features then decide. Get advice before entering a freelance setup for something that looks like a regular job.",
         },
         {
           h2: "When does freelancing fit a student or starter?",
@@ -2878,7 +2878,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "0-urencontract vs. werkstudentcontract: verschil",
       en: "Zero-hours vs. working-student contract: the difference",
@@ -2933,7 +2933,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Moet een werkgever je van tevoren informeren bij een oproepcontract?",
-          p: "Ja. De werkgever moet je minstens 4 kalenderdagen van tevoren oproepen, schriftelijk of elektronisch; wordt je later opgeroepen, dan ben je niet verplicht te komen. Zegt de werkgever de oproep binnen die 4 dagen af of wijzigt hij de werktijden, dan heb je recht op loon over de uren waarop je was opgeroepen. In een cao kan de oproeptermijn worden verkort tot minimaal 1 dag [1]. Wat die regel niet oplost: je weet nog steeds pas kort van tevoren of en hoeveel je werkt.",
+          p: "Ja. De werkgever moet je minstens 4 kalenderdagen van tevoren oproepen, schriftelijk of elektronisch; word je later opgeroepen, dan ben je niet verplicht te komen. Zegt de werkgever de oproep binnen die 4 dagen af of wijzigt hij de werktijden, dan heb je recht op loon over de uren waarop je was opgeroepen. In een cao kan de oproeptermijn worden verkort tot minimaal 1 dag [1]. Wat die regel niet oplost: je weet nog steeds pas kort van tevoren of en hoeveel je werkt.",
         },
         {
           h2: "Heb je na verloop van tijd recht op vaste uren bij een oproepcontract?",
@@ -3145,14 +3145,14 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Wat verdient een werkstudent? Minimumloon en tarief",
       en: "What does a working student earn? Minimum wage and rate",
     },
     metaDescription: {
-      nl: "Er is geen vast werkstudentsalaris, wel een ondergrens: € 14,99 per uur per 1 juli 2026 vanaf 21 jaar. Zo check je of een aanbod eerlijk is.",
-      en: "There is no fixed working-student salary, only a floor: € 14.99 an hour as of 1 July 2026 from age 21. How to check whether an offer is fair.",
+      nl: "Er is geen vast werkstudentsalaris, wel een ondergrens: € 15,29 per uur per 1 januari 2027 vanaf 21 jaar. Zo check je of een aanbod eerlijk is.",
+      en: "There is no fixed working-student salary, only a floor: € 15.29 an hour as of 1 January 2027 from age 21. How to check whether an offer is fair.",
     },
     keywords: {
       nl: [
@@ -3172,11 +3172,11 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     sources: [
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
     ],
     body: {
@@ -3186,7 +3186,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Is er een minimumbedrag dat een werkstudent moet verdienen?",
-          p: "Ja: het wettelijk minimumloon. Per 1 juli 2026 is dat € 14,99 bruto per uur vanaf 21 jaar; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [1]. De Rijksoverheid stelt de bedragen per 1 januari en per 1 juli vast, dus check altijd de actuele tabel in plaats van een verouderd getal uit een oud artikel. In ons artikel over het minimumloon voor werkstudenten staan alle bedragen.",
+          p: "Ja: het wettelijk minimumloon. Per 1 januari 2027 is dat € 15,29 bruto per uur vanaf 21 jaar; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [1]. De Rijksoverheid stelt de bedragen per 1 januari en per 1 juli vast, dus check altijd de actuele tabel in plaats van een verouderd getal uit een oud artikel. In ons artikel over het minimumloon voor werkstudenten staan alle bedragen.",
         },
         {
           h2: "Waarom verschilt het uurtarief tussen werkstudentrollen?",
@@ -3220,7 +3220,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Is there a minimum amount a working student has to earn?",
-          p: "Yes: the statutory minimum wage. As of 1 July 2026 that's € 14.99 gross per hour from age 21; for ages 15 to 20 lower youth minimum wages apply by age [1]. The Dutch government sets the amounts per 1 January and per 1 July, so always check the current table rather than an outdated number from an old article. Our article on the minimum wage for working students lists all amounts.",
+          p: "Yes: the statutory minimum wage. As of 1 January 2027 that's € 15.29 gross per hour from age 21; for ages 15 to 20 lower youth minimum wages apply by age [1]. The Dutch government sets the amounts on 1 January and 1 July, so always check the current table rather than an outdated number from an old article. Our article on the minimum wage for working students lists all amounts.",
         },
         {
           h2: "Why does the hourly rate vary between working-student roles?",
@@ -3267,7 +3267,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent worden zonder ervaring: kan dat?",
       en: "Becoming a working student without experience: possible?",
@@ -3296,13 +3296,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
     ],
@@ -3368,7 +3368,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Should you skip every vacancy that asks for experience?",
-          p: "No: apply anyway. A vacancy often describes an ideal and not a hard requirement. In your application, show what motivates you and how you work, and ask yourself which experience really matters.",
+          p: "No: apply anyway. A vacancy often describes an ideal and not a hard requirement. In your application, show what motivates you and how you work, and ask the company which experience really matters.",
         },
         {
           h2: "Why VOIDS doesn't select on CV checkboxes alone",
@@ -3429,7 +3429,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -3550,7 +3550,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
     ],
@@ -3643,7 +3643,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Van werkstudent naar vaste baan: zo pak je het aan",
       en: "From working student to permanent job: how to do it",
@@ -3672,7 +3672,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Voor bedrijven: werkstudenten, cases en werkwijze",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies",
+        url: "https://www.voids.agency/companies",
         accessed: "2026-10-11",
       },
       {
@@ -3728,7 +3728,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Is doorstromen bij hetzelfde bedrijf altijd de beste keuze?",
-          p: "Niet per se. Doorstromen bespaart wervingstijd en onzekerheid, maar is alleen een goede keuze als de rol ook groeit in verantwoordelijkheid en salaris. Een “vast contract” dat verder identiek is aan je werkstudentrol, alleen met meer uren, is geen promotie. Het is dezelfde baan met een langere werkweek.",
+          p: "Niet per se. Doorstromen bespaart zoektijd en onzekerheid, maar is alleen een goede keuze als de rol ook groeit in verantwoordelijkheid en salaris. Een “vast contract” dat verder identiek is aan je werkstudentrol, alleen met meer uren, is geen promotie. Het is dezelfde baan met een langere werkweek.",
         },
         {
           h2: "Wat zijn je rechten als je tijdelijke contract afloopt?",
@@ -3789,7 +3789,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Kosten werkstudent vs. fulltime starter vergeleken",
       en: "Working student vs. full-time starter: cost comparison",
@@ -3816,11 +3816,11 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     sources: [
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Stappenplan personeel aannemen",
@@ -3879,7 +3879,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat is het directe kostenverschil tussen een werkstudent en een fulltime starter?",
-          p: "Het grootste verschil zit in de uren. Een rekenvoorbeeld tegen het minimumloon van € 14,99 bruto per uur (per 1 juli 2026, vanaf 21 jaar [1]): 20 uur per week is € 299,80 bruto per week, 40 uur is € 599,60, exclusief vakantiegeld en werkgeverslasten. Het uurtarief hoeft dus niet lager te zijn; je koopt alleen minder tijd in.",
+          p: "Het grootste verschil zit in de uren. Een rekenvoorbeeld tegen het minimumloon van € 15,29 bruto per uur (per 1 januari 2027, vanaf 21 jaar [1]): 20 uur per week is € 305,80 bruto per week, 40 uur is € 611,60, exclusief vakantiegeld en werkgeverslasten. Het uurtarief hoeft dus niet lager te zijn; je koopt alleen minder tijd in.",
         },
         {
           h2: "Zijn de werkgeverslasten ook lager bij een werkstudent?",
@@ -3914,7 +3914,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What's the direct cost difference between a working student and a full-time starter?",
-          p: "The biggest difference is in hours. An illustration at the minimum wage of € 14.99 gross per hour (as of 1 July 2026, from age 21 [1]): 20 hours a week is € 299.80 gross per week, 40 hours is € 599.60, excluding holiday pay and employer costs. The hourly rate needn't be lower; you just buy less time.",
+          p: "The biggest difference is in hours. An illustration at the minimum wage of € 15.29 gross per hour (as of 1 January 2027, from age 21 [1]): 20 hours a week is € 305.80 gross per week, 40 hours is € 611.60, excluding holiday pay and employer costs. The hourly rate needn't be lower; you just buy less time.",
         },
         {
           h2: "Are employer costs also lower for a working student?",
@@ -3958,12 +3958,12 @@ export const BLOG_POSTS: BlogPost[] = [
       en: "How to write a job posting that actually speaks to junior talent",
     },
     excerpt: {
-      nl: "Een lijst eisen trekt geen goede kandidaten aan, het houdt ze buiten de deur. Wat wél werkt in een vacaturetekst voor werkstudenten en starters.",
+      nl: "Een lijst eisen trekt geen goede kandidaten aan, die houdt ze buiten de deur. Wat wél werkt in een vacaturetekst voor werkstudenten en starters.",
       en: "A list of requirements doesn't draw good candidates in, it keeps them out. What does work in a vacancy for working students and starters.",
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Vacaturetekst voor junior talent: zo schrijf je hem",
       en: "Job posting for junior talent: how to write it",
@@ -4004,11 +4004,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werk: Jaarrapport Landelijke Jeugdmonitor 2025",
@@ -4111,7 +4111,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudenten inzetten tijdens een groeifase",
       en: "Using working students during a growth phase",
@@ -4152,7 +4152,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Voor bedrijven: werkstudenten, cases en werkwijze",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies",
+        url: "https://www.voids.agency/companies",
         accessed: "2026-10-11",
       },
     ],
@@ -4171,7 +4171,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat is het risico van te veel leunen op werkstudenten tijdens groei?",
-          p: "Het risico zit in structureel werk laten dragen door een rol die flexibel en tijdelijk is. Is een werkstudentrol na een jaar nog steeds cruciaal voor een proces, zonder plan voor wat daarna gebeurt, dan groeit het bedrijf sneller dan de organisatie eromheen. Houd ook de ketenregeling in de gaten: na meer dan drie tijdelijke contracten, of als die contracten samen (tussenpozen van ten hoogste zes maanden inbegrepen) meer dan 36 maanden beslaan, geldt het laatste contract als voor onbepaalde tijd [2]. En een werkstudent vertrekt uiterlijk bij het einde van de studie.",
+          p: "Het risico zit in structureel werk laten dragen door een rol die flexibel en tijdelijk is. Is een werkstudentrol na een jaar nog steeds cruciaal voor een proces, zonder plan voor wat daarna gebeurt, dan groeit het bedrijf sneller dan de organisatie eromheen. Houd ook de ketenregeling in de gaten: na meer dan drie tijdelijke contracten, of als die contracten samen (tussenpozen van ten hoogste zes maanden inbegrepen) meer dan 36 maanden beslaan, geldt het laatste contract als voor onbepaalde tijd [2]. En een werkstudentschap loopt meestal af rond het einde van de studie.",
         },
         {
           h2: "Hoe bouw je hier wél een stabiele structuur omheen?",
@@ -4205,7 +4205,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What's the risk of leaning too heavily on working students during growth?",
-          p: "The risk is letting structural work be carried by a role that is flexible and temporary. If a working-student role is still critical to a process a year in, with no plan for what happens next, the company is growing faster than the structure around it. Keep the chain rule in mind too: after more than three fixed-term contracts, or if those contracts together (gaps of at most six months included) cover more than 36 months, the last contract counts as permanent [2]. And a working student leaves at the latest when the studies end.",
+          p: "The risk is letting structural work be carried by a role that is flexible and temporary. If a working-student role is still critical to a process a year in, with no plan for what happens next, the company is growing faster than the structure around it. Keep the chain rule in mind too: after more than three fixed-term contracts, or if those contracts together (gaps of at most six months included) cover more than 36 months, the last contract counts as permanent [2]. And a working-student role usually ends around graduation.",
         },
         {
           h2: "How do you build real stability around this?",
@@ -4381,7 +4381,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Diversiteit in junior recruitment: breder werven",
       en: "Diversity in junior recruitment: hiring more broadly",
@@ -4431,7 +4431,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
     ],
@@ -4472,7 +4472,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Do CV requirements unintentionally favour certain candidates?",
-          p: "They can. A preference for a well-known student association or a prestigious internship favours whoever had access to those opportunities. An internship allowance, for example, is not mandatory by law: in March 2024, 42% of secondary vocational students received one, an estimated 75% of students at universities of applied sciences and 65% of research-university students with a compulsory internship [2]. CBS points to a 2021 SER advice in which students whose parents did not study, with a secondary vocational background, with a non-Western migration background and with a functional impairment experience barriers in or on the way to higher education [3]. If you select on signals that presuppose access, you partly select on who had that access.",
+          p: "They can. A preference for a well-known student association or a prestigious internship favours whoever had access to those opportunities. An internship allowance, for example, is not mandatory by law: in March 2024, 42% of secondary vocational students received one, an estimated 75% of students at universities of applied sciences and 65% of research-university students with a compulsory internship [2]. CBS points to a 2021 SER advisory report in which students whose parents did not study, with a secondary vocational background, with a non-Western migration background and with a functional impairment experience barriers in or on the way to higher education [3]. If you select on signals that presuppose access, you partly select on who had that access.",
         },
         {
           h2: "What can you concretely change in your hiring process?",
@@ -4507,7 +4507,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Wanneer is het tijd voor een tweede werkstudent?",
       en: "When is it time for a second working student?",
@@ -4534,16 +4534,16 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     sources: [
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
     ],
@@ -4563,7 +4563,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Is één overbelaste werkstudent kostenefficiënter dan twee?",
-          p: "Op papier misschien. Maar één persoon die structureel overbelast is, brengt risico's mee: uitval door ziekte of vertrek, en kennis die in één keer verdwijnt als diegene stopt. Twee werkstudenten kosten meer salaris, maar verdelen dat risico. Het wettelijk minimumloon is per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [1].",
+          p: "Op papier misschien. Maar één persoon die structureel overbelast is, brengt risico's mee: uitval door ziekte of vertrek, en kennis die in één keer verdwijnt als diegene stopt. Twee werkstudenten kosten meer salaris, maar verdelen dat risico. Het wettelijk minimumloon is per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [1].",
         },
         {
           h2: "Moet een tweede werkstudent hetzelfde werk doen als de eerste?",
@@ -4597,7 +4597,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Is one overloaded working student more cost-efficient than two?",
-          p: "On paper, maybe. But one person who's structurally overloaded brings risks: dropping out through illness or leaving, and knowledge that disappears all at once if they stop. Two working students cost more salary but spread that risk. The statutory minimum wage is € 14.99 gross per hour from age 21 as of 1 July 2026 [1].",
+          p: "On paper, maybe. But one person who's structurally overloaded brings risks: dropping out through illness or leaving, and knowledge that disappears all at once if they stop. Two working students cost more salary but spread that risk. The statutory minimum wage is € 15.29 gross per hour from age 21 as of 1 January 2027 [1].",
         },
         {
           h2: "Does a second working student need to do the same work as the first?",
@@ -4635,7 +4635,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-08-09",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Trends arbeidsmarkt starters: wat zeggen de cijfers?",
       en: "Labour market trends for starters: what do figures say?",
@@ -4710,6 +4710,12 @@ export const BLOG_POSTS: BlogPost[] = [
         year: "2026",
         accessed: "2026-10-11",
       },
+      {
+        title: "Werkgevers moeten loonverschillen tussen mannen en vrouwen tegengaan",
+        publisher: "Ondernemersplein (Rijksoverheid)",
+        url: "https://ondernemersplein.overheid.nl/wetswijzigingen/werkgevers-moeten-loonverschillen-tussen-mannen-en-vrouwen-tegengaan/",
+        accessed: "2026-12-24",
+      },
     ],
     body: {
       nl: [
@@ -4726,7 +4732,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Welke rol speelt salaristransparantie?",
-          p: "Een wettelijke: de Europese loontransparantierichtlijn geeft sollicitanten het recht om vóór het gesprek informatie te krijgen over de aanvangsbeloning of de bandbreedte, en verbiedt vragen naar iemands salarisgeschiedenis [6]. Het Nederlandse wetsvoorstel is op 21 mei 2026 ingediend en moet per 1 januari 2027 ingaan, maar moet nog door beide Kamers [7].",
+          p: "Een wettelijke: de Europese loontransparantierichtlijn geeft sollicitanten het recht om vóór het gesprek informatie te krijgen over de aanvangsbeloning of de bandbreedte, en verbiedt vragen naar iemands salarisgeschiedenis [6]. Het Nederlandse wetsvoorstel is op 21 mei 2026 ingediend en moet nog door beide Kamers [7]; de verwachte ingangsdatum is 1 juli 2027 [8].",
         },
         {
           h2: "Wat betekenen deze ontwikkelingen voor werkgevers?",
@@ -4734,7 +4740,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Bouw aan een junior pijplijn vóór je die acuut nodig hebt, niet pas als een vacature dringend moet worden ingevuld",
             "Wees transparant over salaris en uren; de wetgeving gaat die kant op",
             "Zoek breder dan traditionele vacaturesites en het eigen netwerk",
-            "Behandel een werkstudentrol als structureel onderdeel van de organisatie, niet als tijdelijke lapmiddel",
+            "Behandel een werkstudentrol als structureel onderdeel van de organisatie, niet als tijdelijk lapmiddel",
           ],
         },
         {
@@ -4756,7 +4762,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What role does pay transparency play?",
-          p: "A legal one: the EU pay transparency directive gives applicants the right to receive, before the interview, information about the starting pay or range, and prohibits asking about someone's pay history [6]. The Dutch bill was submitted on 21 May 2026 and is due to take effect on 1 January 2027, but still has to pass both Chambers [7].",
+          p: "A legal one: the EU pay transparency directive gives applicants the right to receive, before the interview, information about the starting pay or range, and prohibits asking about someone's pay history [6]. The Dutch bill was submitted on 21 May 2026 and still has to pass both Chambers [7]; it is expected to take effect on 1 July 2027 [8].",
         },
         {
           h2: "What do these developments mean for employers?",
@@ -4921,7 +4927,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "4 min", en: "5 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Waarom werken met werkstudenten? Voordelen en grenzen",
       en: "Why hire working students? Benefits and limits",
@@ -4984,11 +4990,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Stappenplan personeel aannemen",
@@ -5036,7 +5042,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Structureel werk vraagt om een arbeidsovereenkomst. Een stagiair mag volgens de Rijksoverheid geen gewone werknemer vervangen: bij een stage staat leren centraal [2]. Voor werk dat blijvend gedaan moet worden, hoort dus een arbeidsovereenkomst, en dat is wat een werkstudent heeft.",
             "Een groot aanbod aan studenten. In studiejaar 2025/26 stonden naar voorlopige CBS-cijfers ruim 770.000 studenten ingeschreven in het hbo en wo [3].",
             "Aansluitend werk is anders dan een bijbaan. De drie meest voorkomende beroepen van werkende ho-studenten waren in het derde kwartaal van 2023 verkoopmedewerker in de detailhandel (10%), bediening in de horeca (8%) en vakkenvuller (5%) [1]. Afgestudeerden met een bijbaan in een relevante sector vonden volgens SEO Economisch Onderzoek gemiddeld sneller een eerste substantiële baan dan afgestudeerden zonder bijbaan [4].",
-            "Arbeidsmarktcontext. In het tweede kwartaal van 2026 waren er volgens voorlopige CBS-cijfers 95 vacatures per 100 werklozen (seizoensgecorrigeerd), tegen 142 in het tweede kwartaal van 2022 [5]. De arbeidsmarkt is dus minder krap dan twee jaar geleden, maar niet ruim.",
+            "Arbeidsmarktcontext. In het tweede kwartaal van 2026 waren er volgens voorlopige CBS-cijfers 95 vacatures per 100 werklozen (seizoensgecorrigeerd), tegen 142 in het tweede kwartaal van 2022 [5]. De arbeidsmarkt is dus minder krap dan vier jaar geleden, maar niet ruim.",
             "Kennismaken zonder open einde. Met een tijdelijk contract leren werkgever en student elkaar kennen voordat je een vast contract aanbiedt. Klanten in de cases op onze website beschrijven doorstroom naar een vaste rol.",
           ],
         },
@@ -5045,13 +5051,13 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Werk dat vaste, volledige dekking vraagt, zoals een bezette telefoonbalie van negen tot vijf. Een werkstudent plant rond colleges en tentamens, en dat botst met starre roosters.",
             "Rollen met veel eindverantwoordelijkheid zonder begeleiding. Een werkstudent heeft vaak nog weinig praktijkervaring en heeft een aanspreekpunt nodig.",
-            "Kennis die maar in één hoofd zit. Een werkstudent vertrekt uiterlijk als de studie is afgerond; plan overdracht en een opvolger in.",
+            "Kennis die maar in één hoofd zit. Een werkstudentschap loopt meestal af als de studie is afgerond; plan overdracht en een opvolger in.",
             "Situaties waarin je vooral de laagste kosten zoekt. Het minimumloon is een ondergrens die voor elke werknemer geldt, en een rol met echte verantwoordelijkheid hoort in verhouding tot dat werk betaald te worden.",
           ],
         },
         {
           h2: "Wat kost het, en waarom gaat het niet om zo laag mogelijke kosten?",
-          p: "Het wettelijk minimumloon is per 1 juli 2026 € 14,99 bruto per uur voor werknemers van 21 jaar en ouder; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [6]. Daarnaast betaal je vakantiebijslag (de Rijksoverheid noemt 8% vakantiegeld als verplichte loonkost) en draag je loonheffingen en premies af [7]. Een rekenvoorbeeld: 20 uur per week tegen € 14,99 is € 299,80 bruto per week, exclusief vakantiegeld en werkgeverslasten. Je totale investering is lager dan bij een fulltime starter omdat je minder uren inkoopt, niet omdat het uurtarief lager hoort te zijn. Controleer de bedragen altijd bij de Rijksoverheid: ze worden per 1 januari en per 1 juli vastgesteld.",
+          p: "Het wettelijk minimumloon is per 1 januari 2027 € 15,29 bruto per uur voor werknemers van 21 jaar en ouder; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [6]. Daarnaast betaal je vakantiebijslag (de Rijksoverheid noemt 8% vakantiegeld als verplichte loonkost) en draag je loonheffingen en premies af [7]. Een rekenvoorbeeld: 20 uur per week tegen € 15,29 is € 305,80 bruto per week, exclusief vakantiegeld en werkgeverslasten. Je totale investering is lager dan bij een fulltime starter omdat je minder uren inkoopt, niet omdat het uurtarief lager hoort te zijn. Controleer de bedragen altijd bij de Rijksoverheid: ze worden per 1 januari en per 1 juli vastgesteld.",
         },
         {
           h2: "Welke regels moet je kennen?",
@@ -5090,7 +5096,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Structural work calls for an employment contract. According to the Dutch government, an intern may not replace a regular employee: in an internship, learning is central [2]. Work that has to be done on an ongoing basis therefore calls for an employment contract, which is what a working student has.",
             "A large pool of students. In the 2025/26 academic year, preliminary CBS figures show more than 770,000 students enrolled in universities of applied sciences and research universities [3].",
             "Fitting work is different from a side job. The three most common occupations of working higher-education students in the third quarter of 2023 were sales assistant in retail (10%), hospitality service (8%) and shelf stocker (5%) [1]. According to SEO Economic Research, graduates with a side job in a relevant sector found a first substantial job faster on average than graduates without a side job [4].",
-            "Labour market context. In the second quarter of 2026 there were 95 vacancies per 100 unemployed people (seasonally adjusted, preliminary CBS figures), against 142 in the second quarter of 2022 [5]. So the labour market is less tight than two years ago, but not slack.",
+            "Labour market context. In the second quarter of 2026 there were 95 vacancies per 100 unemployed people (seasonally adjusted, preliminary CBS figures), against 142 in the second quarter of 2022 [5]. So the labour market is less tight than four years ago, but not slack.",
             "Getting to know each other without an open end. A fixed-term contract lets employer and student get to know each other before you offer a permanent one. Clients in the cases on our website describe moves into a permanent role.",
           ],
         },
@@ -5099,13 +5105,13 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Work that needs fixed, full cover, such as a staffed phone desk from nine to five. A working student plans around lectures and exams, which clashes with rigid rosters.",
             "Roles with a lot of final responsibility and no guidance. A working student often has little practical experience and needs a point of contact.",
-            "Knowledge that sits in one head only. A working student leaves at the latest when the degree is finished; plan a handover and a successor.",
+            "Knowledge that sits in one head only. A working-student role usually ends when the degree is finished; plan a handover and a successor.",
             "Situations where you mainly look for the lowest cost. The minimum wage is a floor that applies to every employee, and a role with real responsibility should be paid in proportion to the work.",
           ],
         },
         {
           h2: "What does it cost, and why isn't it about the lowest possible cost?",
-          p: "As of 1 July 2026 the statutory minimum wage is € 14.99 gross per hour for employees aged 21 and over; for ages 15 to 20 lower youth minimum wages apply by age [6]. On top of that you pay holiday allowance (the Dutch government lists 8% holiday pay as a mandatory wage cost) and remit payroll taxes and contributions [7]. An illustration: 20 hours a week at € 14.99 is € 299.80 gross per week, excluding holiday pay and employer costs. Your total investment is lower than for a full-time starter because you buy fewer hours, not because the hourly rate should be lower. Always check the amounts with the Dutch government: they're set per 1 January and per 1 July.",
+          p: "As of 1 January 2027 the statutory minimum wage is € 15.29 gross per hour for employees aged 21 and over; for ages 15 to 20 lower youth minimum wages apply by age [6]. On top of that you pay holiday allowance (the Dutch government lists 8% holiday pay as a mandatory wage cost) and remit payroll taxes and contributions [7]. An illustration: 20 hours a week at € 15.29 is € 305.80 gross per week, excluding holiday pay and employer costs. Your total investment is lower than for a full-time starter because you buy fewer hours, not because the hourly rate should be lower. Always check the amounts with the Dutch government: they're set on 1 January and 1 July.",
         },
         {
           h2: "Which rules should you know?",
@@ -5144,7 +5150,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "4 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent aannemen: checklist voor werkgevers",
       en: "Hiring a working student: employer checklist",
@@ -5197,11 +5203,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Ik werk in loondienst",
@@ -5212,7 +5218,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -5248,7 +5254,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat betaal je minimaal?",
-          p: "Vanaf 21 jaar geldt het wettelijk minimumuurloon, voor 15 tot en met 20 jaar het minimumjeugdloon, en je betaalt vakantiebijslag [2]. Per 1 juli 2026 is het minimumuurloon vanaf 21 jaar € 14,99 bruto [5]. In ons artikel over het minimumloon voor werkstudenten staan alle bedragen per leeftijd.",
+          p: "Vanaf 21 jaar geldt het wettelijk minimumuurloon, voor 15 tot en met 20 jaar het minimumjeugdloon, en je betaalt vakantiebijslag [2]. Per 1 januari 2027 is het minimumuurloon vanaf 21 jaar € 15,29 bruto [5]. In ons artikel over het minimumloon voor werkstudenten staan alle bedragen per leeftijd.",
         },
         {
           h2: "Hoe zit het met loonheffingen?",
@@ -5294,7 +5300,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you pay at minimum?",
-          p: "From age 21 the statutory minimum hourly wage applies, from 15 to 20 the youth minimum wage, and you pay holiday allowance [2]. As of 1 July 2026 the minimum hourly wage from age 21 is € 14.99 gross [5]. Our article on the minimum wage for working students lists all amounts by age.",
+          p: "From age 21 the statutory minimum hourly wage applies, from 15 to 20 the youth minimum wage, and you pay holiday allowance [2]. As of 1 January 2027 the minimum hourly wage from age 21 is € 15.29 gross [5]. Our article on the minimum wage for working students lists all amounts by age.",
         },
         {
           h2: "What about payroll taxes?",
@@ -5482,48 +5488,48 @@ export const BLOG_POSTS: BlogPost[] = [
     photo: "/photography/hg-03.jpg",
     tag: { nl: "Fair pay", en: "Fair pay" },
     title: {
-      nl: "Minimumloon werkstudent 2026: bedragen per leeftijd",
-      en: "Minimum wage for working students in 2026: amounts by age",
+      nl: "Minimumloon werkstudent 2027: bedragen per leeftijd",
+      en: "Minimum wage for working students in 2027: amounts by age",
     },
     excerpt: {
-      nl: "Een werkstudent heeft recht op minstens het wettelijk minimumloon. De bedragen per 1 juli 2026 per leeftijd, hoe je het per week uitrekent en wat er in 2027 verandert voor jongeren.",
-      en: "A working student is entitled to at least the statutory minimum wage. The amounts per 1 July 2026 by age, how to work out a weekly figure and what changes for young people in 2027.",
+      nl: "Een werkstudent heeft recht op minstens het wettelijk minimumloon. De bedragen per 1 januari 2027 per leeftijd, hoe je het per week uitrekent en wat er verandert voor jongeren.",
+      en: "A working student is entitled to at least the statutory minimum wage. The amounts as of 1 January 2027 by age, how to work out a weekly figure and what changes for young people.",
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
-      nl: "Minimumloon werkstudent 2026: bedragen per 1 juli",
-      en: "Minimum wage working student 2026: amounts by age",
+      nl: "Minimumloon werkstudent 2027: bedragen per 1 januari",
+      en: "Minimum wage working student 2027: amounts by age",
     },
     metaDescription: {
-      nl: "Wat is het minimumloon voor een werkstudent per 1 juli 2026? Bedragen per leeftijd, hoe je het per week berekent en wat er in 2027 verandert voor jongeren.",
-      en: "What is the minimum wage for a working student as of 1 July 2026? Amounts by age, how to calculate it per week and what changes for young people in 2027.",
+      nl: "Wat is het minimumloon voor een werkstudent per 1 januari 2027? Bedragen per leeftijd, hoe je het per week berekent en wat er verandert voor jongeren.",
+      en: "What is the minimum wage for a working student as of 1 January 2027? Amounts by age, how to calculate it per week and what changes for young people.",
     },
     keywords: {
       nl: [
         "minimumloon werkstudent",
-        "minimumloon 2026",
-        "minimumuurloon 1 juli 2026",
+        "minimumloon 2027",
+        "minimumuurloon 1 januari 2027",
         "minimumjeugdloon",
         "werkstudent salaris minimaal",
         "minimumloon per week berekenen",
       ],
       en: [
         "minimum wage working student",
-        "minimum wage Netherlands 2026",
-        "minimum hourly wage 1 July 2026",
+        "minimum wage Netherlands 2027",
+        "minimum hourly wage 1 January 2027",
         "youth minimum wage Netherlands",
         "minimum wage per week calculation",
       ],
     },
     sources: [
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Stappenplan personeel aannemen",
@@ -5544,31 +5550,38 @@ export const BLOG_POSTS: BlogPost[] = [
         url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/vraag-en-antwoord/minimumloon-stage",
         accessed: "2026-10-11",
       },
+      {
+        title: "Bedragen minimumloon 2026",
+        publisher: "Rijksoverheid",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
+        year: "2026",
+        accessed: "2026-12-24",
+      },
     ],
     body: {
       nl: [
         {
-          p: "Ja, een werkstudent heeft recht op minstens het wettelijk minimumloon, net als iedere andere werknemer. Per 1 juli 2026 is dat € 14,99 bruto per uur vanaf 21 jaar; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [1]. De Rijksoverheid stelt de bedragen per 1 januari en per 1 juli vast, dus controleer altijd de actuele tabel voordat je een salaris afspreekt of beoordeelt.",
+          p: "Ja, een werkstudent heeft recht op minstens het wettelijk minimumloon, net als iedere andere werknemer. Per 1 januari 2027 is dat € 15,29 bruto per uur vanaf 21 jaar; voor 15 tot en met 20 jaar gelden lagere minimumjeugdlonen per leeftijd [1]. De Rijksoverheid stelt de bedragen per 1 januari en per 1 juli vast, dus controleer altijd de actuele tabel voordat je een salaris afspreekt of beoordeelt.",
         },
         {
-          h2: "Wat is het minimumuurloon per 1 juli 2026?",
-          p: "Dit zijn de brutobedragen per uur volgens de Rijksoverheid, geldend per 1 juli 2026 [1]:",
+          h2: "Wat is het minimumuurloon per 1 januari 2027?",
+          p: "Dit zijn de brutobedragen per uur volgens de Rijksoverheid, geldend per 1 januari 2027 [1]:",
           ul: [
-            "21 jaar en ouder: € 14,99",
-            "20 jaar: € 11,99",
-            "19 jaar: € 8,99",
-            "18 jaar: € 7,50",
-            "17 jaar: € 5,92",
-            "16 jaar: € 5,17",
-            "15 jaar: € 4,50",
+            "21 jaar en ouder: € 15,29",
+            "20 jaar: € 13,38",
+            "19 jaar: € 11,47",
+            "18 jaar: € 9,56",
+            "17 jaar: € 7,65",
+            "16 jaar: € 6,12",
+            "15 jaar: € 4,59",
           ],
         },
         {
-          p: "Per 1 januari 2026 was het bedrag voor 21 jaar en ouder € 14,71 [1]. Het minimumloon geldt voor alle werknemers vanaf 15 jaar [1].",
+          p: "Tot en met 31 december 2026 is het bedrag voor 21 jaar en ouder € 14,99 [5]. Het minimumloon geldt voor alle werknemers vanaf 15 jaar [1].",
         },
         {
           h2: "Geldt het minimumloon ook bij weinig uren per week?",
-          p: "Ja. Sinds 2024 bestaat het minimumloon alleen als uurloon; er zijn geen vaste minimum maand-, week- en daglonen meer. Het loon per week of maand hangt af van het aantal uren dat telt als arbeidsduur, en daarin tellen volgens de Rijksoverheid ook de uren mee waarop verlof is opgenomen en de uren waarop iemand ziek was met recht op doorbetaling [1]. Een rekenvoorbeeld: 16 uur per week tegen € 14,99 is € 239,84 bruto per week; 24 uur is € 359,76. Dat is exclusief vakantiebijslag.",
+          p: "Ja. Sinds 2024 bestaat het minimumloon alleen als uurloon; er zijn geen vaste minimum maand-, week- en daglonen meer. Het loon per week of maand hangt af van het aantal uren dat telt als arbeidsduur, en daarin tellen volgens de Rijksoverheid ook de uren mee waarop verlof is opgenomen en de uren waarop iemand ziek was met recht op doorbetaling [1]. Een rekenvoorbeeld: 16 uur per week tegen € 15,29 is € 244,64 bruto per week; 24 uur is € 366,96. Dat is exclusief vakantiebijslag.",
         },
         {
           h2: "Komt daar vakantiegeld bovenop?",
@@ -5576,7 +5589,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat verandert er in 2027 voor jongeren?",
-          p: "Volgens een bericht van de Rijksoverheid van 17 april 2026 gaat het minimumjeugdloon voor 16 tot en met 20 jaar per 1 januari 2027 omhoog. De percentages van het minimumloon worden dan 87,5% voor 20 jaar (nu 80%), 75% voor 19 jaar (nu 60%), 62,5% voor 18 jaar (nu 50%), 50% voor 17 jaar (nu 39,5%) en 40% voor 16 jaar (nu 34,5%); voor 15 jaar blijft het 30% [3]. De euro-bedragen volgen uit het minimumloon van dat moment.",
+          p: "Volgens een bericht van de Rijksoverheid van 17 april 2026 geldt per 1 januari 2027 een hoger minimumjeugdloon voor 16 tot en met 20 jaar. De percentages van het minimumloon zijn dan 87,5% voor 20 jaar (was 80%), 75% voor 19 jaar (was 60%), 62,5% voor 18 jaar (was 50%), 50% voor 17 jaar (was 39,5%) en 40% voor 16 jaar (was 34,5%); voor 15 jaar blijft het 30% [3]. De bedragen in euro’s staan in de lijst hierboven.",
         },
         {
           h2: "Is het minimumloon ook een eerlijk salaris?",
@@ -5597,27 +5610,27 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
       en: [
         {
-          p: "Yes, a working student is entitled to at least the statutory minimum wage, like any other employee. As of 1 July 2026 that's € 14.99 gross per hour from age 21; for ages 15 to 20 lower youth minimum wages apply by age [1]. The Dutch government sets the amounts per 1 January and per 1 July, so always check the current table before agreeing or assessing a salary.",
+          p: "Yes, a working student is entitled to at least the statutory minimum wage, like any other employee. As of 1 January 2027 that's € 15.29 gross per hour from age 21; for ages 15 to 20 lower youth minimum wages apply by age [1]. The Dutch government sets the amounts on 1 January and 1 July, so always check the current table before agreeing or assessing a salary.",
         },
         {
-          h2: "What is the minimum hourly wage as of 1 July 2026?",
-          p: "These are the gross hourly amounts according to the Dutch government, valid as of 1 July 2026 [1]:",
+          h2: "What is the minimum hourly wage as of 1 January 2027?",
+          p: "These are the gross hourly amounts according to the Dutch government, valid as of 1 January 2027 [1]:",
           ul: [
-            "Age 21 and over: € 14.99",
-            "Age 20: € 11.99",
-            "Age 19: € 8.99",
-            "Age 18: € 7.50",
-            "Age 17: € 5.92",
-            "Age 16: € 5.17",
-            "Age 15: € 4.50",
+            "Age 21 and over: € 15.29",
+            "Age 20: € 13.38",
+            "Age 19: € 11.47",
+            "Age 18: € 9.56",
+            "Age 17: € 7.65",
+            "Age 16: € 6.12",
+            "Age 15: € 4.59",
           ],
         },
         {
-          p: "As of 1 January 2026 the amount for age 21 and over was € 14.71 [1]. The minimum wage applies to all employees from age 15 [1].",
+          p: "Up to and including 31 December 2026 the amount for age 21 and over is € 14.99 [5]. The minimum wage applies to all employees from age 15 [1].",
         },
         {
           h2: "Does the minimum wage also apply to few hours a week?",
-          p: "Yes. Since 2024 the minimum wage exists only as an hourly wage; there are no fixed minimum monthly, weekly or daily wages any more. The wage per week or month depends on the hours that count as working time, and according to the Dutch government that includes hours of leave taken and hours of sick leave with entitlement to continued pay [1]. An illustration: 16 hours a week at € 14.99 is € 239.84 gross per week; 24 hours is € 359.76. That excludes holiday allowance.",
+          p: "Yes. Since 2024 the minimum wage exists only as an hourly wage; there are no fixed minimum monthly, weekly or daily wages any more. The wage per week or month depends on the hours that count as working time, and according to the Dutch government that includes hours of leave taken and hours of sick leave with entitlement to continued pay [1]. An illustration: 16 hours a week at € 15.29 is € 244.64 gross per week; 24 hours is € 366.96. That excludes holiday allowance.",
         },
         {
           h2: "Is holiday pay on top?",
@@ -5625,7 +5638,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What changes in 2027 for young people?",
-          p: "According to a Dutch government announcement of 17 April 2026, the youth minimum wage for ages 16 to 20 goes up on 1 January 2027. The percentages of the minimum wage then become 87.5% at 20 (now 80%), 75% at 19 (now 60%), 62.5% at 18 (now 50%), 50% at 17 (now 39.5%) and 40% at 16 (now 34.5%); at 15 it stays at 30% [3]. The euro amounts follow from the minimum wage at that time.",
+          p: "According to a Dutch government announcement of 17 April 2026, a higher youth minimum wage applies to ages 16 to 20 as of 1 January 2027. The percentages of the minimum wage are then 87.5% at 20 (was 80%), 75% at 19 (was 60%), 62.5% at 18 (was 50%), 50% at 17 (was 39.5%) and 40% at 16 (was 34.5%); at 15 it stays at 30% [3]. The amounts in euros are in the list above.",
         },
         {
           h2: "Is the minimum wage also a fair salary?",
@@ -5828,7 +5841,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "4 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Sollicitatiegesprek: welke vragen zijn niet toegestaan?",
       en: "Job interview: which questions are not allowed?",
@@ -5904,6 +5917,12 @@ export const BLOG_POSTS: BlogPost[] = [
         year: "2023",
         accessed: "2026-10-11",
       },
+      {
+        title: "Werkgevers moeten loonverschillen tussen mannen en vrouwen tegengaan",
+        publisher: "Ondernemersplein (Rijksoverheid)",
+        url: "https://ondernemersplein.overheid.nl/wetswijzigingen/werkgevers-moeten-loonverschillen-tussen-mannen-en-vrouwen-tegengaan/",
+        accessed: "2026-12-24",
+      },
     ],
     body: {
       nl: [
@@ -5914,7 +5933,7 @@ export const BLOG_POSTS: BlogPost[] = [
           h2: "Wat mag een werkgever niet vragen?",
           ul: [
             "Gezondheid. Een werkgever mag niet vragen of je een ziekte of beperking hebt, en ook niet naar je ziekteverzuim in het verleden. Je hoeft alleen iets te vertellen als het direct van belang is voor de functie, bijvoorbeeld omdat je belangrijke onderdelen ervan niet kunt uitvoeren [2].",
-            "Zwangerschap en kinderwens. Je bent niet verplicht te vertellen dat je zwanger bent of wilt worden. Wordt je ernaar gevraagd, dan hoef je de vraag niet naar waarheid te beantwoorden. Een werkgever mag je niet afwijzen omdat je zwanger bent of wilt worden [2]. Ondernemersplein noemt vragen over gezin of kinderwens ook als vragen die niet gesteld mogen worden [1].",
+            "Zwangerschap en kinderwens. Je bent niet verplicht te vertellen dat je zwanger bent of wilt worden. Word je ernaar gevraagd, dan hoef je de vraag niet naar waarheid te beantwoorden. Een werkgever mag je niet afwijzen omdat je zwanger bent of wilt worden [2]. Ondernemersplein noemt vragen over gezin of kinderwens ook als vragen die niet gesteld mogen worden [1].",
             "Strafrechtelijk verleden. Een werkgever mag hier niet naar vragen, tenzij het een functie betreft waarvoor dat van belang is; meestal volstaat een verklaring omtrent het gedrag (VOG) [3].",
             "BSN. Dat mag een werkgever pas vragen als je in dienst komt; een uitzondering geldt om na te gaan of je tot de doelgroep van de banenafspraak behoort [3].",
             "Een kopie van je identiteitsbewijs. Een werkgever mag je identiteit controleren door je het origineel te laten zien, maar mag in de sollicitatiefase geen kopie, scan of foto maken. Bij indiensttreding is de werkgever wettelijk verplicht een kopie te bewaren [3].",
@@ -5930,14 +5949,14 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "En vragen naar je vorige salaris?",
-          p: "De Europese richtlijn loontransparantie bepaalt dat werkgevers sollicitanten niet mogen vragen naar hun beloning in huidige of eerdere arbeidsverhoudingen (artikel 5) [7]. De uiterste datum voor omzetting in nationaal recht was 7 juni 2026 [7]. Het Nederlandse wetsvoorstel is op 21 mei 2026 ingediend bij de Tweede Kamer, bevat een verbod om in gesprekken over arbeidsvoorwaarden te vragen naar het laatstverdiende salaris, moet nog door beide Kamers worden goedgekeurd en moet volgens de Rijksoverheid per 1 januari 2027 in werking treden [4]. Stand per 11 oktober 2026; in ons artikel over loontransparantie lees je meer.",
+          p: "De Europese richtlijn loontransparantie bepaalt dat werkgevers sollicitanten niet mogen vragen naar hun beloning in huidige of eerdere arbeidsverhoudingen (artikel 5) [7]. De uiterste datum voor omzetting in nationaal recht was 7 juni 2026 [7]. Het Nederlandse wetsvoorstel is op 21 mei 2026 ingediend bij de Tweede Kamer, bevat een verbod om in gesprekken over arbeidsvoorwaarden te vragen naar het laatstverdiende salaris, moet nog door beide Kamers worden goedgekeurd [4] en gaat naar verwachting in op 1 juli 2027 [8]. Stand per 24 december 2026; in ons artikel over loontransparantie lees je meer.",
         },
         {
           h2: "Wat kun je als sollicitant doen?",
           ul: [
             "Antwoord op wat voor de functie relevant is en vraag zo nodig waarom een vraag wordt gesteld",
             "Vraag hoe lang je gegevens worden bewaard en wat er met je cv gebeurt als je niet wordt aangenomen",
-            "Ga eerst met vragen of klachten naar de organisatie zelf; komt je er samen niet uit, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens [2]",
+            "Ga eerst met vragen of klachten naar de organisatie zelf; kom je er samen niet uit, dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens [2]",
           ],
         },
         {
@@ -5974,7 +5993,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "And questions about your previous salary?",
-          p: "The EU pay transparency directive provides that employers may not ask applicants about their pay in current or previous employment (Article 5) [7]. The deadline for transposition into national law was 7 June 2026 [7]. The Dutch bill was submitted to the House of Representatives on 21 May 2026, contains a ban on asking about the last salary earned in talks about employment conditions, still has to be approved by both Chambers and, according to the Dutch government, is intended to take effect on 1 January 2027 [4]. Position as of 11 October 2026; read more in our article on pay transparency.",
+          p: "The EU pay transparency directive provides that employers may not ask applicants about their pay in current or previous employment (Article 5) [7]. The deadline for transposition into national law was 7 June 2026 [7]. The Dutch bill was submitted to the House of Representatives on 21 May 2026, contains a ban on asking about the last salary earned in talks about employment conditions, still has to be approved by both Chambers [4] and is expected to take effect on 1 July 2027 [8]. Position as of 24 December 2026; read more in our article on pay transparency.",
         },
         {
           h2: "What can you do as an applicant?",
@@ -6014,7 +6033,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Loontransparantie: salaris in je vacature vermelden?",
       en: "Pay transparency: stating salary in your job ad?",
@@ -6057,17 +6076,23 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
+      },
+      {
+        title: "Werkgevers moeten loonverschillen tussen mannen en vrouwen tegengaan",
+        publisher: "Ondernemersplein (Rijksoverheid)",
+        url: "https://ondernemersplein.overheid.nl/wetswijzigingen/werkgevers-moeten-loonverschillen-tussen-mannen-en-vrouwen-tegengaan/",
+        accessed: "2026-12-24",
       },
     ],
     body: {
       nl: [
         {
-          p: "Salaris in je vacature wordt de norm. De Europese richtlijn loontransparantie (EU) 2023/970 geeft sollicitanten het recht om vóór het gesprek informatie te krijgen over de aanvangsbeloning of de bandbreedte voor de functie, bijvoorbeeld in een gepubliceerde vacature, en verbiedt vragen naar iemands salarisgeschiedenis [1]. Nederland had de richtlijn uiterlijk 7 juni 2026 moeten omzetten [1]. Het wetsvoorstel is op 21 mei 2026 ingediend bij de Tweede Kamer en moet per 1 januari 2027 ingaan, maar heeft nog geen goedkeuring van beide Kamers [2].",
+          p: "Salaris in je vacature wordt de norm. De Europese richtlijn loontransparantie (EU) 2023/970 geeft sollicitanten het recht om vóór het gesprek informatie te krijgen over de aanvangsbeloning of de bandbreedte voor de functie, bijvoorbeeld in een gepubliceerde vacature, en verbiedt vragen naar iemands salarisgeschiedenis [1]. Nederland had de richtlijn uiterlijk 7 juni 2026 moeten omzetten [1]. Het wetsvoorstel is op 21 mei 2026 ingediend bij de Tweede Kamer en heeft nog geen goedkeuring van beide Kamers [2]; naar verwachting gaat de wet in op 1 juli 2027 [4].",
         },
         {
           h2: "Wat zegt de richtlijn over sollicitanten?",
@@ -6080,7 +6105,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat is de stand in Nederland op 11 oktober 2026?",
-          p: "Volgens de Rijksoverheid diende het kabinet op 21 mei 2026 een wetsvoorstel in bij de Tweede Kamer dat de richtlijn omzet. Het voorstel bevat onder meer een verbod om in gesprekken over arbeidsvoorwaarden te vragen naar het laatstverdiende salaris en de verplichting om een objectief systeem te hebben voor het waarderen en indelen van functies. Organisaties met meer dan 100 werknemers gaan regelmatig rapporteren over loonverschillen: werkgevers met ten minste 150 werknemers voor het eerst uiterlijk 7 juni 2028 over 2027, werkgevers met 100 tot 150 werknemers in 2031 over 2030. Het is de bedoeling dat het wetsvoorstel op 1 januari 2027 in werking treedt; het moet daarvoor nog door de Tweede en Eerste Kamer [2]. De omzettingstermijn van de richtlijn is dus verstreken terwijl de behandeling nog loopt [1][2].",
+          p: "Volgens de Rijksoverheid diende het kabinet op 21 mei 2026 een wetsvoorstel in bij de Tweede Kamer dat de richtlijn omzet. Het voorstel bevat onder meer een verbod om in gesprekken over arbeidsvoorwaarden te vragen naar het laatstverdiende salaris en de verplichting om een objectief systeem te hebben voor het waarderen en indelen van functies. Organisaties met meer dan 100 werknemers gaan regelmatig rapporteren over loonverschillen: werkgevers met ten minste 150 werknemers voor het eerst uiterlijk 7 juni 2028 over 2027, werkgevers met 100 tot 150 werknemers in 2031 over 2030. De wet gaat naar verwachting in op 1 juli 2027; het voorstel moet daarvoor nog door de Tweede en Eerste Kamer [4]. De omzettingstermijn van de richtlijn is dus verstreken terwijl de behandeling nog loopt [1][2].",
         },
         {
           h2: "Waarom noem je nu al een bandbreedte?",
@@ -6089,7 +6114,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "Wat betekent dit voor juniorfuncties en werkstudenten?",
           ul: [
-            "De ondergrens blijft het wettelijk minimumloon: per 1 juli 2026 € 14,99 per uur vanaf 21 jaar en lagere bedragen per leeftijd voor 15 tot en met 20 jaar [3]. Een bandbreedte kan daar niet onder liggen.",
+            "De ondergrens blijft het wettelijk minimumloon: per 1 januari 2027 € 15,29 per uur vanaf 21 jaar en lagere bedragen per leeftijd voor 15 tot en met 20 jaar [3]. Een bandbreedte kan daar niet onder liggen.",
             "Het verbod om naar salarisgeschiedenis te vragen raakt vooral sollicitanten met eerdere banen; een student met weinig ervaring heeft die vaak niet. Een bandbreedte op basis van de functie in plaats van het verleden past daarbij.",
             "Vacatures en functiebenamingen moeten volgens de richtlijn genderneutraal zijn [1].",
           ],
@@ -6107,7 +6132,7 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
       en: [
         {
-          p: "Salary in your job ad is becoming the norm. The EU pay transparency directive (EU) 2023/970 gives applicants the right to receive, before the interview, information about the starting pay or range for the role, for example in a published job ad, and prohibits asking about someone's pay history [1]. The Netherlands should have transposed the directive by 7 June 2026 [1]. The bill was submitted to the House of Representatives on 21 May 2026 and is due to take effect on 1 January 2027, but hasn't yet been approved by both Chambers [2].",
+          p: "Salary in your job ad is becoming the norm. The EU pay transparency directive (EU) 2023/970 gives applicants the right to receive, before the interview, information about the starting pay or range for the role, for example in a published job ad, and prohibits asking about someone's pay history [1]. The Netherlands should have transposed the directive by 7 June 2026 [1]. The bill was submitted to the House of Representatives on 21 May 2026 and hasn't yet been approved by both Chambers [2]; the law is expected to take effect on 1 July 2027 [4].",
         },
         {
           h2: "What does the directive say about applicants?",
@@ -6120,7 +6145,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Where does the Netherlands stand on 11 October 2026?",
-          p: "According to the Dutch government, the cabinet submitted a bill transposing the directive to the House of Representatives on 21 May 2026. The bill includes, among other things, a ban on asking about the last salary earned in talks on employment conditions and an obligation to have an objective system for valuing and classifying jobs. Organisations with more than 100 employees will report regularly on pay differences: employers with at least 150 employees for the first time by 7 June 2028 about 2027, employers with 100 to 150 employees in 2031 about 2030. The bill is intended to take effect on 1 January 2027; it still has to pass the House of Representatives and the Senate [2]. The transposition deadline of the directive has therefore passed while the parliamentary process is ongoing [1][2].",
+          p: "According to the Dutch government, the cabinet submitted a bill transposing the directive to the House of Representatives on 21 May 2026. The bill includes, among other things, a ban on asking about the last salary earned in talks on employment conditions and an obligation to have an objective system for valuing and classifying jobs. Organisations with more than 100 employees will report regularly on pay differences: employers with at least 150 employees for the first time by 7 June 2028 about 2027, employers with 100 to 150 employees in 2031 about 2030. The law is expected to take effect on 1 July 2027; the bill still has to pass the House of Representatives and the Senate [4]. The transposition deadline of the directive has therefore passed while the parliamentary process is ongoing [1][2].",
         },
         {
           h2: "Why state a range now?",
@@ -6129,7 +6154,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "What does this mean for junior roles and working students?",
           ul: [
-            "The floor remains the statutory minimum wage: as of 1 July 2026 € 14.99 per hour from age 21 and lower amounts by age for 15 to 20 [3]. A range can't fall below that.",
+            "The floor remains the statutory minimum wage: as of 1 January 2027 € 15.29 per hour from age 21 and lower amounts by age for 15 to 20 [3]. A range can't fall below that.",
             "The ban on asking about pay history mainly affects applicants with earlier jobs; a student with little experience often has none. A range based on the role rather than the past fits that.",
             "According to the directive, job ads and job titles must be gender-neutral [1].",
           ],
@@ -6207,13 +6232,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
@@ -6368,13 +6393,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -6470,7 +6495,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Schade door een fout op het werk: wie is aansprakelijk?",
       en: "Damage from a mistake at work: who is liable?",
@@ -6543,7 +6568,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Reken erop dat je zelf de schade draagt van normale fouten van een werkstudent, ook als een klant schade lijdt waarvoor jij tot vergoeding bent gehouden",
             "Controleer je bedrijfsaansprakelijkheidsverzekering. Ondernemersplein noemt dat een werkgever verantwoordelijk is voor schade die een stagiair veroorzaakt of oploopt, en adviseert de verzekering te controleren of af te sluiten [3]",
-            "Beperk het risico met begeleiding, werkafspraken en vier-ogenprincipes voor werk met financiële of juridische gevolgen",
+            "Beperk het risico met begeleiding, werkafspraken en het vierogenprincipe voor werk met financiële of juridische gevolgen",
             "Wil je afwijken van de hoofdregel, dan kan dat alleen schriftelijk en voor zover de werknemer verzekerd is [1]",
           ],
         },
@@ -6740,7 +6765,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudentpositie vinden: stappen, kanalen en tips",
       en: "Finding a working-student job: steps, channels, tips",
@@ -6784,15 +6809,15 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Bijverdienen",
@@ -6832,7 +6857,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat vraag je vooraf over salaris en uren?",
-          p: "Per 1 juli 2026 is het wettelijk minimumloon € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen per leeftijd voor 15 tot en met 20 jaar [4]. Je werkgever mag dus niet onder die ondergrens zitten; zie ons artikel over het minimumloon voor werkstudenten. Vraag naar het uurtarief, het aantal uren per week, de duur van het contract, de proeftijd en wat er rond tentamens is afgesproken, en vraag om dit schriftelijk.",
+          p: "Per 1 januari 2027 is het wettelijk minimumloon € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen per leeftijd voor 15 tot en met 20 jaar [4]. Je werkgever mag dus niet onder die ondergrens zitten; zie ons artikel over het minimumloon voor werkstudenten. Vraag naar het uurtarief, het aantal uren per week, de duur van het contract, de proeftijd en wat er rond tentamens is afgesproken, en vraag om dit schriftelijk.",
         },
         {
           h2: "Kun je naast je studie zoveel werken als je wilt?",
@@ -6863,7 +6888,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you ask in advance about pay and hours?",
-          p: "As of 1 July 2026 the statutory minimum wage is € 14.99 gross per hour from age 21, with lower amounts by age for 15 to 20 [4]. Your employer may therefore not go below that floor; see our article on the minimum wage for working students. Ask about the hourly rate, the hours per week, the length of the contract, the probation period and what has been agreed around exams, and ask for it in writing.",
+          p: "As of 1 January 2027 the statutory minimum wage is € 15.29 gross per hour from age 21, with lower amounts by age for 15 to 20 [4]. Your employer may therefore not go below that floor; see our article on the minimum wage for working students. Ask about the hourly rate, the hours per week, the length of the contract, the probation period and what has been agreed around exams, and ask for it in writing.",
         },
         {
           h2: "Can you work as much as you like next to your studies?",
@@ -7183,7 +7208,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "4 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Tijdelijk contract opzeggen: mag dat en hoe?",
       en: "Ending a fixed-term contract early: rules and notice",
@@ -7252,6 +7277,12 @@ export const BLOG_POSTS: BlogPost[] = [
         url: "https://www.rijksoverheid.nl/vraag-en-antwoord/vakantiedagen-en-vakantiegeld/hoe-kan-ik-mijn-vakantiedagen-opnemen",
         accessed: "2026-10-11",
       },
+      {
+        title: "Wanneer heb ik recht op een WW-uitkering?",
+        publisher: "Rijksoverheid",
+        url: "https://www.rijksoverheid.nl/onderwerpen/ww-uitkering/vraag-en-antwoord/wanneer-heb-ik-recht-op-een-ww-uitkering",
+        accessed: "2026-12-24",
+      },
     ],
     body: {
       nl: [
@@ -7277,7 +7308,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "Wat zijn de gevolgen als je zelf stopt?",
           ul: [
-            "WW. Neem je zelf ontslag, dan heb je tijdens de proeftijd geen recht op WW [3]; ook bij een beëindiging met wederzijds goedvinden kan de uitkering worden geweigerd [4].",
+            "WW. Neem je zelf ontslag, dan heb je alleen in uitzonderingssituaties recht op WW, ook na de proeftijd [8]; bij een beëindiging met wederzijds goedvinden kan de uitkering ook worden geweigerd [4].",
             "Transitievergoeding. Zeg je zelf op of weiger je een verlenging, dan heb je alleen recht op een transitievergoeding bij ernstig verwijtbaar handelen van de werkgever [6].",
             "Vakantie-uren. Heb je bij een overstap nog vakantie-uren over die je niet meer kunt opnemen, dan krijg je ze uitbetaald [7].",
           ],
@@ -7319,7 +7350,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "What are the consequences if you stop yourself?",
           ul: [
-            "Unemployment benefit. If you resign yourself, you have no right to unemployment benefit during probation [3]; with termination by mutual consent, the benefit can also be refused [4].",
+            "Unemployment benefit. If you resign yourself, you only have a right to unemployment benefit in exceptional situations, also after probation [8]; with termination by mutual consent, the benefit can also be refused [4].",
             "Transition payment. If you resign or refuse an extension, you only have a right to a transition payment in case of seriously culpable conduct by the employer [6].",
             "Holiday hours. If you have holiday hours left that you can no longer take when moving on, they're paid out to you [7].",
           ],
@@ -7497,7 +7528,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Nepvacature herkennen: signalen en wat te doen",
       en: "Fake job ad: warning signs and what to do",
@@ -7580,7 +7611,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "Wat is normaal bij een echte werkgever?",
           ul: [
-            "Een werkgever mag volgens de Autoriteit Persoonsgegevens in de sollicitatiefase geen kopie, scan of foto van je identiteitsbewijs vragen en ook geen burgerservicenummer; wel mag hij je originele document laten zien om je identiteit te controleren [3]. Dat mag pas als je in dienst komt.",
+            "Een werkgever mag volgens de Autoriteit Persoonsgegevens in de sollicitatiefase geen kopie, scan of foto van je identiteitsbewijs vragen en ook geen burgerservicenummer; wel mag hij vragen of je je originele document laat zien om je identiteit te controleren. Een kopie en je burgerservicenummer mag hij pas vragen als je in dienst komt [3].",
             "Een werkgever moet je binnen een week na indiensttreding een aantal gegevens schriftelijk meedelen, zoals het salaris, het aantal uren en de functie [4].",
             "Jij betaalt niet om te mogen werken; de werkgever betaalt jou loon.",
           ],
@@ -7624,7 +7655,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "What's normal with a real employer?",
           ul: [
-            "According to the Dutch data protection authority, an employer may not ask for a copy, scan or photo of your identity document in the application stage, nor for your citizen service number; it may, however, ask to see your original document to check your identity [3]. That's only allowed once you start working there.",
+            "According to the Dutch data protection authority, an employer may not ask for a copy, scan or photo of your identity document in the application stage, nor for your citizen service number; it may, however, ask to see your original document to check your identity. A copy and your citizen service number may only be requested once you start working there [3].",
             "An employer must give you certain details in writing within one week of starting, such as the salary, the hours and the job [4].",
             "You don't pay to be allowed to work; the employer pays you wages.",
           ],
@@ -7667,7 +7698,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "3 min", en: "3 min" },
     published: "2026-10-11",
-    updated: "2026-10-11",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Talentpool of recruitmentbureau: kosten en privacy",
       en: "Talent pool or recruitment agency: cost and privacy",
@@ -7704,7 +7735,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
       {
@@ -7717,7 +7748,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Privacybeleid",
         publisher: "VOIDS",
-        url: "https://voids.agency/privacy",
+        url: "https://www.voids.agency/privacy",
         accessed: "2026-10-11",
       },
       {
@@ -7726,6 +7757,12 @@ export const BLOG_POSTS: BlogPost[] = [
         url: "https://www.autoriteitpersoonsgegevens.nl/nl/actueel/boete-voor-recruitmentbedrijf-om-negeren-verwijderverzoeken",
         year: "2024",
         accessed: "2026-10-11",
+      },
+      {
+        title: "Geen arbeidsovereenkomst, maar wel arbeidsbemiddeling (over de Waadi)",
+        publisher: "Rechtbank Amsterdam",
+        url: "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/geen-arbeidsovereenkomst-maar-wel-arbeidsbemiddeling",
+        accessed: "2026-12-24",
       },
     ],
     body: {
@@ -7739,7 +7776,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat kost het jou?",
-          p: "Volgens de Fraudehelpdesk moet je niet betalen voor werk waarvoor jij juist betaald moet worden [1]. Dat is geen wettelijke regel maar een waarschuwing voor oplichting; zie ons artikel over nepvacatures. Bij VOIDS kost meedoen niets en betalen de bedrijven waar we mensen plaatsen [2].",
+          p: "Volgens de Fraudehelpdesk moet je niet betalen voor werk waarvoor jij juist betaald moet worden [1]. Een bureau dat bemiddelt naar werk mag daar volgens de Waadi ook geen vergoeding voor vragen aan de werkzoekende [6]. Hoe je oplichting herkent, lees je in ons artikel over nepvacatures. Bij VOIDS kost meedoen niets en betalen de bedrijven waar we mensen plaatsen [2].",
         },
         {
           h2: "Hoe lang mag een bureau je gegevens bewaren?",
@@ -7751,7 +7788,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Inzage: je mag weten welke gegevens een organisatie van je heeft [3]",
             "Correctie: je kunt vragen onjuiste of ontbrekende gegevens aan te passen of aan te vullen [3]",
             "Verwijdering: in sommige gevallen kun je vragen je gegevens te wissen [3]. De AP legde in 2020 een boete van € 6.000 op aan een recruitmentbedrijf dat de gegevens van drie mensen niet had verwijderd nadat zij daarom hadden gevraagd; de boete werd in 2024 openbaar gemaakt [5]",
-            "Klacht: ga eerst naar de organisatie zelf; komt je er niet uit, dan kun je een klacht indienen bij de AP [3]",
+            "Klacht: ga eerst naar de organisatie zelf; kom je er niet uit, dan kun je een klacht indienen bij de AP [3]",
           ],
         },
         {
@@ -7778,7 +7815,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What does it cost you?",
-          p: "According to the Fraud Helpdesk you shouldn't pay for work for which you should be the one being paid [1]. That's not a statutory rule but a warning against fraud; see our article on fake job ads. At VOIDS taking part costs nothing and the companies where we place people pay [2].",
+          p: "According to the Fraud Helpdesk you shouldn't pay for work for which you should be the one being paid [1]. Under Dutch law (the Waadi), an agency that mediates between people and jobs may not charge the job seeker for it either [6]. How to recognise fraud is in our article on fake job ads. At VOIDS taking part costs nothing and the companies where we place people pay [2].",
         },
         {
           h2: "How long may an agency keep your data?",
@@ -7983,7 +8020,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "7 min", en: "7 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Motivatiebrief werkstudent: opbouw en voorbeeldbrief",
       en: "Working student cover letter: structure and example",
@@ -8014,7 +8051,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
     ],
@@ -8097,7 +8134,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Lengte, taal en aanhef",
-          p: "Houd het op een halve tot hooguit één pagina. Recruiters lezen veel brieven achter elkaar; drie sterke alinea's zeggen meer dan een volle pagina algemene zinnen. Schrijf in de taal van de vacature: is die in het Engels, dan schrijf je in het Engels. Gebruik een naam in de aanhef als je die kunt vinden, en kies tussen je en u op basis van hoe het bedrijf zelf schrijft. Vraagt een vacature om een korte motivatie in een formulier, gebruik dan dezelfde opbouw in een paar zinnen.",
+          p: "Houd het op een halve tot hooguit één pagina. Recruiters lezen veel brieven achter elkaar; een paar sterke alinea's zeggen meer dan een volle pagina algemene zinnen. Schrijf in de taal van de vacature: is die in het Engels, dan schrijf je in het Engels. Gebruik een naam in de aanhef als je die kunt vinden, en kies tussen je en u op basis van hoe het bedrijf zelf schrijft. Vraagt een vacature om een korte motivatie in een formulier, gebruik dan dezelfde opbouw in een paar zinnen.",
         },
         {
           h2: "Fouten die we het vaakst zien",
@@ -8206,7 +8243,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Length, language and greeting",
-          p: "Keep it to half a page, one page at most. Recruiters read many letters in a row; three strong paragraphs say more than a full page of general sentences. Write in the language of the vacancy: if it's in English, write in English. Use a name in the greeting if you can find one, and match the level of formality to how the company writes itself. If a vacancy asks for a short motivation in a form, use the same structure in a few sentences.",
+          p: "Keep it to half a page, one page at most. Recruiters read many letters in a row; a few strong paragraphs say more than a full page of general sentences. Write in the language of the vacancy: if it's in English, write in English. Use a name in the greeting if you can find one, and match the level of formality to how the company writes itself. If a vacancy asks for a short motivation in a form, use the same structure in a few sentences.",
         },
         {
           h2: "Mistakes we see most often",
@@ -8553,7 +8590,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "8 min", en: "8 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Sollicitatiegesprek werkstudent: vragen en voorbereiding",
       en: "Working student interview: questions and preparation",
@@ -8590,11 +8627,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Personal data of applicants",
@@ -8641,7 +8678,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat zeg je over salaris?",
-          p: "Zoek vooraf uit wat redelijk is. Per 1 juli 2026 is het wettelijk minimumloon € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor 15 tot en met 20 jaar [2]; daaronder mag een werkgever niet gaan. Vraagt men naar je verwachting, noem dan een bandbreedte en vraag welke ruimte er is. Vraag ook naar reiskosten en het soort contract. Meer achtergrond staat in ons artikel over het minimumloon en in ons artikel over wat een werkstudent gemiddeld verdient.",
+          p: "Zoek vooraf uit wat redelijk is. Per 1 januari 2027 is het wettelijk minimumloon € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen voor 15 tot en met 20 jaar [2]; daaronder mag een werkgever niet gaan. Vraagt men naar je verwachting, noem dan een bandbreedte en vraag welke ruimte er is. Vraag ook naar reiskosten en het soort contract. Meer achtergrond staat in ons artikel over het minimumloon en in ons artikel over wat een werkstudent gemiddeld verdient.",
         },
         {
           h2: "Vragen die jij stelt",
@@ -8690,7 +8727,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Hoe lang duurt een sollicitatiegesprek voor een werkstudentpositie? Dat verschilt per werkgever. Vraag het bij het inplannen, dan kun je je tijd en je antwoorden erop afstemmen. Ook goed om te vragen: met wie je spreekt en of er een tweede ronde of opdracht volgt.",
         },
         {
-          p: "Wat neem je mee naar een sollicitatiegesprek? Je cv, de vacature, je eigen vragen en iets om aantekeningen op te maken. Online houd je diezelfde dingen open in een apart venster. Een identiteitsbewijs of je burgerservicenummer hoef je in deze fase niet te geven; volgens de Autoriteit Persoonsgegevens mag een werkgever daar pas om vragen als je in dienst komt [3].",
+          p: "Wat neem je mee naar een sollicitatiegesprek? Je cv, de vacature, je eigen vragen en iets om aantekeningen op te maken. Online houd je diezelfde dingen open in een apart venster. Een kopie van je identiteitsbewijs of je burgerservicenummer hoef je in deze fase niet te geven; volgens de Autoriteit Persoonsgegevens mag een werkgever daar pas om vragen als je in dienst komt [3].",
         },
         {
           p: "Wat zeg je als je een vraag niet kunt beantwoorden? Zeg eerlijk dat je even moet nadenken, of dat je het niet weet en hoe je het zou uitzoeken. Dat zegt meer over hoe je werkt dan een verzonnen antwoord. Een korte stilte is geen probleem.",
@@ -8735,7 +8772,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you say about pay?",
-          p: "Find out in advance what's reasonable. As of 1 July 2026 the statutory minimum wage is € 14.99 gross per hour from age 21, with lower amounts for ages 15 to 20 [2]; an employer may not go below that. If you're asked about your expectations, give a range and ask how much room there is. Also ask about travel expenses and the type of contract. More background is in our article on the minimum wage and in our article on what a working student earns on average.",
+          p: "Find out in advance what's reasonable. As of 1 January 2027 the statutory minimum wage is € 15.29 gross per hour from age 21, with lower amounts for ages 15 to 20 [2]; an employer may not go below that. If you're asked about your expectations, give a range and ask how much room there is. Also ask about travel expenses and the type of contract. More background is in our article on the minimum wage and in our article on what a working student earns on average.",
         },
         {
           h2: "Questions you ask",
@@ -8784,7 +8821,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "How long does an interview for a working-student role take? That varies by employer. Ask when you schedule it, so you can plan your time and answers around it. Also worth asking: who you'll be speaking to and whether a second round or assignment follows.",
         },
         {
-          p: "What should you bring to an interview? Your CV, the vacancy, your own questions and something to take notes on. Online, keep the same things open in a separate window. You don't need to provide an identity document or your citizen service number at this stage; according to the Dutch data protection authority, an employer may only ask for these once you start working there [3].",
+          p: "What should you bring to an interview? Your CV, the vacancy, your own questions and something to take notes on. Online, keep the same things open in a separate window. You don't need to provide a copy of your identity document or your citizen service number at this stage; according to the Dutch data protection authority, an employer may only ask for these once you start working there [3].",
         },
         {
           p: "What do you say if you can't answer a question? Say honestly that you need a moment to think, or that you don't know and how you'd find out. That says more about how you work than a made-up answer. A short silence is no problem.",
@@ -8813,7 +8850,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent Amsterdam: relevante bijbaan vinden",
       en: "Working student Amsterdam: find a relevant student job",
@@ -8859,11 +8896,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-12-09",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werkvergunning werkstudent",
@@ -8874,7 +8911,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -8927,7 +8964,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat verdien je als werkstudent in Amsterdam?",
-          p: "Het wettelijk minimumloon is in Amsterdam niet anders dan elders in het land: per 1 juli 2026 is het € 14,99 bruto per uur vanaf 21 jaar, en lager voor wie jonger is [4]. Wat je daarboven krijgt, hangt af van de rol, je studiefase en de werkgever. Reken in Amsterdam goed uit wat je overhoudt na reiskosten en huur, en onderhandel rustig als je al relevante ervaring hebt. Richtbedragen en argumenten vind je in ons artikel over een eerlijk uurtarief voor werkstudenten.",
+          p: "Het wettelijk minimumloon is in Amsterdam niet anders dan elders in het land: per 1 januari 2027 is het € 15,29 bruto per uur vanaf 21 jaar, en lager voor wie jonger is [4]. Wat je daarboven krijgt, hangt af van de rol, je studiefase en de werkgever. Reken in Amsterdam goed uit wat je overhoudt na reiskosten en huur, en onderhandel rustig als je al relevante ervaring hebt. Richtbedragen en argumenten vind je in ons artikel over een eerlijk uurtarief voor werkstudenten.",
         },
         {
           h2: "Internationale student in Amsterdam",
@@ -8956,7 +8993,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Veelgestelde vragen",
-          p: "Hoeveel verdient een werkstudent in Amsterdam? Minimaal het wettelijk minimumloon, vanaf 21 jaar € 14,99 bruto per uur per 1 juli 2026 [4]. Er is geen apart Amsterdams tarief. Veel hangt af van de rol en wat je al kunt.",
+          p: "Hoeveel verdient een werkstudent in Amsterdam? Minimaal het wettelijk minimumloon, vanaf 21 jaar € 15,29 bruto per uur per 1 januari 2027 [4]. Er is geen apart Amsterdams tarief. Veel hangt af van de rol en wat je al kunt.",
         },
         {
           p: "Kun je in Amsterdam werkstudent zijn zonder Nederlands te spreken? Ja, er zijn veel rollen waarin Engels de voertaal is, vooral bij internationale bedrijven en scale-ups. Voor rollen met Nederlandse klanten is Nederlands vaak wel nodig. Ook basiskennis helpt je in het team.",
@@ -9016,7 +9053,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you earn as a working student in Amsterdam?",
-          p: "The statutory minimum wage in Amsterdam is no different from the rest of the country: as of 1 July 2026 it is € 14.99 gross per hour from age 21, and lower for younger workers [4]. What you get on top of that depends on the role, your stage of study and the employer. In Amsterdam, work out carefully what you keep after travel costs and rent, and negotiate calmly if you already have relevant experience. Benchmarks and arguments are in our article on a fair hourly rate for working students.",
+          p: "The statutory minimum wage in Amsterdam is no different from the rest of the country: as of 1 January 2027 it is € 15.29 gross per hour from age 21, and lower for younger workers [4]. What you get on top of that depends on the role, your stage of study and the employer. In Amsterdam, work out carefully what you keep after travel costs and rent, and negotiate calmly if you already have relevant experience. Benchmarks and arguments are in our article on a fair hourly rate for working students.",
         },
         {
           h2: "International student in Amsterdam",
@@ -9045,7 +9082,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Frequently asked questions",
-          p: "How much does a working student earn in Amsterdam? At least the statutory minimum wage, which from age 21 is € 14.99 gross per hour as of 1 July 2026 [4]. There's no separate Amsterdam rate. A lot depends on the role and what you can already do.",
+          p: "How much does a working student earn in Amsterdam? At least the statutory minimum wage, which from age 21 is € 15.29 gross per hour as of 1 January 2027 [4]. There's no separate Amsterdam rate. A lot depends on the role and what you can already do.",
         },
         {
           p: "Can you be a working student in Amsterdam without speaking Dutch? Yes, many roles use English as the working language, especially at international companies and scale-ups. Roles with Dutch clients often do require Dutch. Even basic Dutch helps you in the team.",
@@ -9108,7 +9145,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -9385,19 +9422,19 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
     ],
@@ -9706,7 +9743,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Taken voor een werkstudent: voorbeelden per afdeling",
       en: "Tasks for a working student: examples per department",
@@ -9804,7 +9841,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "16 uur, twee dagen: één hoofdverantwoordelijkheid, zoals een kanaal of een proces, plus een paar vaste terugkerende taken.",
             "20 uur: één hoofdverantwoordelijkheid plus één afgebakend project van een paar weken.",
             "24 uur, drie dagen: één hoofdverantwoordelijkheid, één project en ruimte om collega's te ondersteunen.",
-            "Liever twee aaneengesloten dagen dan vier halve: halve dagen kosten relatief veel opstarttijd.",
+            "Liever twee hele dagen dan vier halve: halve dagen kosten relatief veel opstarttijd.",
             "Leg werk met harde deadlines op de vaste werkdagen, niet op de dag ervoor.",
           ],
         },
@@ -9843,7 +9880,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wie begeleidt, en hoeveel tijd kost dat?",
-          p: "Een werkstudent met een eigen onderdeel heeft één vast aanspreekpunt nodig, niet een team waar iedereen af en toe iets vraagt. Reken in de eerste weken op dagelijks even contact en een paar momenten om mee te kijken. Daarna volstaat meestal een vaste weekcheck van een kwartier en een snelle reactie op vragen op de werkdagen. Spreek ook af wie het werk overneemt of bewaakt als de begeleider op vakantie is. Hoe je de eerste maand inricht, staat in ons artikel over een werkstudent onboarden in de eerste maand.",
+          p: "Een werkstudent met een eigen onderdeel heeft één vast aanspreekpunt nodig, niet een team waar iedereen af en toe iets vraagt. Reken in de eerste weken op kort contact op elke werkdag en een paar momenten om mee te kijken. Daarna volstaat meestal een vaste weekcheck van een kwartier en een snelle reactie op vragen op de werkdagen. Spreek ook af wie het werk overneemt of bewaakt als de begeleider op vakantie is. Hoe je de eerste maand inricht, staat in ons artikel over een werkstudent onboarden in de eerste maand.",
         },
         {
           h2: "Wat past minder goed?",
@@ -10008,7 +10045,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent werven in Amsterdam: tips voor werkgevers",
       en: "Hiring working students in Amsterdam: employer tips",
@@ -10060,28 +10097,28 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -10140,7 +10177,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat betaal je?",
-          p: "Het wettelijk minimumloon is per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [5]. In een stad met hoge woonlasten maakt een eerlijk uurloon je vacature aantrekkelijker en verlaagt het de kans dat iemand na een paar maanden vertrekt. Hoe een werkstudent zich verhoudt tot een starter, lees je in ons artikel over de kosten van een werkstudent tegenover een starter.",
+          p: "Het wettelijk minimumloon is per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [5]. In een stad met hoge woonlasten maakt een eerlijk uurloon je vacature aantrekkelijker en verlaagt het de kans dat iemand na een paar maanden vertrekt. Hoe een werkstudent zich verhoudt tot een starter, lees je in ons artikel over de kosten van een werkstudent tegenover een starter.",
         },
         {
           h2: "Zelf werven of met VOIDS",
@@ -10218,7 +10255,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you pay?",
-          p: "As of 1 July 2026, the statutory minimum wage is € 14.99 gross per hour from age 21, with lower amounts for younger employees [5]. In a city with high housing costs, a fair hourly wage makes your vacancy more attractive and lowers the chance that someone leaves after a few months. How a working student compares with a starter is in our article on the cost of a working student compared with a starter.",
+          p: "As of 1 January 2027, the statutory minimum wage is € 15.29 gross per hour from age 21, with lower amounts for younger employees [5]. In a city with high housing costs, a fair hourly wage makes your vacancy more attractive and lowers the chance that someone leaves after a few months. How a working student compares with a starter is in our article on the cost of a working student compared with a starter.",
         },
         {
           h2: "Recruit yourself or with VOIDS",
@@ -10308,7 +10345,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
     ],
@@ -10543,7 +10580,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent aansturen: planning rond studie en tentamens",
       en: "Managing a working student: planning around studies",
@@ -10677,7 +10714,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Mag een werkstudent vrij nemen tijdens tentamens? Dat hangt af van je afspraken, het contract en de verlofregels. Spreek het vooraf af per studieperiode; wat er wettelijk geldt, lees je in ons artikel over tentamenweken.",
         },
         {
-          p: "Hoeveel begeleiding heeft een werkstudent nodig? Reken in de eerste maand op dagelijks even contact, daarna op een vaste weekcheck van een kwartier en een langer gesprek elke paar maanden. Een vast aanspreekpunt is belangrijker dan veel uren.",
+          p: "Hoeveel begeleiding heeft een werkstudent nodig? Reken in de eerste maand op kort contact op elke werkdag, daarna op een vaste weekcheck van een kwartier en een langer gesprek elke paar maanden. Een vast aanspreekpunt is belangrijker dan veel uren.",
         },
         {
           p: "Mag ik een werkstudent op vrije dagen benaderen? Spreek af dat dat in de regel niet gebeurt, behalve in een vooraf afgesproken uitzondering. Richt het werk zo in dat collega's een dag kunnen wachten, met een gedeeld overzicht van de status.",
@@ -10825,7 +10862,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent Rotterdam: relevante bijbaan vinden",
       en: "Working student Rotterdam: find a relevant student job",
@@ -10877,11 +10914,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-12-09",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werkvergunning werkstudent",
@@ -10892,7 +10929,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -10944,7 +10981,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat verdien je in Rotterdam?",
-          p: "Voor het minimumloon maakt de stad niet uit. Ben je 21 of ouder, dan is het per 1 juli 2026 minimaal € 14,99 bruto per uur, met lagere bedragen voor wie jonger is [5]. Wat een werkgever daarboven biedt, verschilt per sector en rol. Vergelijk aanbiedingen op uurloon, reiskosten en hoeveel je ervan leert. Een overzicht staat in ons artikel over wat een werkstudent gemiddeld verdient.",
+          p: "Voor het minimumloon maakt de stad niet uit. Ben je 21 of ouder, dan is het per 1 januari 2027 minimaal € 15,29 bruto per uur, met lagere bedragen voor wie jonger is [5]. Wat een werkgever daarboven biedt, verschilt per sector en rol. Vergelijk aanbiedingen op uurloon, reiskosten en hoeveel je ervan leert. Een overzicht staat in ons artikel over wat een werkstudent gemiddeld verdient.",
         },
         {
           h2: "Als internationale student in Rotterdam",
@@ -10966,7 +11003,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Moet ik Nederlands spreken voor een werkstudentpositie in Rotterdam? Niet altijd. In internationale bedrijven en scale-ups is Engels vaak genoeg, maar rollen met Nederlandse klanten of leveranciers vragen meestal om Nederlands.",
         },
         {
-          p: "Wat verdient een werkstudent in Rotterdam? Minimaal het wettelijk minimumloon, voor 21 jaar en ouder € 14,99 bruto per uur per 1 juli 2026 [5]. Het precieze uurloon verschilt per werkgever en rol.",
+          p: "Wat verdient een werkstudent in Rotterdam? Minimaal het wettelijk minimumloon, voor 21 jaar en ouder € 15,29 bruto per uur per 1 januari 2027 [5]. Het precieze uurloon verschilt per werkgever en rol.",
         },
         {
           p: "Kan ik vanuit Rotterdam ook in Delft of Den Haag werken? Zeker, zolang de reistijd past bij je rooster. Veel studenten zoeken in een straal rond de stad. Bereken de reistijd vanaf je campus, niet vanaf het centrum.",
@@ -11019,7 +11056,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you earn in Rotterdam?",
-          p: "The city makes no difference to the minimum wage. If you're 21 or older, it is at least € 14.99 gross per hour as of 1 July 2026, with lower amounts for younger workers [5]. What an employer offers on top differs by sector and role. Compare offers on hourly wage, travel costs and how much you'll learn. An overview is in our article on what a working student earns on average.",
+          p: "The city makes no difference to the minimum wage. If you're 21 or older, it is at least € 15.29 gross per hour as of 1 January 2027, with lower amounts for younger workers [5]. What an employer offers on top differs by sector and role. Compare offers on hourly wage, travel costs and how much you'll learn. An overview is in our article on what a working student earns on average.",
         },
         {
           h2: "As an international student in Rotterdam",
@@ -11041,7 +11078,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Do I need to speak Dutch for a working-student role in Rotterdam? Not always. At international companies and scale-ups English is often enough, but roles with Dutch customers or suppliers usually require Dutch.",
         },
         {
-          p: "How much does a working student earn in Rotterdam? At least the statutory minimum wage, which for those aged 21 and over is € 14.99 gross per hour as of 1 July 2026 [5]. The exact hourly wage differs by employer and role.",
+          p: "How much does a working student earn in Rotterdam? At least the statutory minimum wage, which for those aged 21 and over is € 15.29 gross per hour as of 1 January 2027 [5]. The exact hourly wage differs by employer and role.",
         },
         {
           p: "Can I work in Delft or The Hague while studying in Rotterdam? Certainly, as long as the travel time fits your timetable. Many students search within a radius around the city. Calculate travel time from your campus, not from the centre.",
@@ -11067,7 +11104,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent Utrecht: relevante bijbaan vinden",
       en: "Working student Utrecht: find a relevant student job",
@@ -11119,11 +11156,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-12-09",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werkvergunning werkstudent",
@@ -11134,7 +11171,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -11174,7 +11211,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Maak twee lijstjes: werkgevers op het Science Park en werkgevers in of rond de binnenstad. Zo zie je snel waar je het makkelijkst werk en studie combineert.",
             "Gebruik je opleiding: docenten en onderzoekers op het park kennen vaak organisaties die junior hulp zoeken.",
             "Kijk bij studieverenigingen en carrièredagen naar bedrijven die al studenten uit jouw richting aannemen.",
-            "Volg communities en jobboards voor studenten, waar ook vacatures buiten Utrecht langskomen die goed bereisbaar zijn.",
+            "Volg communities en jobboards voor studenten, waar ook vacatures buiten Utrecht langskomen die goed bereikbaar zijn.",
             "Stuur een open sollicitatie naar kleinere organisaties. Noem je beschikbare dagen en één concreet ding dat je kunt oppakken.",
           ],
         },
@@ -11187,7 +11224,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat verdien je in Utrecht?",
-          p: "Een apart Utrechts minimum bestaat niet. Landelijk geldt per 1 juli 2026 een minimumloon van € 14,99 bruto per uur voor werknemers van 21 jaar en ouder, en lagere bedragen voor jongeren [5]. Daarboven hangt je uurloon af van de rol en de werkgever. Een kennisinstituut, een scale-up en een creatief bureau kunnen heel verschillend belonen, dus vergelijk op uurloon, leerwaarde en reistijd samen. Wil je weten wat redelijk is, kijk dan naar ons artikel over het minimumloon voor werkstudenten.",
+          p: "Een apart Utrechts minimum bestaat niet. Landelijk geldt per 1 januari 2027 een minimumloon van € 15,29 bruto per uur voor werknemers van 21 jaar en ouder, en lagere bedragen voor jongeren [5]. Daarboven hangt je uurloon af van de rol en de werkgever. Een kennisinstituut, een scale-up en een creatief bureau kunnen heel verschillend belonen, dus vergelijk op uurloon, leerwaarde en reistijd samen. Wil je weten wat redelijk is, kijk dan naar ons artikel over het minimumloon voor werkstudenten.",
         },
         {
           h2: "Internationale studenten in Utrecht",
@@ -11209,7 +11246,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Kan ik in Utrecht studeren en in Amsterdam werken? Ja, dat doen veel studenten. Let wel op je totale reistijd per werkdag en vraag naar hybride dagen en een reiskostenvergoeding.",
         },
         {
-          p: "Wat verdient een werkstudent in Utrecht? Minimaal het wettelijk minimumloon, € 14,99 bruto per uur vanaf 21 jaar per 1 juli 2026 [5]. Veel hangt af van de sector en je rol.",
+          p: "Wat verdient een werkstudent in Utrecht? Minimaal het wettelijk minimumloon, € 15,29 bruto per uur vanaf 21 jaar per 1 januari 2027 [5]. Veel hangt af van de sector en je rol.",
         },
         {
           p: "Heb ik Nederlands nodig voor een werkstudentpositie in Utrecht? Bij internationale bedrijven en onderzoeksinstituten vaak niet. Bij publieke organisaties en kleinere bedrijven meestal wel. Laat in je sollicitatie zien hoe ver je bent met Nederlands leren.",
@@ -11263,7 +11300,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you earn in Utrecht?",
-          p: "There's no separate Utrecht minimum. Nationally, as of 1 July 2026, the minimum wage is € 14.99 gross per hour for employees aged 21 and over, with lower amounts for younger workers [5]. Above that, your hourly wage depends on the role and the employer. A research institute, a scale-up and a creative agency can pay very differently, so compare hourly wage, learning value and travel time together. To see what's reasonable, look at our article on the minimum wage for working students.",
+          p: "There's no separate Utrecht minimum. Nationally, as of 1 January 2027, the minimum wage is € 15.29 gross per hour for employees aged 21 and over, with lower amounts for younger workers [5]. Above that, your hourly wage depends on the role and the employer. A research institute, a scale-up and a creative agency can pay very differently, so compare hourly wage, learning value and travel time together. To see what's reasonable, look at our article on the minimum wage for working students.",
         },
         {
           h2: "International students in Utrecht",
@@ -11285,7 +11322,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Can I study in Utrecht and work in Amsterdam? Yes, many students do. Do watch your total travel time per working day and ask about hybrid days and a travel allowance.",
         },
         {
-          p: "How much does a working student earn in Utrecht? At least the statutory minimum wage, € 14.99 gross per hour from age 21 as of 1 July 2026 [5]. A lot depends on the sector and your role.",
+          p: "How much does a working student earn in Utrecht? At least the statutory minimum wage, € 15.29 gross per hour from age 21 as of 1 January 2027 [5]. A lot depends on the sector and your role.",
         },
         {
           p: "Do I need Dutch for a working-student role in Utrecht? Often not at international companies and research institutes. Usually yes at public organisations and smaller companies. Show in your application how far along you are with learning Dutch.",
@@ -11311,7 +11348,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent werven in Rotterdam: tips voor werkgevers",
       en: "Hiring working students in Rotterdam: employer tips",
@@ -11369,28 +11406,28 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -11447,7 +11484,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Internationale kandidaten en loon",
-          p: "In internationale logistiek is Engels vaak de werktaal, en dan is een internationale student een logische kandidaat. Komt de student van buiten de EER en Zwitserland, dan heb je als werkgever een tewerkstellingsvergunning nodig; de student werkt dan maximaal 16 uur per week, met voltijd in juni, juli en augustus [5]. Voor het loon geldt landelijk een minimum van € 14,99 bruto per uur vanaf 21 jaar per 1 juli 2026, met lagere bedragen voor jongere werknemers [6]. Wat een werkstudent je in totaal kost, lees je in ons artikel over de kosten van een werkstudent tegenover een starter.",
+          p: "In internationale logistiek is Engels vaak de werktaal, en dan is een internationale student een logische kandidaat. Komt de student van buiten de EER en Zwitserland, dan heb je als werkgever een tewerkstellingsvergunning nodig; de student werkt dan maximaal 16 uur per week, met voltijd in juni, juli en augustus [5]. Voor het loon geldt landelijk een minimum van € 15,29 bruto per uur vanaf 21 jaar per 1 januari 2027, met lagere bedragen voor jongere werknemers [6]. Wat een werkstudent je in totaal kost, lees je in ons artikel over de kosten van een werkstudent tegenover een starter.",
         },
         {
           h2: "Werven met VOIDS",
@@ -11465,7 +11502,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Hoeveel uur werkt een werkstudent in Rotterdam? Dat spreek je samen af, passend bij het rooster van de student. Voor studenten van buiten de EER is 16 uur per week de grens, behalve in de zomermaanden [5].",
         },
         {
-          p: "Wat moet ik een werkstudent in Rotterdam betalen? Minimaal het wettelijk minimumloon, dat landelijk geldt: € 14,99 bruto per uur vanaf 21 jaar per 1 juli 2026 [6]. Een reiskostenvergoeding maakt een rol buiten het centrum een stuk aantrekkelijker.",
+          p: "Wat moet ik een werkstudent in Rotterdam betalen? Minimaal het wettelijk minimumloon, dat landelijk geldt: € 15,29 bruto per uur vanaf 21 jaar per 1 januari 2027 [6]. Een reiskostenvergoeding maakt een rol buiten het centrum een stuk aantrekkelijker.",
         },
         {
           p: "Werkt VOIDS ook voor bedrijven in Rotterdam? Ja. VOIDS zit in Amsterdam maar werkt met bedrijven en studenten in heel Nederland, voor rollen op locatie, hybride of op afstand.",
@@ -11523,7 +11560,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "International candidates and pay",
-          p: "In international logistics English is often the working language, which makes an international student a logical candidate. If the student is from outside the EEA and Switzerland, you as the employer need an employment permit (TWV); the student may then work at most 16 hours a week, with full-time allowed in June, July and August [5]. For pay, a national minimum of € 14.99 gross per hour applies from age 21 as of 1 July 2026, with lower amounts for younger employees [6]. What a working student costs you in total is in our article on the cost of a working student compared with a starter.",
+          p: "In international logistics English is often the working language, which makes an international student a logical candidate. If the student is from outside the EEA and Switzerland, you as the employer need an employment permit (TWV); the student may then work at most 16 hours a week, with full-time allowed in June, July and August [5]. For pay, a national minimum of € 15.29 gross per hour applies from age 21 as of 1 January 2027, with lower amounts for younger employees [6]. What a working student costs you in total is in our article on the cost of a working student compared with a starter.",
         },
         {
           h2: "Recruiting with VOIDS",
@@ -11541,7 +11578,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "How many hours does a working student in Rotterdam work? You agree that together, in line with the student's timetable. For students from outside the EEA, 16 hours a week is the limit, except in the summer months [5].",
         },
         {
-          p: "What should I pay a working student in Rotterdam? At least the statutory minimum wage, which applies nationwide: € 14.99 gross per hour from age 21 as of 1 July 2026 [6]. A travel allowance makes a role outside the centre much more attractive.",
+          p: "What should I pay a working student in Rotterdam? At least the statutory minimum wage, which applies nationwide: € 15.29 gross per hour from age 21 as of 1 January 2027 [6]. A travel allowance makes a role outside the centre much more attractive.",
         },
         {
           p: "Does VOIDS also work for companies in Rotterdam? Yes. VOIDS is based in Amsterdam but works with companies and students throughout the Netherlands, for on-site, hybrid or remote roles.",
@@ -11567,7 +11604,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent werven in Utrecht: tips voor werkgevers",
       en: "Hiring working students in Utrecht: employer tips",
@@ -11625,28 +11662,28 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -11699,7 +11736,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Internationale studenten en loon",
-          p: "Bij onderzoeksinstituten en internationale bedrijven op het Science Park is Engels vaak gangbaar, en daar passen internationale studenten goed. Gaat het om een student van buiten de EER en Zwitserland, dan heb je een tewerkstellingsvergunning van UWV nodig, en de student werkt buiten juni, juli en augustus maximaal 16 uur per week [5]. Voor het loon geldt per 1 juli 2026 een wettelijk minimum van € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [6]. Wat redelijk is boven dat minimum, lees je in ons artikel over een eerlijk uurtarief voor werkstudenten.",
+          p: "Bij onderzoeksinstituten en internationale bedrijven op het Science Park is Engels vaak gangbaar, en daar passen internationale studenten goed. Gaat het om een student van buiten de EER en Zwitserland, dan heb je een tewerkstellingsvergunning van UWV nodig, en de student werkt buiten juni, juli en augustus maximaal 16 uur per week [5]. Voor het loon geldt per 1 januari 2027 een wettelijk minimum van € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [6]. Wat redelijk is boven dat minimum, lees je in ons artikel over een eerlijk uurtarief voor werkstudenten.",
         },
         {
           h2: "Werven met VOIDS",
@@ -11717,7 +11754,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Kan een werkstudent halve dagen werken? Ja, dat spreek je samen af. Vaste halve dagen passen vaak goed bij een rooster met colleges verspreid over de week, zeker als je kantoor dicht bij het Science Park ligt.",
         },
         {
-          p: "Wat kost een werkstudent in Utrecht? Het minimumloon is landelijk gelijk: € 14,99 bruto per uur vanaf 21 jaar per 1 juli 2026 [6]. Daarbovenop komen werkgeverslasten en eventueel een reiskostenvergoeding. Lees ook ons artikel over de kosten van een werkstudent tegenover een starter.",
+          p: "Wat kost een werkstudent in Utrecht? Het minimumloon is landelijk gelijk: € 15,29 bruto per uur vanaf 21 jaar per 1 januari 2027 [6]. Daarbovenop komen werkgeverslasten en eventueel een reiskostenvergoeding. Lees ook ons artikel over de kosten van een werkstudent tegenover een starter.",
         },
         {
           p: "Mag ik een internationale student aannemen in Utrecht? Ja. Voor studenten uit de EER en Zwitserland is geen werkvergunning nodig. Voor studenten van daarbuiten vraag je een tewerkstellingsvergunning aan en geldt een grens van 16 uur per week buiten de zomermaanden [5].",
@@ -11771,7 +11808,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "International students and pay",
-          p: "At research institutes and international companies on the Science Park, English is often common, and international students fit in well there. If the student is from outside the EEA and Switzerland, you need an employment permit (TWV) from UWV, and outside June, July and August the student works at most 16 hours a week [5]. For pay, as of 1 July 2026 there's a statutory minimum of € 14.99 gross per hour from age 21, with lower amounts for younger employees [6]. What's reasonable above that minimum is in our article on a fair hourly rate for working students.",
+          p: "At research institutes and international companies on the Science Park, English is often common, and international students fit in well there. If the student is from outside the EEA and Switzerland, you need an employment permit (TWV) from UWV, and outside June, July and August the student works at most 16 hours a week [5]. For pay, as of 1 January 2027 there's a statutory minimum of € 15.29 gross per hour from age 21, with lower amounts for younger employees [6]. What's reasonable above that minimum is in our article on a fair hourly rate for working students.",
         },
         {
           h2: "Recruiting with VOIDS",
@@ -11789,7 +11826,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Can a working student work half days? Yes, you agree that together. Fixed half days often fit well with a timetable that spreads lectures across the week, especially if your office is close to the Science Park.",
         },
         {
-          p: "What does a working student cost in Utrecht? The minimum wage is the same nationwide: € 14.99 gross per hour from age 21 as of 1 July 2026 [6]. On top of that come employer costs and possibly a travel allowance. Also read our article on the cost of a working student compared with a starter.",
+          p: "What does a working student cost in Utrecht? The minimum wage is the same nationwide: € 15.29 gross per hour from age 21 as of 1 January 2027 [6]. On top of that come employer costs and possibly a travel allowance. Also read our article on the cost of a working student compared with a starter.",
         },
         {
           p: "Can I hire an international student in Utrecht? Yes. Students from the EEA and Switzerland don't need a work permit. For students from outside it, you apply for an employment permit (TWV) and a limit of 16 hours a week applies outside the summer months [5].",
@@ -11815,7 +11852,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent Den Haag: zo vind je een relevante rol",
       en: "Working student The Hague: find a relevant role",
@@ -11867,16 +11904,16 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -11905,7 +11942,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "Waar zoek je?",
           ul: [
-            "Het career-centrum van je eigen universiteit of hogeschool, en de vacaturebank van je studievereniging. Juist in Den Haag delen studieverenigingen rond bestuur, recht en internationale betrekkingen veel kansen.",
+            "Het carrièrecentrum van je eigen universiteit of hogeschool, en de vacaturebank van je studievereniging. Juist in Den Haag delen studieverenigingen rond bestuur, recht en internationale betrekkingen veel kansen.",
             "De vacaturesites van de overheid en van de gemeente. Filter op tijdelijke functies en functies voor studenten.",
             "Bedrijven die rond de overheid werken. Veel kleinere bureaus hebben geen vaste vacature, maar staan open voor een sterke open sollicitatie.",
             "Communities en jobboards voor studenten, zoals die van VOIDS.",
@@ -11922,7 +11959,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat verdien je?",
-          p: "Het minimumloon is in Den Haag hetzelfde als overal in Nederland: sinds 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, en minder voor jongere werknemers [5]. Wat je daarboven verdient, hangt af van de rol, je studiefase en de werkgever. Vraag ook naar de reiskostenvergoeding, want veel Haagse werkstudenten reizen vanuit een andere stad. Hoe die vergoeding werkt, lees je in ons artikel over reiskosten voor werkstudenten, en een realistisch beeld van lonen geeft ons artikel over wat een werkstudent gemiddeld verdient.",
+          p: "Het minimumloon is in Den Haag hetzelfde als overal in Nederland: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, en minder voor jongere werknemers [5]. Wat je daarboven verdient, hangt af van de rol, je studiefase en de werkgever. Vraag ook naar de reiskostenvergoeding, want veel Haagse werkstudenten reizen vanuit een andere stad. Hoe die vergoeding werkt, lees je in ons artikel over reiskosten voor werkstudenten, en een realistisch beeld van lonen geeft ons artikel over wat een werkstudent gemiddeld verdient.",
         },
         {
           h2: "Zo val je op bij een Haagse werkgever",
@@ -11950,7 +11987,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Kun je als student bij de overheid in Den Haag werken? Ja, ook publieke organisaties werken met studenten, bijvoorbeeld als werkstudent, stagiair of in een tijdelijke functie. Houd rekening met een langere procedure, bijvoorbeeld door een screening. Begin daarom ruim op tijd met zoeken.",
         },
         {
-          p: "Hoeveel verdient een werkstudent in Den Haag? Minstens het wettelijk minimumloon: sinds 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, en minder als je jonger bent [5]. Wat je daarboven krijgt, hangt af van de rol, je studiefase en de werkgever.",
+          p: "Hoeveel verdient een werkstudent in Den Haag? Minstens het wettelijk minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, en minder als je jonger bent [5]. Wat je daarboven krijgt, hangt af van de rol, je studiefase en de werkgever.",
         },
         {
           p: "Moet ik in Den Haag wonen om er te werken? Nee. Veel studenten reizen vanuit Leiden, Delft, Rotterdam of verder. Vraag wel naar de reiskostenvergoeding en naar het aantal dagen dat je op locatie wordt verwacht.",
@@ -11997,7 +12034,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you earn?",
-          p: "The minimum wage in The Hague is the same as everywhere in the Netherlands: since 1 July 2026, € 14.99 gross per hour from age 21, and less for younger employees [5]. What you earn above that depends on the role, your stage of study and the employer. Also ask about a travel allowance, because many working students in The Hague commute from another city. How that allowance works is in our article on travel expenses for working students, and a realistic picture of pay is in our article on what a working student earns on average.",
+          p: "The minimum wage in The Hague is the same as everywhere in the Netherlands: as of 1 January 2027, € 15.29 gross per hour from age 21, and less for younger employees [5]. What you earn above that depends on the role, your stage of study and the employer. Also ask about a travel allowance, because many working students in The Hague commute from another city. How that allowance works is in our article on travel expenses for working students, and a realistic picture of pay is in our article on what a working student earns on average.",
         },
         {
           h2: "How to stand out with an employer in The Hague",
@@ -12025,7 +12062,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Can students work for the government in The Hague? Yes, public organisations also work with students, for example as a working student, intern or in a temporary role. Expect a longer procedure, for instance because of screening. So start looking well in advance.",
         },
         {
-          p: "How much does a working student earn in The Hague? At least the statutory minimum wage: since 1 July 2026, € 14.99 gross per hour from age 21, and less if you're younger [5]. What you get above that depends on the role, your stage of study and the employer.",
+          p: "How much does a working student earn in The Hague? At least the statutory minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21, and less if you're younger [5]. What you get above that depends on the role, your stage of study and the employer.",
         },
         {
           p: "Do I need to live in The Hague to work there? No. Many students commute from Leiden, Delft, Rotterdam or further. Do ask about a travel allowance and how many days you're expected on site.",
@@ -12051,7 +12088,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudenten werven in Den Haag: tips voor werkgevers",
       en: "Recruiting working students in The Hague: tips",
@@ -12102,28 +12139,28 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -12159,7 +12196,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Begin met het werk, niet met het bedrijf: “Je ondersteunt ons team bij analyses voor publieke opdrachtgevers en schrijft mee aan adviezen.”",
             "Noem uren en vaste dagen, bijvoorbeeld 16 tot 20 uur per week op twee vaste dagen.",
-            "Zet het uurloon of een bandbreedte erin. Het minimumloon is sinds 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [5]; laat zien waar jij zit.",
+            "Zet het uurloon of een bandbreedte erin. Het minimumloon is per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [5]; laat zien waar jij zit.",
             "Vertel waar je kantoor is. Dicht bij Den Haag Centraal of Hollands Spoor is een echt argument voor studenten die uit Leiden, Delft of Rotterdam komen.",
             "Beschrijf begeleiding en wat iemand leert, en of er na de studie een vervolg mogelijk is.",
           ],
@@ -12185,10 +12222,10 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Veelgestelde vragen",
-          p: "Waar vind ik werkstudenten in Den Haag? Via de career-centra en studieverenigingen van De Haagse Hogeschool en de Universiteit Leiden in Den Haag, via communities en jobboards voor studenten, en via je eigen netwerk. Werf ook in Leiden, Delft en Rotterdam: veel studenten reizen dagelijks naar Den Haag.",
+          p: "Waar vind ik werkstudenten in Den Haag? Via de carrièrecentra en studieverenigingen van De Haagse Hogeschool en de Universiteit Leiden in Den Haag, via communities en jobboards voor studenten, en via je eigen netwerk. Werf ook in Leiden, Delft en Rotterdam: veel studenten reizen dagelijks naar Den Haag.",
         },
         {
-          p: "Wat kost een werkstudent in Den Haag? Je betaalt minstens het minimumloon: sinds 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [5]. Reken daarnaast met de werkgeverslasten die bij elke werknemer horen, en eventueel een reiskostenvergoeding. Een vergelijking staat in ons artikel over de kosten van een werkstudent tegenover een starter.",
+          p: "Wat kost een werkstudent in Den Haag? Je betaalt minstens het minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [5]. Reken daarnaast met de werkgeverslasten die bij elke werknemer horen, en eventueel een reiskostenvergoeding. Een vergelijking staat in ons artikel over de kosten van een werkstudent tegenover een starter.",
         },
         {
           p: "Mag een internationale student bij mijn Haagse organisatie werken? Ja. Studenten uit de EER en Zwitserland hebben geen werkvergunning nodig. Voor studenten van buiten de EER heb je een tewerkstellingsvergunning nodig, en zij mogen maximaal 16 uur per week werken, of fulltime in juni, juli en augustus [4].",
@@ -12228,7 +12265,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Start with the work, not the company: “You'll support our team with analyses for public-sector clients and help write recommendations.”",
             "State hours and fixed days, for example 16 to 20 hours a week on two fixed days.",
-            "Include the hourly wage or a range. Since 1 July 2026 the minimum wage is € 14.99 gross per hour from age 21 [5]; show where you stand.",
+            "Include the hourly wage or a range. As of 1 January 2027 the minimum wage is € 15.29 gross per hour from age 21 [5]; show where you stand.",
             "Say where your office is. Close to Den Haag Centraal or Hollands Spoor is a real selling point for students coming from Leiden, Delft or Rotterdam.",
             "Describe guidance and what someone will learn, and whether there's a next step after graduation.",
           ],
@@ -12257,7 +12294,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Where do I find working students in The Hague? Through the career centres and study associations of The Hague University of Applied Sciences and Leiden University's campus in The Hague, through student communities and job boards, and through your own network. Also recruit in Leiden, Delft and Rotterdam: many students commute to The Hague every day.",
         },
         {
-          p: "What does a working student cost in The Hague? You pay at least the minimum wage: since 1 July 2026, € 14.99 gross per hour from age 21 [5]. On top of that, factor in the employer costs that come with any employee, and possibly a travel allowance. A comparison is in our article on the cost of a working student compared with a starter.",
+          p: "What does a working student cost in The Hague? You pay at least the minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21 [5]. On top of that, factor in the employer costs that come with any employee, and possibly a travel allowance. A comparison is in our article on the cost of a working student compared with a starter.",
         },
         {
           p: "Can an international student work at my organisation in The Hague? Yes. Students from the EEA and Switzerland don't need a work permit. For students from outside the EEA you need an employment permit, and they may work at most 16 hours a week, or full-time in June, July and August [4].",
@@ -12286,7 +12323,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent Leiden: relevante bijbaan vinden",
       en: "Working student Leiden: find a relevant student job",
@@ -12339,16 +12376,16 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -12388,7 +12425,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat verdien je?",
-          p: "Ook in Leiden is het wettelijk minimumloon de ondergrens: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor wie jonger is [5]. Vraagt een rol specifieke kennis, zoals labervaring of programmeren, dan mag dat terugkomen in je uurloon. Werk je naast nog een bijbaan, lees dan ons artikel over loonheffingskorting en de eerste baan, zodat je niet aan het eind van het jaar voor een verrassing staat. Krijg je studiefinanciering, dan helpt ons artikel over studiefinanciering en werken.",
+          p: "Ook in Leiden is het wettelijk minimumloon de ondergrens: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen voor wie jonger is [5]. Vraagt een rol specifieke kennis, zoals labervaring of programmeren, dan mag dat terugkomen in je uurloon. Werk je naast nog een bijbaan, lees dan ons artikel over loonheffingskorting en de eerste baan, zodat je niet aan het eind van het jaar voor een verrassing staat. Krijg je studiefinanciering, dan helpt ons artikel over studiefinanciering en werken.",
         },
         {
           h2: "Zo maak je je sollicitatie Leids",
@@ -12455,7 +12492,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you earn?",
-          p: "In Leiden too, the statutory minimum wage is the floor: as of 1 July 2026, € 14.99 gross per hour from age 21, with lower amounts for younger people [5]. If a role needs specific knowledge, such as lab experience or programming, that can be reflected in your hourly wage. If you also have another side job, read our article on the payroll tax credit and your first job so you don't get a surprise at the end of the year. If you receive student finance, our article on student finance and working will help.",
+          p: "In Leiden too, the statutory minimum wage is the floor: as of 1 January 2027, € 15.29 gross per hour from age 21, with lower amounts for younger people [5]. If a role needs specific knowledge, such as lab experience or programming, that can be reflected in your hourly wage. If you also have another side job, read our article on the payroll tax credit and your first job so you don't get a surprise at the end of the year. If you receive student finance, our article on student finance and working will help.",
         },
         {
           h2: "Make your application fit Leiden",
@@ -12507,7 +12544,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudenten werven in Leiden: tips voor werkgevers",
       en: "Recruiting working students in Leiden: tips",
@@ -12559,28 +12596,28 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-10-11",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -12617,7 +12654,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat bied je?",
-          p: "Het minimumloon is per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [5]. Voor een werkstudent met labervaring of specifieke vakkennis is dat zelden een sterk aanbod; die kennis mag terugkomen in het uurloon. Zet het uurloon of een bandbreedte in je vacature, en noem wat je daarnaast biedt: begeleiding, een reiskostenvergoeding, flexibiliteit in tentamenweken. Hoe je een passend tarief bepaalt, lees je in ons artikel over een eerlijk uurtarief voor werkstudenten.",
+          p: "Het minimumloon is per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [5]. Voor een werkstudent met labervaring of specifieke vakkennis is dat zelden een sterk aanbod; die kennis mag terugkomen in het uurloon. Zet het uurloon of een bandbreedte in je vacature, en noem wat je daarnaast biedt: begeleiding, een reiskostenvergoeding, flexibiliteit in tentamenweken. Hoe je een passend tarief bepaalt, lees je in ons artikel over een eerlijk uurtarief voor werkstudenten.",
         },
         {
           h2: "Werf in de hele regio",
@@ -12633,13 +12670,13 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Veelgestelde vragen",
-          p: "Waar vind ik werkstudenten in Leiden? Via de career-centra en studieverenigingen van de Universiteit Leiden en Hogeschool Leiden, via communities en jobboards voor studenten en via je eigen netwerk. Werf ook in Den Haag en Haarlem: Leiden Centraal maakt je bereikbaar voor studenten uit de hele regio.",
+          p: "Waar vind ik werkstudenten in Leiden? Via de carrièrecentra en studieverenigingen van de Universiteit Leiden en Hogeschool Leiden, via communities en jobboards voor studenten en via je eigen netwerk. Werf ook in Den Haag en Haarlem: Leiden Centraal maakt je bereikbaar voor studenten uit de hele regio.",
         },
         {
           p: "Kan ik een student aannemen voor labwerk? Ja, mits je zorgt voor goede instructie, begeleiding en toezicht in de eerste weken. Plan het werk in vaste blokken en kies iemand die langer kan blijven, zodat de inwerkinvestering zich terugbetaalt.",
         },
         {
-          p: "Wat moet ik een werkstudent in Leiden minimaal betalen? Minstens het minimumloon: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [5]. Voor specifieke kennis, zoals labervaring, helpt een hoger uurloon om goede kandidaten te trekken.",
+          p: "Wat moet ik een werkstudent in Leiden minimaal betalen? Minstens het minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [5]. Voor specifieke kennis, zoals labervaring, helpt een hoger uurloon om goede kandidaten te trekken.",
         },
         {
           p: "Mag een internationale student bij mijn Leidse bedrijf werken? Ja. Voor EER-studenten en Zwitsers is er geen vergunning nodig. Bij een student met een nationaliteit van buiten de EER vraag je een tewerkstellingsvergunning aan; buiten juni, juli en augustus geldt dan een maximum van 16 uur per week [4].",
@@ -12677,7 +12714,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you offer?",
-          p: "As of 1 July 2026 the minimum wage is € 14.99 gross per hour from age 21, with lower amounts for younger employees [5]. For a working student with lab experience or specific expertise, that's rarely a strong offer; that knowledge can be reflected in the hourly wage. Put the hourly wage or a range in your vacancy, and mention what else you offer: guidance, a travel allowance, flexibility in exam weeks. How to set a suitable rate is in our article on a fair hourly rate for working students.",
+          p: "As of 1 January 2027 the minimum wage is € 15.29 gross per hour from age 21, with lower amounts for younger employees [5]. For a working student with lab experience or specific expertise, that's rarely a strong offer; that knowledge can be reflected in the hourly wage. Put the hourly wage or a range in your vacancy, and mention what else you offer: guidance, a travel allowance, flexibility in exam weeks. How to set a suitable rate is in our article on a fair hourly rate for working students.",
         },
         {
           h2: "Recruit across the region",
@@ -12699,7 +12736,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Can I hire a student for lab work? Yes, provided you arrange proper instruction, guidance and supervision in the first weeks. Plan the work in fixed blocks and choose someone who can stay longer, so the onboarding investment pays off.",
         },
         {
-          p: "What is the minimum I must pay a working student in Leiden? At least the minimum wage: as of 1 July 2026, € 14.99 gross per hour from age 21, with lower amounts for younger employees [5]. For specific expertise, such as lab experience, a higher hourly wage helps attract good candidates.",
+          p: "What is the minimum I must pay a working student in Leiden? At least the minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21, with lower amounts for younger employees [5]. For specific expertise, such as lab experience, a higher hourly wage helps attract good candidates.",
         },
         {
           p: "Can an international student work at my company in Leiden? Yes. EEA and Swiss students need no permit. For a student with a nationality from outside the EEA you apply for an employment permit; outside June, July and August a maximum of 16 hours a week then applies [4].",
@@ -12725,7 +12762,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent Delft: relevante bijbaan in tech vinden",
       en: "Working student Delft: find a relevant tech job",
@@ -12772,11 +12809,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-12-09",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werkvergunning werkstudent",
@@ -12787,7 +12824,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -12807,7 +12844,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "Let op bij een startup-aanbod",
           ul: [
-            "Betaling in aandelen of “ervaring” in plaats van loon? Een werkstudent heeft een arbeidscontract en krijgt minstens het minimumloon: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, en minder als je jonger bent [4].",
+            "Betaling in aandelen of “ervaring” in plaats van loon? Een werkstudent heeft een arbeidscontract en krijgt minstens het minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, en minder als je jonger bent [4].",
             "Vraagt een bedrijf je om als zzp'er te factureren? Lees eerst ons artikel over zzp of werkstudent. Voor de meeste studenten is een arbeidscontract de veiligere keuze.",
             "Geen contract, wel een startdatum en een deadline? Bekijk ons artikel over red flags bij een jobaanbod.",
             "Wie begeleidt je? Een startup zonder iemand die tijd voor je heeft, is geen leerplek maar een gat in de planning.",
@@ -12857,7 +12894,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Kan ik in Delft werken zonder Nederlands te spreken? Ja, bij veel techstartups en internationale teams is Engels de werktaal. Bij bedrijven met Nederlandse klanten of bij de overheid is Nederlands vaker nodig. Vraag het in het eerste gesprek.",
         },
         {
-          p: "Hoeveel verdient een werkstudent in Delft? Minstens het minimumloon: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, en minder als je jonger bent [4]. Met technische vaardigheden kun je soms hoger instappen; vraag naar de bandbreedte.",
+          p: "Hoeveel verdient een werkstudent in Delft? Minstens het minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, en minder als je jonger bent [4]. Met technische vaardigheden kun je soms hoger instappen; vraag naar de bandbreedte.",
         },
         {
           p: "Moet ik in Delft werken als ik in Delft studeer? Nee. Den Haag en Rotterdam liggen dichtbij en hebben veel werkstudentposities. Let op de reistijd en vraag naar een reiskostenvergoeding.",
@@ -12878,7 +12915,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "Watch out with a startup offer",
           ul: [
-            "Paid in shares or “experience” instead of wages? A working student has an employment contract and earns at least the minimum wage: as of 1 July 2026, € 14.99 gross per hour from age 21, and less if you're younger [4].",
+            "Paid in shares or “experience” instead of wages? A working student has an employment contract and earns at least the minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21, and less if you're younger [4].",
             "Does a company ask you to invoice as a freelancer? First read our article on freelance or working student. For most students an employment contract is the safer choice.",
             "No contract, but a start date and a deadline? Check our article on red flags in a job offer.",
             "Who will guide you? A startup with nobody who has time for you isn't a place to learn but a gap in the planning.",
@@ -12928,7 +12965,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Can I work in Delft without speaking Dutch? Yes, at many tech startups and international teams English is the working language. At companies with Dutch clients or in government, Dutch is more often required. Ask in the first interview.",
         },
         {
-          p: "How much does a working student earn in Delft? At least the minimum wage: as of 1 July 2026, € 14.99 gross per hour from age 21, and less if you're younger [4]. With technical skills you can sometimes start higher; ask about the range.",
+          p: "How much does a working student earn in Delft? At least the minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21, and less if you're younger [4]. With technical skills you can sometimes start higher; ask about the range.",
         },
         {
           p: "Do I have to work in Delft if I study in Delft? No. The Hague and Rotterdam are close by and have many working-student roles. Mind the travel time and ask about a travel allowance.",
@@ -12954,7 +12991,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudenten werven in Delft: tips voor werkgevers",
       en: "Recruiting working students in Delft: tips",
@@ -13000,11 +13037,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-12-09",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werkvergunning werkstudent",
@@ -13015,19 +13052,19 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -13057,7 +13094,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Begin met het probleem: “Je helpt ons de dataverwerking van onze sensoren te automatiseren, zodat klanten direct actueel inzicht krijgen.”",
             "Noem de tools en talen die jullie gebruiken, en welke je kunt leren tijdens de rol.",
             "Beschrijf de eerste drie maanden: wat staat er aan het eind?",
-            "Zet uren, vaste dagen en het uurloon erin. Het minimumloon is per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [4], maar technische vaardigheden mogen daarboven beloond worden.",
+            "Zet uren, vaste dagen en het uurloon erin. Het minimumloon is per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [4], maar technische vaardigheden mogen daarboven beloond worden.",
             "Wees eerlijk over wat je niet hebt, zoals een groot team of uitgebreide documentatie. Dat schept vertrouwen.",
           ],
         },
@@ -13090,7 +13127,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Veelgestelde vragen",
-          p: "Waar vind ik technische werkstudenten in Delft? Via studieverenigingen en career-centra van de TU Delft en De Haagse Hogeschool, via communities en jobboards voor studenten en via het startupnetwerk rond de campus. Werf ook in Den Haag en Rotterdam.",
+          p: "Waar vind ik technische werkstudenten in Delft? Via studieverenigingen en carrièrecentra van de TU Delft en De Haagse Hogeschool, via communities en jobboards voor studenten en via het startupnetwerk rond de campus. Werf ook in Den Haag en Rotterdam.",
         },
         {
           p: "Mag ik een werkstudent als zzp'er inhuren? Voor een student die structureel in je team meewerkt, is een arbeidsovereenkomst meestal de juiste keuze. Het werk lijkt dan sterk op dat van een werknemer. Lees ons artikel over zzp of werkstudent voor de verschillen.",
@@ -13099,7 +13136,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Hoe test ik technische vaardigheden eerlijk? Met een korte opdracht met een duidelijke tijdsgrens, of door een bestaand project van de kandidaat samen door te nemen. Vraag naar afwegingen, niet alleen naar de oplossing.",
         },
         {
-          p: "Wat betaal ik een technische werkstudent? Minstens het minimumloon: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [4]. Technische vaardigheden zijn gewild, dus een hoger uurloon helpt om goede kandidaten aan te trekken en te houden.",
+          p: "Wat betaal ik een technische werkstudent? Minstens het minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [4]. Technische vaardigheden zijn gewild, dus een hoger uurloon helpt om goede kandidaten aan te trekken en te houden.",
         },
       ],
       en: [
@@ -13127,7 +13164,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "Start with the problem: “You'll help us automate the data processing of our sensors, so customers get real-time insight.”",
             "Name the tools and languages you use, and which ones they can learn in the role.",
             "Describe the first three months: what's in place at the end?",
-            "Include hours, fixed days and the hourly wage. As of 1 July 2026 the minimum wage is € 14.99 gross per hour from age 21 [4], but technical skills can be rewarded above that.",
+            "Include hours, fixed days and the hourly wage. As of 1 January 2027 the minimum wage is € 15.29 gross per hour from age 21 [4], but technical skills can be rewarded above that.",
             "Be honest about what you don't have, such as a big team or extensive documentation. That builds trust.",
           ],
         },
@@ -13169,7 +13206,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "How do I test technical skills fairly? With a short assignment with a clear time limit, or by going through an existing project of the candidate together. Ask about trade-offs, not just the solution.",
         },
         {
-          p: "What do I pay a technical working student? At least the minimum wage: as of 1 July 2026, € 14.99 gross per hour from age 21 [4]. Technical skills are in demand, so a higher hourly wage helps attract and keep good candidates.",
+          p: "What do I pay a technical working student? At least the minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21 [4]. Technical skills are in demand, so a higher hourly wage helps attract and keep good candidates.",
         },
       ],
     },
@@ -13192,7 +13229,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudent Haarlem: relevante bijbaan vinden",
       en: "Working student Haarlem: find a relevant student job",
@@ -13232,11 +13269,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-12-09",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werkvergunning werkstudent",
@@ -13247,7 +13284,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Talent: community, jobboard en talentpool",
         publisher: "VOIDS",
-        url: "https://voids.agency/talent",
+        url: "https://www.voids.agency/talent",
         accessed: "2026-10-11",
       },
     ],
@@ -13258,7 +13295,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wonen in Haarlem, studeren elders",
-          p: "Haarlem heeft geen universiteit. Wel heeft Hogeschool Inholland een locatie in Haarlem, aan de Bijdorplaan, waar onder meer de hbo-opleiding Informatica wordt gegeven [1]. Veel studenten die in Haarlem wonen, studeren aan een universiteit of hogeschool in bijvoorbeeld Amsterdam of Leiden. Dat maakt Haarlem een stad waar je woont, en vaak ook werkt, maar niet altijd studeert. Voor je baanzoektocht betekent dat: het career-centrum van je opleiding kent vooral werkgevers in je studiestad. Haarlemse werkgevers vind je grotendeels zelf.",
+          p: "Haarlem heeft geen universiteit. Wel heeft Hogeschool Inholland een locatie in Haarlem, aan de Bijdorplaan, waar onder meer de hbo-opleiding Informatica wordt gegeven [1]. Veel studenten die in Haarlem wonen, studeren aan een universiteit of hogeschool in bijvoorbeeld Amsterdam of Leiden. Dat maakt Haarlem een stad waar je woont, en vaak ook werkt, maar niet altijd studeert. Voor je baanzoektocht betekent dat: het carrièrecentrum van je opleiding kent vooral werkgevers in je studiestad. Haarlemse werkgevers vind je grotendeels zelf.",
         },
         {
           h2: "Thuisstad of studiestad?",
@@ -13299,11 +13336,11 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Wat verdien je?",
-          p: "Het minimumloon geldt in Haarlem net zo goed als overal: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, en minder voor jongere werknemers [3]. Kleinere werkgevers hebben niet altijd een vaste loonschaal voor werkstudenten, dus vraag zelf naar het uurloon en of daar ruimte in zit. Een referentie vind je in ons artikel over wat een werkstudent gemiddeld verdient.",
+          p: "Het minimumloon geldt in Haarlem net zo goed als overal: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, en minder voor jongere werknemers [3]. Kleinere werkgevers hebben niet altijd een vaste loonschaal voor werkstudenten, dus vraag zelf naar het uurloon en of daar ruimte in zit. Een referentie vind je in ons artikel over wat een werkstudent gemiddeld verdient.",
         },
         {
           h2: "Internationale student?",
-          p: "Bij Haarlemse mkb-bedrijven en organisaties met Nederlandse klanten is Nederlands vaak de voertaal; vraag dat vooraf na. Engelstalige rollen vind je vaker bij internationale teams, ook bij werkgevers in Amsterdam waarvoor je vanuit Haarlem hybride kunt werken. Heb je een nationaliteit van buiten de EER, dan kan een werkgever je alleen in dienst nemen met een tewerkstellingsvergunning, en werk je maximaal 16 uur per week; in juni, juli en augustus mag fulltime [4]. Voor EER-studenten en Zwitsers vervalt die vergunning. Meer in ons artikel over werken als internationale student.",
+          p: "Bij Haarlemse mkb-bedrijven en organisaties met Nederlandse klanten is Nederlands vaak de voertaal; vraag dat vooraf na. Engelstalige rollen vind je vaker bij internationale teams, ook bij werkgevers in Amsterdam waarvoor je vanuit Haarlem hybride kunt werken. Heb je een nationaliteit van buiten de EER, dan kan een werkgever je alleen in dienst nemen met een tewerkstellingsvergunning, en werk je maximaal 16 uur per week; in juni, juli en augustus mag fulltime [4]. Voor EER-studenten en Zwitsers is die vergunning niet nodig. Meer in ons artikel over werken als internationale student.",
         },
         {
           h2: "Meedoen met VOIDS",
@@ -13320,7 +13357,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Hoe vind ik werkstudentposities in Haarlem? Zoek op locatie, stuur gerichte open sollicitaties naar Haarlemse organisaties en gebruik je eigen netwerk. Veel kleinere werkgevers adverteren niet breed.",
         },
         {
-          p: "Hoeveel verdient een werkstudent in Haarlem? Minstens het minimumloon: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, en minder als je jonger bent [3]. Wat je daarboven krijgt, hangt af van de rol en de werkgever.",
+          p: "Hoeveel verdient een werkstudent in Haarlem? Minstens het minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, en minder als je jonger bent [3]. Wat je daarboven krijgt, hangt af van de rol en de werkgever.",
         },
       ],
       en: [
@@ -13370,7 +13407,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "What do you earn?",
-          p: "The minimum wage applies in Haarlem just as everywhere: as of 1 July 2026, € 14.99 gross per hour from age 21, and less for younger employees [3]. Smaller employers don't always have a fixed pay scale for working students, so ask about the hourly wage yourself and whether there's room in it. A reference point is in our article on what a working student earns on average.",
+          p: "The minimum wage applies in Haarlem just as everywhere: as of 1 January 2027, € 15.29 gross per hour from age 21, and less for younger employees [3]. Smaller employers don't always have a fixed pay scale for working students, so ask about the hourly wage yourself and whether there's room in it. A reference point is in our article on what a working student earns on average.",
         },
         {
           h2: "International student?",
@@ -13391,7 +13428,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "How do I find working-student roles in Haarlem? Search by location, send targeted unsolicited applications to Haarlem organisations and use your own network. Many smaller employers don't advertise widely.",
         },
         {
-          p: "How much does a working student earn in Haarlem? At least the minimum wage: as of 1 July 2026, € 14.99 gross per hour from age 21, and less if you're younger [3]. What you get above that depends on the role and the employer.",
+          p: "How much does a working student earn in Haarlem? At least the minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21, and less if you're younger [3]. What you get above that depends on the role and the employer.",
         },
       ],
     },
@@ -13414,7 +13451,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     read: { nl: "6 min", en: "6 min" },
     published: "2026-12-09",
-    updated: "2026-12-09",
+    updated: "2026-12-24",
     metaTitle: {
       nl: "Werkstudenten werven in Haarlem: tips voor werkgevers",
       en: "Recruiting working students in Haarlem: tips",
@@ -13447,11 +13484,11 @@ export const BLOG_POSTS: BlogPost[] = [
         accessed: "2026-12-09",
       },
       {
-        title: "Bedragen minimumloon 2026",
+        title: "Bedragen minimumloon 2027",
         publisher: "Rijksoverheid",
-        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2026",
-        year: "2026",
-        accessed: "2026-10-11",
+        url: "https://www.rijksoverheid.nl/onderwerpen/minimumloon/bedragen-minimumloon/bedragen-minimumloon-2027",
+        year: "2027",
+        accessed: "2026-12-24",
       },
       {
         title: "Werkvergunning werkstudent",
@@ -13462,19 +13499,19 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         title: "Community & jobboard",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/community-jobboard",
+        url: "https://www.voids.agency/companies/community-jobboard",
         accessed: "2026-10-11",
       },
       {
         title: "Werving & selectie (incl. cases)",
         publisher: "VOIDS",
-        url: "https://voids.agency/companies/recruitment-selection",
+        url: "https://www.voids.agency/companies/recruitment-selection",
         accessed: "2026-10-11",
       },
       {
         title: "Algemene voorwaarden",
         publisher: "VOIDS",
-        url: "https://voids.agency/terms",
+        url: "https://www.voids.agency/terms",
         accessed: "2026-10-11",
       },
     ],
@@ -13485,7 +13522,7 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Waar zitten je kandidaten?",
-          p: "In Haarlem zelf heeft Hogeschool Inholland een locatie, aan de Bijdorplaan, waar onder meer de hbo-opleiding Informatica wordt gegeven [1]. Daarnaast wonen in Haarlem en omgeving veel studenten die aan een universiteit of hogeschool in een andere stad studeren, vaak in Amsterdam of Leiden. Die studenten zie je niet op een Haarlemse campus. Je bereikt ze via de career-centra en studieverenigingen van hun eigen opleiding, via communities en jobboards voor studenten, en via het netwerk van je eigen team.",
+          p: "In Haarlem zelf heeft Hogeschool Inholland een locatie, aan de Bijdorplaan, waar onder meer de hbo-opleiding Informatica wordt gegeven [1]. Daarnaast wonen in Haarlem en omgeving veel studenten die aan een universiteit of hogeschool in een andere stad studeren, vaak in Amsterdam of Leiden. Die studenten zie je niet op een Haarlemse campus. Je bereikt ze via de carrièrecentra en studieverenigingen van hun eigen opleiding, via communities en jobboards voor studenten, en via het netwerk van je eigen team.",
         },
         {
           h2: "Je ligging als troef",
@@ -13494,7 +13531,7 @@ export const BLOG_POSTS: BlogPost[] = [
         {
           h2: "Werf in de studiesteden",
           ul: [
-            "Deel je vacature via career-centra en studieverenigingen van opleidingen in Amsterdam en Leiden, niet alleen in Haarlem.",
+            "Deel je vacature via carrièrecentra en studieverenigingen van opleidingen in Amsterdam en Leiden, niet alleen in Haarlem.",
             "Vermeld Haarlem duidelijk in titel en tekst, zodat studenten die op locatie zoeken je vinden.",
             "Benader studieverenigingen die passen bij de rol, zoals communicatie, economie of informatica.",
             "Vraag je eigen medewerkers of ze studenten in hun omgeving kennen. In Haarlem lopen veel lijnen via mensen die elkaar kennen.",
@@ -13515,8 +13552,8 @@ export const BLOG_POSTS: BlogPost[] = [
           h2: "Een vacature die Haarlemse studenten aanspreekt",
           ul: [
             "Concreet werk: wat doet iemand in de eerste drie maanden, en wat levert dat op?",
-            "Vaste dagen en een realistische urenrange, bijvoorbeeld 12 tot 16 uur op twee vaste dagen.",
-            "Een uurloon of bandbreedte. Het minimumloon is per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar [2]; laat zien waar je zit.",
+            "Vaste dagen en een realistisch aantal uren, bijvoorbeeld 12 tot 16 uur op twee vaste dagen.",
+            "Een uurloon of bandbreedte. Het minimumloon is per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar [2]; laat zien waar je zit.",
             "Begeleiding: wie is het aanspreekpunt, en hoeveel tijd is er voor inwerken?",
             "Een vervolg: kan iemand na de studie doorgroeien naar een juniorfunctie?",
           ],
@@ -13538,13 +13575,13 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           h2: "Veelgestelde vragen",
-          p: "Waar vind ik werkstudenten in Haarlem? Via de Haarlemse locatie van Hogeschool Inholland, via career-centra en studieverenigingen in Amsterdam en Leiden, waar veel Haarlemse studenten studeren, en via communities en jobboards voor studenten. Je eigen netwerk helpt ook.",
+          p: "Waar vind ik werkstudenten in Haarlem? Via de Haarlemse locatie van Hogeschool Inholland, via carrièrecentra en studieverenigingen in Amsterdam en Leiden, waar veel Haarlemse studenten studeren, en via communities en jobboards voor studenten. Je eigen netwerk helpt ook.",
         },
         {
           p: "Is het lastig om werkstudenten te vinden in een stad zonder universiteit? Het vraagt een andere aanpak, maar het kan juist een voordeel zijn. Studenten die in Haarlem wonen, zoeken vaak werk dicht bij huis voor de dagen zonder college. Wie hen gericht aanspreekt, heeft vaak minder concurrentie dan in een grote studentenstad.",
         },
         {
-          p: "Wat betaal ik een werkstudent in Haarlem? Minstens het minimumloon: per 1 juli 2026 € 14,99 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [2]. Een helder uurloon in je vacature maakt je aanbod sterker.",
+          p: "Wat betaal ik een werkstudent in Haarlem? Minstens het minimumloon: per 1 januari 2027 € 15,29 bruto per uur vanaf 21 jaar, met lagere bedragen voor jongere werknemers [2]. Een helder uurloon in je vacature maakt je aanbod sterker.",
         },
         {
           p: "Mag een internationale student bij mijn Haarlemse bedrijf werken? Ja. Komt de student uit de EER of Zwitserland, dan regel je geen vergunning. Komt de student van daarbuiten, dan zorg jij als werkgever voor een tewerkstellingsvergunning, en blijft het werk beperkt tot 16 uur per week, met uitzondering van de zomermaanden juni, juli en augustus [3].",
@@ -13587,7 +13624,7 @@ export const BLOG_POSTS: BlogPost[] = [
           ul: [
             "Concrete work: what will someone do in the first three months, and what will it deliver?",
             "Fixed days and a realistic range of hours, for example 12 to 16 hours on two fixed days.",
-            "An hourly wage or range. As of 1 July 2026 the minimum wage is € 14.99 gross per hour from age 21 [2]; show where you stand.",
+            "An hourly wage or range. As of 1 January 2027 the minimum wage is € 15.29 gross per hour from age 21 [2]; show where you stand.",
             "Guidance: who's the point of contact, and how much time is there for onboarding?",
             "A next step: can someone grow into a junior role after graduating?",
           ],
@@ -13615,7 +13652,7 @@ export const BLOG_POSTS: BlogPost[] = [
           p: "Is it hard to find working students in a city without a university? It takes a different approach, but it can even be an advantage. Students who live in Haarlem often look for work close to home for their days without lectures. If you address them directly, you often face less competition than in a big student city.",
         },
         {
-          p: "What do I pay a working student in Haarlem? At least the minimum wage: as of 1 July 2026, € 14.99 gross per hour from age 21, with lower amounts for younger employees [2]. A clear hourly wage in your vacancy makes your offer stronger.",
+          p: "What do I pay a working student in Haarlem? At least the minimum wage: as of 1 January 2027, € 15.29 gross per hour from age 21, with lower amounts for younger employees [2]. A clear hourly wage in your vacancy makes your offer stronger.",
         },
         {
           p: "Can an international student work at my company in Haarlem? Yes. If the student is from the EEA or Switzerland, you arrange no permit. If the student is from elsewhere, you as the employer arrange an employment permit, and the work is limited to 16 hours a week, except in the summer months of June, July and August [3].",

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getBlogSlugs } from "@/lib/content/blog-posts";
 
-const BASE_URL = "https://voids.agency";
+const BASE_URL = "https://www.voids.agency";
 
 const STATIC_PATHS: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
   { path: "/", priority: 1, changeFrequency: "weekly" },

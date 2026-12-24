@@ -15,7 +15,7 @@ import glob, hashlib, html, json, os, re
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SITE = os.path.join(ROOT, "public", "site")
 HERE = os.path.dirname(os.path.abspath(__file__))
-BASE = "https://voids.agency"
+BASE = "https://www.voids.agency"
 DEFAULT_IMAGE = "/photography/home-hero-8.jpg"
 
 # file name -> clean path (NL); EN is the same path under /en
@@ -166,6 +166,12 @@ def seo_block(lang, nl_path, info, src):
     return "\n".join(lines)
 
 
+# The footer year updates itself in the browser; YEAR is what visitors without JavaScript see.
+YEAR = "2026"
+YEAR_SPAN = f'<span class="k-yr">{YEAR}</span>'
+YEAR_JS = "<script>document.querySelectorAll('.k-yr').forEach(function(y){y.textContent=new Date().getFullYear()})</script>"
+
+
 # ---------- header, menu and footer as static HTML (mirrors what kit.js used to inject) ----------
 LABELS = {
     "nl": dict(talent="Talent", companies="Bedrijven", impact="Impact", about="Over ons", blog="Blog", jobboard="Jobs",
@@ -173,13 +179,13 @@ LABELS = {
                pool="Word lid van de talentpool", tag="Wij verbinden hoogopgeleid talent aan ambitieuze organisaties.",
                menu="Menu", more="Meer", faq="FAQ", terms="Voorwaarden", privacy="Privacy", stay="Blijf op de hoogte",
                news="Vacaturemeldingen en community-updates via WhatsApp", vac="Vacatures van deze week",
-               copy="© 2026 VOIDS.agency, Amsterdam", wa="WhatsApp"),
+               copy="© " + YEAR + " VOIDS.agency, Amsterdam", wa="WhatsApp"),
     "en": dict(talent="Talent", companies="Companies", impact="Impact", about="About", blog="Blog", jobboard="Jobs",
                s1="Recruitment & selection", s2="Advertise vacancies", s3="Partnerships", contact="Contact",
                pool="Join the talent pool", tag="We connect highly-educated talent with ambitious organisations.",
                menu="Menu", more="More", faq="FAQ", terms="Terms", privacy="Privacy", stay="Stay in the loop",
                news="Job alerts & community updates.", vac="This week's vacancies",
-               copy="© 2026 VOIDS.agency, Amsterdam", wa="WhatsApp"),
+               copy="© " + YEAR + " VOIDS.agency, Amsterdam", wa="WhatsApp"),
 }
 WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>'
 WA_URL = "https://linktr.ee/voidscommunity"
@@ -252,7 +258,7 @@ def footer_html(lang):
             '<div class="k-soc"><a href="https://www.linkedin.com/company/voidsagency" target="_blank" rel="noopener">LinkedIn</a>'
             '<a href="https://www.instagram.com/voids_agency/" target="_blank" rel="noopener">Instagram</a>'
             '<a href="https://www.tiktok.com/@voidstalentagency" target="_blank" rel="noopener">TikTok</a></div></div>'
-            f'<div class="k-base"><span>{esc(L["copy"])}</span><span>contact@voids.agency</span></div></div></footer>')
+            f'<div class="k-base"><span>{esc(L["copy"]).replace(YEAR, YEAR_SPAN)}</span><span>contact@voids.agency</span></div></div></footer>' + YEAR_JS)
 
 
 BURGER_JS = ("<script>(function(){var h=document.getElementById('kh'),b=h&&h.querySelector('.k-burger');if(!b)return;"
@@ -274,7 +280,7 @@ def apply_chrome(out, lang, nl_path, rel):
     if rel in HOME_FILES:
         # the home page has its own header: add the burger and menu to it, and a footer (it had none)
         out = re.sub(r"<!--k-home-menu-->.*?<!--/k-home-menu-->", "", out, flags=re.S)
-        out = re.sub(r"<!--k-footer-->.*?<!--/k-footer-->", "", out, flags=re.S)
+        out = re.sub(r"\n*<!--k-footer-->.*?<!--/k-footer-->\n*", "\n", out, flags=re.S)
         out = re.sub(r'<header(?: class="k-header" id="kh")?>', '<header class="k-header" id="kh">', out, count=1)
         out = out.replace("</header>", "<!--k-home-menu-->" + BURGER + mnav_html(lang, "") + "<!--/k-home-menu--></header>", 1)
         out = out.replace("</body>", "<!--k-footer-->" + footer_html(lang) + BURGER_JS + "<!--/k-footer-->\n</body>", 1)

@@ -10,6 +10,8 @@ const FLAT_PAGES = ["talent", "companies", "impact", "blog", "about", "faq", "jo
 const COMPANY_SUBPAGES = ["recruitment-selection", "community-jobboard", "partnerships"];
 
 const nextConfig: NextConfig = {
+  // app/global-not-found.tsx: one 404 page for the whole site (NL and EN have separate root layouts).
+  experimental: { globalNotFound: true },
   async redirects() {
     // "Advies & employer branding" became Partnerships; keep old links working.
     return [

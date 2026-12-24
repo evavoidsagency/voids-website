@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/portal", "/en/portal"],
     },
-    sitemap: "https://voids.agency/sitemap.xml",
+    sitemap: "https://www.voids.agency/sitemap.xml",
   };
 }

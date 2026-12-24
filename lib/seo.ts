@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Lang } from "@/lib/i18n/common";
 
-export const SITE_URL = "https://voids.agency";
+export const SITE_URL = "https://www.voids.agency";
 export const SITE_NAME = "VOIDS";
 
 /** Site-wide fallback metadata, set per-locale root layout. Individual pages override this via `pageMetadata()`. */
